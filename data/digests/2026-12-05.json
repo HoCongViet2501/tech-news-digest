@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "c52c004cbf08e6e96ead5df7b1d31f9e76dd82fc",
+   "source": "lobsters",
+   "title": "NixOS 26.11 released",
+   "url": "https://nixos.org/blog/announcements/2026/nixos-2611",
+   "discussion_url": "https://lobste.rs/s/pqbxd3/nixos_26_11_released",
+   "score": 97,
+   "comments": 13,
+   "published_at": "2026-12-03T04:40:52.680000-06:00",
+   "tags": [
+    "nix",
+    "release"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Phát hành phiên bản mới của NixOS liên quan trực tiếp đến DevOps.",
+   "summary": "NixOS 26.11 “Zokor” được công bố với thời gian hỗ trợ bugfix và security lên tới tháng 6/2027. Bản phát hành bổ sung 8 486 gói mới, cập nhật 23 965 gói và loại bỏ 3 098 gói cũ, đồng thời thêm 135 mô-đun mới và 2 276 tùy chọn cấu hình. GNOME được nâng cấp lên phiên bản 51, GCC lên 16 và LLVM giữ nguyên ở 21.",
+   "why_it_matters": "Phiên bản NixOS mới cung cấp các gói và mô-đun cập nhật giúp bạn duy trì môi trường phát triển và triển khai Docker/Kubernetes một cách nhất quán và bảo mật."
+  },
+  {
+   "id": "ac1eb5aa46f1ad5caf6d098ed8c47d0b33f518a1",
+   "source": "lobsters",
+   "title": "Post-Quantum GitHub SSH",
+   "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh",
+   "discussion_url": "https://lobste.rs/s/xibh7v/post_quantum_github_ssh",
+   "score": 62,
+   "comments": 11,
+   "published_at": "2026-12-04T14:34:00.609000-06:00",
+   "tags": [
+    "security"
+   ],
+   "also_on": [
+    "hn"
+   ],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Cập nhật khóa SSH hỗ trợ Post-Quantum rất quan trọng cho DevOps và bảo mật.",
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "7d5f5749e8da202c5de232ac7f265faaf89dbc7c",
+   "source": "hn",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "discussion_url": "https://news.ycombinator.com/item?id=50767789",
+   "score": 188,
+   "comments": 76,
+   "published_at": "2026-12-04T22:28:51Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Hướng dẫn thực tế nâng cấp khóa SSH và PGP quan trọng cho DevOps.",
+   "summary": "Google sẽ ngừng chấp nhận chứng chỉ CA dựa trên ECDSA P‑256 sau 17/3/2027, khuyến cáo nâng cấp các khóa SSH/PGP sử dụng P‑256, ED25519 hoặc Curve25519 trong vòng ba tháng tới. Bài viết cung cấp lệnh để liệt kê các khóa hiện có và hướng dẫn tạo khóa mới bằng P‑384, RSA‑4096 hoặc chuẩn ML‑DSA khi được hỗ trợ. Ngoài ra còn lưu ý về hỗ trợ phần cứng và quản lý khóa trong password manager.",
+   "why_it_matters": "Việc cập nhật khóa SSH/PGP kịp thời bảo vệ các pipeline CI/CD và server của bạn khỏi rủi ro khi các chứng chỉ P‑256 bị từ chối."
+  },
+  {
+   "id": "d0d149b80ee55abf9954fc6d4d6052578e720b80",
+   "source": "github",
+   "title": "FiloSottile/age: A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+   "url": "https://github.com/FiloSottile/age",
+   "discussion_url": null,
+   "score": 51,
+   "comments": 0,
+   "published_at": "2026-12-05T12:19:17.304374+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+   "relevance": 9.0,
+   "reason": "Công cụ mã hóa hiện đại viết bằng Go hữu ích cho bảo mật và DevOps.",
+   "summary": "age là công cụ mã hoá file hiện đại, đơn giản và bảo mật, được viết bằng Go và có thư viện cho Go, Rust, TypeScript. Nó hỗ trợ khóa explicit, bảo mật post‑quantum, không có tùy chọn cấu hình và có thể được tích hợp trong chuỗi lệnh UNIX. Nhiều plugin, bao gồm hỗ trợ YubiKey, và bản dựng sẵn cho đa nền tảng được cung cấp qua các trình quản lý gói.",
+   "why_it_matters": "Bạn có thể dùng age để mã hoá bí mật và cấu hình trong pipeline DevOps một cách nhanh chóng, đồng thời tích hợp dễ dàng với các dự án Go hoặc TypeScript."
+  },
+  {
+   "id": "28b623dd60bf5fbcbdf3eaf8b45f29674c18b7a2",
+   "source": "hn",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+   "score": 829,
+   "comments": 581,
+   "published_at": "2026-12-04T16:00:11Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Thảo luận về kỹ thuật mã hóa và tấn công bảo mật có chiều sâu.",
+   "summary": "Bài viết đề cập rằng AI có khả năng tái hiện lại lỗ hổng ECC mà NSA đã biết từ 2015, đặc biệt ảnh hưởng tới các curve 256‑bit như P‑256 và Curve25519. Nếu lỗ hổng này được khai thác, các giao thức như TLS, WireGuard và Signal có thể bị giải mã mục tiêu. Tài liệu cũng so sánh các thuật toán được NSA phê duyệt và khuyến cáo chuyển sang các curve mạnh hơn hoặc PQC.",
+   "why_it_matters": "Bạn cần cân nhắc chuyển sang các curve 384‑bit hoặc giải pháp post‑quantum để bảo vệ các dịch vụ backend và hệ thống truyền thông của mình."
+  },
+  {
+   "id": "aee9a77e6c0c98ef22a6fa4c02d273da8972913e",
+   "source": "hn",
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50758376",
+   "score": 356,
+   "comments": 75,
+   "published_at": "2026-12-04T09:15:31Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Phân tích kỹ thuật chuyên sâu về khóa riêng tư và bảo mật.",
+   "summary": "Sự cố eMudhra cho thấy một số chứng chỉ CA có khóa riêng ECDSA rất yếu, thậm chí chỉ là giá trị d=4, có thể bị khai thác. Tác giả mô tả công cụ badkeys dùng để phát hiện các khóa yếu, bao gồm việc so sánh blocklist và các thuật toán như Pollard's Kangaroo. Nếu công cụ này được mở rộng, những khóa yếu tương tự có thể được phát hiện sớm hơn.",
+   "why_it_matters": "Việc phát hiện và loại bỏ các khóa EC yếu trong chuỗi cung ứng bảo mật giúp ngăn ngừa rủi ro compromise trong hệ thống CI/CD và dịch vụ của bạn."
+  },
+  {
+   "id": "47508f0a0e8414dcc725fd08f321513d7d3fdec3",
+   "source": "hn",
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50767100",
+   "score": 355,
+   "comments": 163,
+   "published_at": "2026-12-04T21:25:29Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Thảo luận chuyên sâu về thuật toán mã hóa ECC.",
+   "summary": "NSA và CISA đã đưa ra các cảnh báo và khuyến nghị mới, gióng lên hồi chuông cảnh báo về việc chuyển đổi nhanh chóng sang Post-Quantum Cryptography (PQC). Các nguồn tin và hướng dẫn ám chỉ rằng các hệ thống mã hóa đường cong elliptic (như P-256) và Ed25519 đang yếu đi hoặc cần được thay thế gấp bằng các thuật toán kháng lượng tử. Giới chức trách đang thúc đẩy áp dụng các phương pháp trao đổi khóa lai như X25519MLKEM768 để chuẩn bị cho các mối đe dọa trong tương lai.",
+   "why_it_matters": "Giúp bạn nắm bắt các xu hướng bảo mật hạ tầng và chuẩn bị sẵn sàng cho việc nâng cấp các cấu hình TLS/SSH sang PQC trong các kiến trúc phân tán tương lai."
+  },
+  {
+   "id": "6d1c89afe915df261a9ed249fd264ee7e219afb5",
+   "source": "hn",
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://timdbg.com/posts/dbgos-actor-model",
+   "discussion_url": "https://news.ycombinator.com/item?id=50758542",
+   "score": 315,
+   "comments": 140,
+   "published_at": "2026-12-04T09:34:13Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Bài viết system design phân tích Actor Model không dùng thread.",
+   "summary": "Bài viết giới thiệu về DbgOS, một hệ điều hành tự xây dựng bằng Rust áp dụng mô hình Actor (Actor Model) để quản lý concurrency mà không dùng thread truyền thống. Mô hình này giúp loại bỏ hoàn toàn trạng thái chia sẻ (shared state), sử dụng cơ chế truyền tin (message passing) và cho phép hot-swap các module mà không mất state.",
+   "why_it_matters": "Mang lại góc nhìn thiết kế hệ thống phân tán và xử lý bất đồng bộ không khóa (lock-free) thú vị, áp dụng trực tiếp cho việc xây dựng backend hiệu suất cao."
+  },
+  {
+   "id": "475303b217d499a3e8ca2564dd060140696480ab",
+   "source": "hn",
+   "title": "Got PQC?",
+   "url": "https://gotpqc.com",
+   "discussion_url": "https://news.ycombinator.com/item?id=50759568",
+   "score": 323,
+   "comments": 161,
+   "published_at": "2026-12-04T11:50:20Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Chủ đề liên quan đến mật mã hậu lượng tử (Post-Quantum Cryptography).",
+   "summary": "Công cụ kiểm tra trực tuyến giúp xác định xem một tên miền có hỗ trợ thương lượng trao đổi khóa hậu lượng tử (post-quantum key exchange) hay không. Nó cũng cung cấp hướng dẫn cách bật PQC và chấm dứt TLS bằng HAProxy nếu tính năng này chưa được kích hoạt.",
+   "why_it_matters": "Cung cấp một tiện ích thực tế và cấu hình hạ tầng trực tiếp để kiểm tra và nâng cấp mức độ bảo mật PQC cho các dịch vụ web bạn đang quản lý."
+  },
+  {
+   "id": "e16b03a4b4d178884ba2d2a0fe280a15ad03199a",
+   "source": "github",
+   "title": "PaddlePaddle/PaddleOCR: Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+   "url": "https://github.com/PaddlePaddle/PaddleOCR",
+   "discussion_url": null,
+   "score": 79,
+   "comments": 0,
+   "published_at": "2026-12-05T12:19:17.304374+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+   "relevance": 8.0,
+   "reason": "Toolkit OCR nhẹ hỗ trợ trích xuất dữ liệu tài liệu cho LLM.",
+   "summary": "PaddleOCR ra mắt các bản cập nhật lớn bao gồm mô hình PaddleOCR-VL-1.8, PP-StructureV3 và PP-OCRv6, giúp chuyển đổi tài liệu PDF và hình ảnh thành dữ liệu cấu trúc (JSON/Markdown) cho LLM. Công cụ này hỗ trợ hơn 100 ngôn ngữ, tối ưu hiệu suất CPU/GPU và tích hợp sâu với các hệ sinh thái AI Agent như Dify hay RAGFlow.",
+   "why_it_matters": "Là một toolkit mã nguồn mở cực kỳ thiết thực để xây dựng các hệ thống RAG nâng cao hoặc các ứng dụng AI Agent cần trích xuất dữ liệu từ tài liệu phức tạp."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 86,
+  "fetched_github": 46,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 157,
+  "after_dedupe": 153,
+  "after_filter": 67,
+  "ai": "gemini",
+  "ai_tokens_in": 12114,
+  "ai_tokens_out": 4431,
+  "sent": 10,
+  "summarized": 9
+ }
+}
