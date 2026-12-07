@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "e451ed8daee3bc8d6149c8e60a8623fdb9bc35da",
+   "source": "github",
+   "title": "kubeflow/trainer: Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
+   "url": "https://github.com/kubeflow/trainer",
+   "discussion_url": null,
+   "score": 0,
+   "comments": 0,
+   "published_at": "2026-12-07T12:19:25.788375+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
+   "relevance": 9.0,
+   "reason": "Công cụ huấn luyện mô hình AI phân tán và Fine-Tuning trực tiếp trên Kubernetes.",
+   "summary": "Kubeflow Trainer v2.4.0 ra mắt mang đến Workload-Aware Scheduling, OptimizationJob và Dynamic Resource Allocation để hỗ trợ huấn luyện AI phân tán trên Kubernetes. Công cụ này chuẩn hóa việc fine-tune LLM đa node và đa GPU, tích hợp các runtime như PyTorch, Megatron-LM cùng hệ sinh thái Cloud Native như Kueue.",
+   "why_it_matters": null
+  },
+  {
+   "id": "a30369a1d2546e51c3e318bc93b0977f67db592d",
+   "source": "github",
+   "title": "jundot/omlx: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "url": "https://github.com/jundot/omlx",
+   "discussion_url": null,
+   "score": 306,
+   "comments": 0,
+   "published_at": "2026-12-07T12:19:25.788375+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "relevance": 8.0,
+   "reason": "Server chạy LLM trên Apple Silicon hỗ trợ continuous batching và caching rất thiết thực.",
+   "summary": "oMLX là server suy luận LLM tối ưu cho Apple Silicon, tích hợp continuous batching, tiered KV caching qua SSD/RAM và quản lý trực tiếp từ thanh menu macOS. Dự án hỗ trợ MCP (Model ContextProtocol) và tương thích với các API chuẩn OpenAI để phục vụ công cụ lập trình local.",
+   "why_it_matters": null
+  },
+  {
+   "id": "d1aa340a643527c9458f562f06b6497685c99bdd",
+   "source": "github",
+   "title": "Alishahryar1/free-claude-code: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "discussion_url": null,
+   "score": 736,
+   "comments": 0,
+   "published_at": "2026-12-07T12:19:25.788375+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "relevance": 8.0,
+   "reason": "Công cụ dòng lệnh tích hợp nhiều AI coding agent và harness tiện lợi.",
+   "summary": "Free-claude-code là mã nguồn mở giúp định tuyến tới 12 coding agent khác nhau như Claude Code, Codex, Aider thông qua 61 nhà cung cấp mô hình. Công cụ hỗ trợ tối ưu token, tự động retry, fallback model và tích hợp proxy qua nhiều giao diện như terminal hoặc trình duyệt.",
+   "why_it_matters": null
+  },
+  {
+   "id": "98cd7671b794d7d9ce5a33b83d2da74fbc1c5cef",
+   "source": "hn",
+   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "discussion_url": "https://news.ycombinator.com/item?id=50781892",
+   "score": 312,
+   "comments": 149,
+   "published_at": "2026-12-06T07:53:47Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Lỗi phần cứng Hyper-Threading trên CPU Intel ảnh hưởng lớn đến hạ tầng.",
+   "summary": "Intel xác nhận lỗi phần cứng Hyper-Threading ảnh hưởng đến các dòng CPU Alder, Raptor và Meteor Lake, khiến luồng này làm chậm luồng khác chia sẻ cùng nhân vật lý. Lỗi này được liệt kê ở trạng thái 'No Fix' cho silicon, nhưng có thể được giảm thiểu phần nào thông qua cập nhật BIOS từ nhà sản xuất.",
+   "why_it_matters": null
+  },
+  {
+   "id": "964558c4e6c2baa872c43e66ae356fa3e49bf034",
+   "source": "github",
+   "title": "Armur-Ai/Pentest-Swarm-AI: Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+   "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+   "discussion_url": null,
+   "score": 35,
+   "comments": 0,
+   "published_at": "2026-12-07T12:19:25.788375+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+   "relevance": 8.0,
+   "reason": "Agent AI tự động kiểm thử bảo mật web ứng dụng và API, viết bằng Go.",
+   "summary": "Pentest-Swarm-AI là nền tảng kiểm thử xâm nhập tự động mã nguồn mở sử dụng một bầy AI agent để quét, khai thác lỗ hổng web và API rồi xác minh bằng oracle phi-LLM. Công cụ hỗ trợ chạy cục bộ với Ollama hoặc các model lớn như Claude, Gemini và tích hợp nhiều cơ chế bảo mật nghiêm ngặt.",
+   "why_it_matters": null
+  },
+  {
+   "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
+   "source": "hn",
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+   "discussion_url": "https://news.ycombinator.com/item?id=50785466",
+   "score": 93,
+   "comments": 29,
+   "published_at": "2026-12-06T17:08:35Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Cập nhật tính năng API quan trọng cho việc truyền system instruction linh hoạt.",
+   "summary": "Gemini API ra mắt Interactions API (đang ở bản preview) hỗ trợ cập nhật system instructions và tools ngay giữa cuộc trò chuyện. Tính năng này cho phép các AI agents thích ứng với các quy tắc mới mà không cần phải khởi tạo lại từ đầu hoặc làm mất hiệu lực của prompt cache.",
+   "why_it_matters": "Giúp tối ưu hóa chi phí và giảm độ trễ khi xây dựng các AI agent chạy dài (long-running) đòi hỏi thay đổi quyền hạn hoặc quy tắc động trong hệ thống."
+  },
+  {
+   "id": "d82ce93e479dcc952f27ace1886504ded30f5845",
+   "source": "lobsters",
+   "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+   "url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+   "discussion_url": "https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core",
+   "score": 13,
+   "comments": 5,
+   "published_at": "2026-12-06T10:56:33.849000-06:00",
+   "tags": [
+    "hardware"
+   ],
+   "also_on": [],
+   "description": "Intel erratum documentation: https://edc.intel.com/output/DownloadPdfDocument?id=11862",
+   "relevance": 8.0,
+   "reason": "Cảnh báo lỗ hổng phần cứng Hyper-Threading trên CPU Intel ảnh hưởng đến bảo mật.",
+   "summary": "Intel vừa ghi nhận một lỗi liên quan đến Hyper-Threading trên nhiều thế hệ CPU Core (từ Alder Lake, Raptor Lake đến Meteor Lake). Lỗi này khiến một luồng logic có thể làm chậm việc thực thi lệnh của luồng khác trên cùng một core vật lý, và hiện chưa có bản vá chính thức.",
+   "why_it_matters": "Quan trọng đối với DevOps và quản trị hạ tầng khi vận hành các hệ thống yêu cầu hiệu năng cao, nơi các tác vụ đa luồng có thể bị suy giảm hiệu suất bất ngờ."
+  },
+  {
+   "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
+   "source": "hn",
+   "title": "LLM UI smells and how to avoid them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "discussion_url": "https://news.ycombinator.com/item?id=50783703",
+   "score": 867,
+   "comments": 294,
+   "published_at": "2026-12-06T13:36:11Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.0,
+   "reason": "Phân tích UX khi xây dựng ứng dụng LLM, rất hữu ích cho lập trình viên full-stack.",
+   "summary": "Bài viết phân tích các lỗi UI phổ biến (UI smells) do LLM tạo ra, nguyên nhân từ việc hội tụ thống kê đến bẫy RLHF flamboyance. Tác giả chỉ ra các dấu hiệu như hiệu ứng chuyển động vô lý, giao diện hào nhoáng không cần thiết và việc rò rỉ prompt nội bộ ra giao diện người dùng.",
+   "why_it_matters": "Giúp full-stack developer nhận diện và khắc phục tình trạng AI tạo ra những giao diện rườm rà, thiếu thực tế khi sử dụng các công cụ lập trình AI."
+  },
+  {
+   "id": "2a1e3dadc98090a95c578735126eb85d86933031",
+   "source": "github",
+   "title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "url": "https://github.com/RinDig/icm-architect",
+   "discussion_url": null,
+   "score": 2723,
+   "comments": 0,
+   "published_at": "2026-12-07T12:19:25.788375+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "relevance": 7.0,
+   "reason": "Công cụ Agent skill thiết kế quy trình và kiến trúc workspace cho AI.",
+   "summary": "Đây là một agent skill mã nguồn mở giúp thiết kế hoặc tái cấu trúc các thư mục dự án thành workspace theo phương pháp Interpretable Context Methodology (ICM). Phương pháp này dùng cấu trúc thư mục và file markdown thay thế cho code điều phối phức tạp của multi-agent framework.",
+   "why_it_matters": "Cung cấp cho lập trình viên một cách tiếp cận gọn gàng, chuẩn hóa để quản lý ngữ cảnh cho các coding agent trên nhiều công cụ khác nhau như Claude Code, Cursor hay GitHub Copilot."
+  },
+  {
+   "id": "5995cf01a403c69ea65221ec5a85c8282e73f63d",
+   "source": "hn",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "discussion_url": "https://news.ycombinator.com/item?id=50781297",
+   "score": 414,
+   "comments": 161,
+   "published_at": "2026-12-06T05:37:18Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.0,
+   "reason": "OpenSSH bổ sung thuật toán mã hóa mới, quan trọng cho DevOps và bảo mật.",
+   "summary": "OpenSSH vừa cập nhật source code để bổ sung hỗ trợ cho loại khóa mã hóa kết hợp (composite key) mới là ML-DSA 87 kết hợp với ECDSA p384. Thay đổi này cho phép tạo và quản lý các khóa host key chống lượng tử (post-quantum) thông qua lệnh ssh-keygen.",
+   "why_it_matters": "Mang lại khả năng chuẩn bị sẵn sàng cho hạ tầng và hệ thống CI/CD trước các mối đe dọa bảo mật từ máy tính lượng tử trong tương lai."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 79,
+  "fetched_github": 47,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 151,
+  "after_dedupe": 148,
+  "after_filter": 64,
+  "ai": "gemini",
+  "ai_tokens_in": 14659,
+  "ai_tokens_out": 4565,
+  "sent": 10,
+  "summarized": 10
+ }
+}
