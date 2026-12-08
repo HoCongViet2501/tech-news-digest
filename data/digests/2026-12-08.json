@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "a67bb8d2a6b423507df124720c24d43b990cf127",
+   "source": "github",
+   "title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "discussion_url": null,
+   "score": 432,
+   "comments": 0,
+   "published_at": "2026-12-08T16:05:52.379123+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Chrome DevTools for coding agents",
+   "relevance": 9.0,
+   "reason": "Tích hợp Chrome DevTools cho coding agents, rất hợp quan tâm AI tool.",
+   "summary": "Công cụ Chrome DevTools cho agent (chrome-devtools-mcp) cho phép các trợ lý AI lập trình điều khiển và kiểm tra trình duyệt Chrome trực tiếp. Nó hỗ trợ thu thập dữ liệu hiệu suất, gỡ lỗi mạng và tự động hóa các thao tác thông qua giao thức MCP hoặc CLI.",
+   "why_it_matters": "Giúp tích hợp trình duyệt vào các AI coding assistant của bạn để tự động hóa việc test và debug giao diện một cách đáng tin cậy."
+  },
+  {
+   "id": "7a4614fb2c09a313f9be7365aa64178b346b156a",
+   "source": "hn",
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://openwall.com/lists/oss-security/2026/12/07/3",
+   "discussion_url": "https://news.ycombinator.com/item?id=50800677",
+   "score": 601,
+   "comments": 140,
+   "published_at": "2026-12-07T21:06:26Z",
+   "tags": [],
+   "also_on": [],
+   "description": "https://agus.red/writeups/tcp-port-hijack/",
+   "relevance": 9.0,
+   "reason": "Lỗ hổng bảo mật Linux kernel ảnh hưởng trực tiếp đến hạ tầng DevOps.",
+   "summary": "Một lỗ hổng nghiêm trọng trong nhân Linux (CVE-2026-143532) cho phép người dùng không có quyền chiếm đoạt các cổng TCP đang lắng nghe trên 0.0.0.0. Lỗi xuất phát từ việc tối ưu hóa hiệu suất bỏ qua kiểm tra xung đột socket và đã được vá trong các bản phát hành nhân Linux gần đây.",
+   "why_it_matters": "Liên quan trực tiếp đến bảo mật hệ thống và hạ tầng Linux của bạn, đòi hỏi phải cập nhật nhân hệ điều hành để tránh rủi ro bị chiếm cổng dịch vụ."
+  },
+  {
+   "id": "c289dc3d991e222b970344c35cf58dc3763342a2",
+   "source": "github",
+   "title": "ruvnet/ruflo: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "url": "https://github.com/ruvnet/ruflo",
+   "discussion_url": null,
+   "score": 135,
+   "comments": 0,
+   "published_at": "2026-12-08T16:05:52.379123+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "relevance": 9.0,
+   "reason": "Framework đa agent, RAG và AI harness sát với sở thích AI tooling.",
+   "summary": "Ruflo là một hệ thống agent harness hỗ trợ triển khai các swarm đa agent tự trị, quản lý bộ nhớ thích ứng và tích hợp với các MCP client. Nó cung cấp các công cụ CLI và plugin để cấu hình quy trình làm việc tự động hóa cho các trợ lý AI như Claude Code.",
+   "why_it_matters": "Mở rộng khả năng của các AI coding agent trong việc thực hiện các tác vụ phức tạp trên toàn bộ codebase thông qua kiến trúc đa agent."
+  },
+  {
+   "id": "70f523d22d62c7b1a3d8e51886385d5f29456bd6",
+   "source": "hn",
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets",
+   "discussion_url": "https://news.ycombinator.com/item?id=50800830",
+   "score": 267,
+   "comments": 83,
+   "published_at": "2026-12-07T21:20:41Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng Linux kernel liên quan đến mạng và firewall, cực kỳ quan trọng với DevOps.",
+   "summary": "Lỗ hổng bảo mật 21 năm tuổi trong hệ thống theo dõi kết nối IPv6 của nhân Linux (CVE-2026-139281) cho phép kẻ tấn công vượt qua tường lửa trạng thái để truy cập các dịch vụ bị chặn. Lỗi xảy ra do tràn biến khi xử lý chuỗi tiêu đề mở rộng IPv6 và đã có bản vá.",
+   "why_it_matters": "Yêu cầu bạn phải kiểm tra và cập nhật kernel Linux để bảo vệ các dịch vụ mạng nội bộ không bị vượt tường lửa IPv6."
+  },
+  {
+   "id": "cb153c1180d273d75a44137f9283036b10aa7bc9",
+   "source": "hn",
+   "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+   "url": "https://aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+   "discussion_url": "https://news.ycombinator.com/item?id=50793412",
+   "score": 80,
+   "comments": 4,
+   "published_at": "2026-12-07T10:15:31Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Sự cố khóa phát hành HashiCorp ảnh hưởng trực tiếp đến Terraform/Vault.",
+   "summary": "Các tài khoản bot của HashiCorp đã bị xâm phạm, dẫn đến việc rò rỉ nhiều thông tin xác thực CI/CD, khóa ký phát hành và token từ một số kho lưu trữ như Vault và các nhà cung cấp Terraform. Mặc dù chưa phát hiện mã độc trên các nhánh chính, nguy cơ nằm ở các bản phát hành tiếp theo nếu khóa bị lạm dụng.",
+   "why_it_matters": "Ảnh hưởng trực tiếp đến quy trình DevOps của bạn, yêu cầu cẩn trọng khi nâng cấp các công cụ Terraform/Vault và ghim phiên bản cho đến khi có xác nhận an toàn."
+  },
+  {
+   "id": "338c5bbdf532a0af39657e6d1d1bf845ad61f066",
+   "source": "github",
+   "title": "helm/helm: The Kubernetes Package Manager",
+   "url": "https://github.com/helm/helm",
+   "discussion_url": null,
+   "score": 17,
+   "comments": 0,
+   "published_at": "2026-12-08T16:05:52.379123+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "The Kubernetes Package Manager",
+   "relevance": 9.0,
+   "reason": "Công cụ quản lý gói Kubernetes cốt lõi cho công việc DevOps.",
+   "summary": "Helm là công cụ quản lý package cho Kubernetes, giúp đóng gói, chia sẻ và triển khai ứng dụng dưới dạng các Chart. Phiên bản Helm v4 hiện đang được phát triển trên nhánh chính, trong khi Helm v3 vẫn duy trì hỗ trợ vá lỗi và bảo mật.",
+   "why_it_matters": "Giúp bạn quản lý các Kubernetes manifests và CI/CD deployment một cách có cấu trúc và tái sử dụng được."
+  },
+  {
+   "id": "aafe96da93afb8189a938041210db4ee6607d1ee",
+   "source": "github",
+   "title": "fluxcd/flux2: Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+   "url": "https://github.com/fluxcd/flux2",
+   "discussion_url": null,
+   "score": 5,
+   "comments": 0,
+   "published_at": "2026-12-08T16:05:52.379123+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+   "relevance": 9.0,
+   "reason": "Công cụ GitOps và CI/CD chuẩn cho Kubernetes.",
+   "summary": "Flux v2 là một giải pháp Continuous Delivery mã nguồn mở dành cho Kubernetes, được xây dựng dựa trên GitOps Toolkit. Công cụ này đồng bộ hóa cụm Kubernetes với các nguồn cấu hình như Git repositories hoặc OCI artifacts và hỗ trợ multi-tenancy.",
+   "why_it_matters": "Cung cấp giải pháp GitOps mạnh mẽ để tự động hóa quy trình CI/CD và quản lý hạ tầng cloud-native của bạn."
+  },
+  {
+   "id": "4a96a9cccb7ba07dbabae9ab47d15afc2d95d729",
+   "source": "hn",
+   "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+   "url": "https://infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys",
+   "discussion_url": "https://news.ycombinator.com/item?id=50802140",
+   "score": 12,
+   "comments": 2,
+   "published_at": "2026-12-07T23:26:39Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Sự cố lộ khóa ký Terraform và Vault ảnh hưởng trực tiếp đến hạ tầng.",
+   "summary": "Hệ thống CI/CD của HashiCorp đã bị tấn công thông qua việc chiếm quyền tài khoản bot để đẩy mã độc, làm lộ các thông tin xác thực và khóa ký phần mềm. Sự cố này tạo ra rủi ro tiềm ẩn rằng các bản phát hành tương lai của Terraform hoặc Vault có thể bị giả mạo chữ ký.",
+   "why_it_matters": "Nhắc nhở bạn cần thắt chặt bảo mật chuỗi cung ứng phần mềm, sử dụng file lock của Terraform và ghim phiên bản chính xác để phòng ngừa rủi ro từ các bản phát hành bị thỏa hiệp."
+  },
+  {
+   "id": "9ff8b14adef3814f080bb99987bfdbd31cd0e27f",
+   "source": "lobsters",
+   "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+   "url": "https://agus.red/writeups/tcp-port-hijack",
+   "discussion_url": "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve",
+   "score": 13,
+   "comments": 3,
+   "published_at": "2026-12-07T16:03:33.565000-06:00",
+   "tags": [
+    "linux",
+    "security"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng bảo mật Linux TCP port hijack liên quan trực tiếp đến hệ thống mạng.",
+   "summary": "Lỗ hổng bảo mật Linux TCP port hijack (CVE-2026-143532) cho phép bất kỳ user không có quyền privileged nào chiếm đoạt port TCP đang lắng nghe của tiến trình khác nhờ một tối ưu hóa sai lệch trong nhân Linux. Lỗ hổng này ảnh hưởng đến các kernel từ v4.11 đến v7.4-rc3 và đã được vá trong các phiên bản kernel gần đây.",
+   "why_it_matters": "Liên quan trực tiếp đến việc bảo mật hệ thống Linux và các dịch vụ mạng backend mà bạn đang vận hành trên production."
+  },
+  {
+   "id": "27841687e7bcb41ce43b8ac78b330202c8ad1b40",
+   "source": "github",
+   "title": "langbot-app/LangBot: Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+   "url": "https://github.com/langbot-app/LangBot",
+   "discussion_url": null,
+   "score": 338,
+   "comments": 0,
+   "published_at": "2026-12-08T16:05:52.379123+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama…",
+   "relevance": 8.0,
+   "reason": "Nền tảng agentic IM bots hỗ trợ nhiều LLM và kiến trúc backend.",
+   "summary": "LangBot là nền tảng mã nguồn mở giúp xây dựng các AI agent tích hợp vào nhiều ứng dụng chat phổ biến như Discord, Telegram, Slack và WeChat. Nền tảng này hỗ trợ kết nối đa dạng với các LLM, công cụ RAG, hệ thống workflow trực quan và giao thức MCP.",
+   "why_it_matters": "Cung cấp một giải pháp thực tế để tích hợp các LLM và AI agent vào hệ thống backend cũng như các kênh giao tiếp nội bộ."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 91,
+  "fetched_github": 54,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 170,
+  "after_dedupe": 164,
+  "after_filter": 77,
+  "ai": "gemini",
+  "ai_tokens_in": 14788,
+  "ai_tokens_out": 3967,
+  "sent": 10,
+  "summarized": 10
+ }
+}
