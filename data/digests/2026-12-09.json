@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "d00d272b2b99c11feb829323113461cd03bcf38e",
+   "source": "github",
+   "title": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "discussion_url": null,
+   "score": 748,
+   "comments": 0,
+   "published_at": "2026-12-09T15:40:48.775114+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "relevance": 8.0,
+   "reason": "Công cụ MCP và agentic hữu ích giúp AI agent tìm kiếm trên internet.",
+   "summary": "Agent-Reach là một công cụ CLI giúp các AI agent kết nối và tìm kiếm dữ liệu trên các nền tảng như X, Reddit, YouTube, GitHub, Bilibili và Tiểu Hồng Thư. Công cụ này tự động hóa việc trích xuất dữ liệu, phụ đề video và nội dung cấu trúc với cơ chế thử lại linh hoạt qua nhiều nguồn khác nhau.",
+   "why_it_matters": "Giúp các coding agent và LLM tooling của bạn tích hợp khả năng khai thác thông tin trực tiếp từ các nền tảng mạng xã hội và kho lưu trữ một cách mượt mà."
+  },
+  {
+   "id": "16169d530ca6c4a06d081d1401b1e8a9334c6d57",
+   "source": "github",
+   "title": "ayghri/i-have-adhd: A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "discussion_url": null,
+   "score": 303,
+   "comments": 0,
+   "published_at": "2026-12-09T15:40:48.775114+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "relevance": 8.0,
+   "reason": "Kỹ thuật tối ưu hóa output cho coding agent giúp làm việc hiệu quả hơn.",
+   "summary": "i-have-adhd là một skill dành cho trợ lý coding agent giúp định dạng lại output theo tiêu chí tập trung vào hành động, có bước rõ ràng và loại bỏ các phần mở đầu rườm rà. Các quy tắc bao gồm việc đưa ra hành động tiếp theo trước, giới hạn danh sách và giữ câu trả lời ngắn gọn, thẳng vào vấn đề.",
+   "why_it_matters": "Cải thiện trải nghiệm sử dụng LLM coding tool bằng cách ép các agent trả về kết quả súc tích, tiết kiệm thời gian đọc log và code."
+  },
+  {
+   "id": "984b97d61b2cc56b6da8411862900d7023bf9659",
+   "source": "hn",
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "discussion_url": "https://news.ycombinator.com/item?id=50807594",
+   "score": 779,
+   "comments": 333,
+   "published_at": "2026-12-08T12:57:15Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Cảnh báo bảo mật quan trọng liên quan đến hệ thống CI/CD của HashiCorp.",
+   "summary": "Bảo mật HashiCorp cập nhật thông tin về cuộc điều tra hoạt động trái phép nhắm vào các hệ thống CI của họ. Kết quả kiểm toán cho thấy khóa ký Signore1 không bị xâm phạm và chưa phát hiện bằng chứng về việc các bản phát hành chính thức bị can thiệp.",
+   "why_it_matters": "Hữu ích cho các kỹ sư DevOps đang quản lý các hệ thống CI/CD, Terraform và Vault để theo dõi rủi ro chuỗi cung ứng phần mềm."
+  },
+  {
+   "id": "aa6f49e850695f0f19e1f4331b111155979f0f3a",
+   "source": "github",
+   "title": "vinta/awesome-python: The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+   "url": "https://github.com/vinta/awesome-python",
+   "discussion_url": null,
+   "score": 277,
+   "comments": 0,
+   "published_at": "2026-12-09T15:40:48.775114+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+   "relevance": 8.0,
+   "reason": "Danh sách công cụ Python toàn diện hỗ trợ lập trình full-stack và backend.",
+   "summary": "vinta/awesome-python cập nhật danh mục tuyển tập các framework, thư viện và công cụ Python tốt nhất. Phiên bản này bổ sung thêm các phần cho Agent Skills, orchestration frameworks, các SDK agent từ bên thứ ba và giao thức Model Context Protocol.",
+   "why_it_matters": "Cung cấp danh sách các công cụ mã nguồn mở và thư viện AI/ML mới nhất để xây dựng các ứng dụng Python và hệ thống tự động hóa."
+  },
+  {
+   "id": "8727ab5949e28687638dfea53c0c197dbc35678f",
+   "source": "lobsters",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom",
+   "discussion_url": "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video",
+   "score": 35,
+   "comments": 3,
+   "published_at": "2026-12-07T19:29:41.116000-06:00",
+   "tags": [
+    "security"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Phân tích kỹ thuật chuyên sâu về lỗi zero-day RCE trong mã nguồn.",
+   "summary": "Bài viết chia sẻ quá trình nghiên cứu kỹ thuật đảo ngược tệp nhị phân để tìm ra lỗi zero-day RCE trong codec video tùy chỉnh của Zoom. Tác giả phân tích cách thức hoạt động của các hàm giải mã khung hình SPS/SEI trong thư viện C++ và chỉ ra nguy cơ tràn bộ nhớ đệm (buffer overflow).",
+   "why_it_matters": "Cung cấp góc nhìn sâu sắc về kỹ thuật phân tích mã nguồn nhị phân và bảo mật hệ thống phân tán đối với các ứng dụng thời gian thực."
+  },
+  {
+   "id": "2f9ccdae5d651ab7954d8ea1db6981d05d78a4a6",
+   "source": "hn",
+   "title": "Copilot Fusion",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+   "discussion_url": "https://news.ycombinator.com/item?id=50811663",
+   "score": 198,
+   "comments": 119,
+   "published_at": "2026-12-08T17:50:55Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Tính năng mới từ GitHub Copilot hỗ trợ phát triển phần mềm.",
+   "summary": "GitHub Copilot Fusion is a new generally available coding agent system that dynamically routes tasks across different models and workflows per turn. It uses strategies like Single, Cascade, and Critique, paired with effort levels (Standard, High, Max) to optimize performance and reduce prompt caching overhead. On benchmarks like Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate at a significantly lower cost than leading frontier models.",
+   "why_it_matters": "Cung cấp một giải pháp lập trình agentic tiết kiệm chi phí hơn cho các tác vụ refactor hay migration phức tạp mà không phải hy sinh độ chính xác."
+  },
+  {
+   "id": "5398bfdf337a63693e4d6b95d971d31dcb3f5e64",
+   "source": "hn",
+   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability",
+   "discussion_url": "https://news.ycombinator.com/item?id=50814250",
+   "score": 167,
+   "comments": 50,
+   "published_at": "2026-12-08T20:39:37Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Cloudflare CLI chính thức ra mắt bản 1.0, hỗ trợ DevOps tối ưu.",
+   "summary": "Cloudflare CLI (cf) 1.0 is now generally available as the recommended default tool for Cloudflare projects, featuring over 2,900 API-driven commands that output structured JSON. It introduces `cloudflare.config.ts` for type-checked configuration and integrates with Vite 8 and Rolldown for faster local development and builds. Additionally, it supports artifact caching to build once and deploy across multiple environments in CI pipelines.",
+   "why_it_matters": "Giúp tối ưu hóa quy trình CI/CD và cấu hình TypeScript cho các dự án cloud-native trên Cloudflare."
+  },
+  {
+   "id": "2b5f5b4f87fd785ec1c44769690eb580f51e7fb3",
+   "source": "github",
+   "title": "grafana/grafana: The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+   "url": "https://github.com/grafana/grafana",
+   "discussion_url": null,
+   "score": 25,
+   "comments": 0,
+   "published_at": "2026-12-09T15:40:48.775114+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+   "relevance": 8.0,
+   "reason": "Cập nhật từ Grafana, nền tảng observability thiết yếu cho hệ thống distributed.",
+   "summary": "Grafana is an open-source observability and data visualization platform that allows users to query, visualize, and alert on metrics, logs, and traces from diverse sources. It features dynamic dashboards with template variables, flexible panel plugins, and mixed data source querying in a single graph. The project is licensed under AGPL-3.0-only and supports extensive community contributions.",
+   "why_it_matters": "Hỗ trợ giám sát và trực quan hóa dữ liệu từ các hệ thống distributed systems phức tạp và message broker như Kafka hay cơ sở dữ liệu."
+  },
+  {
+   "id": "c16d567c3839dc86df75a9ddd64d970e557d6800",
+   "source": "github",
+   "title": "kubernetes-sigs/kueue: 🚦 Kubernetes-native Job Queueing and Scheduling",
+   "url": "https://github.com/kubernetes-sigs/kueue",
+   "discussion_url": null,
+   "score": 8,
+   "comments": 0,
+   "published_at": "2026-12-09T15:40:48.775114+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "🚦 Kubernetes-native Job Queueing and Scheduling",
+   "relevance": 8.0,
+   "reason": "Công cụ Kubernetes-native quản lý queue và scheduling job hiệu quả.",
+   "summary": "Kueue is a Kubernetes-native queueing and scheduling system designed to manage training, inference, and batch workloads alongside the standard kube-scheduler. Version updates highlight features like fair quota sharing, cohort hierarchies, flavor fungibility, and multi-cluster dispatching via MultiKueue. It integrates deeply with workloads such as Kubernetes Jobs, JobSet, and KubeRay.",
+   "why_it_matters": "Giúp quản lý tài nguyên và lập lịch các batch job nặng hoặc AI workloads hiệu quả hơn trong các cluster Kubernetes."
+  },
+  {
+   "id": "1df66038322e2d1f0e221e1d5d805d3267b10c33",
+   "source": "hn",
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+   "discussion_url": "https://news.ycombinator.com/item?id=50806994",
+   "score": 355,
+   "comments": 325,
+   "published_at": "2026-12-08T11:43:29Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.0,
+   "reason": "Xu hướng phát triển Local LLM rất thiết thực cho lập trình viên.",
+   "summary": "An analysis evaluates the performance of the local open-source model Qwen4 35B A3B against cloud-based LLM routers like Copilot/GPT Terra for full-stack development tasks. While Qwen4 matched GPT's speed in planning and generation, it required significantly more corrections during implementation due to differences in handling ambiguous requirements. The comparison highlights the trade-offs between local execution privacy/cost and cloud model capability.",
+   "why_it_matters": "Cung cấp góc nhìn thực tế về khả năng thay thế các cloud LLM đắt đỏ bằng các local model như Qwen cho việc phát triển phần mềm hàng ngày."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 93,
+  "fetched_github": 58,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 176,
+  "after_dedupe": 171,
+  "after_filter": 71,
+  "ai": "gemini",
+  "ai_tokens_in": 14892,
+  "ai_tokens_out": 4113,
+  "sent": 10,
+  "summarized": 10
+ }
+}
