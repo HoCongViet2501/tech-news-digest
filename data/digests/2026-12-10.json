@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "9c241fb43bc9a6592b7a03258cae5b930445544b",
+   "source": "github",
+   "title": "anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+   "url": "https://github.com/anthropics/claude-code",
+   "discussion_url": null,
+   "score": 181,
+   "comments": 0,
+   "published_at": "2026-12-10T19:09:57.903438+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+   "relevance": 10.0,
+   "reason": "Công cụ coding agent trực tiếp trong terminal rất hữu ích.",
+   "summary": "Claude Code là một công cụ lập trình agentic chạy trực tiếp trong terminal, giúp hiểu codebase và tăng tốc các tác vụ thông qua ngôn ngữ tự nhiên. Công cụ này hỗ trợ thực thi các tác vụ lặp đi lặp lại, giải thích mã phức tạp và quản lý các luồng công việc Git. Anthropic cung cấp các phương thức cài đặt đơn giản qua script shell, Homebrew hoặc WinGet, đồng thời khuyến nghị chuyển sang các phương thức mới thay vì sử dụng npm.",
+   "why_it_matters": "Cung cấp một trợ lý AI dòng lệnh tích hợp sâu giúp tăng tốc độ viết code và quản lý Git hằng ngày ngay trong môi trường terminal quen thuộc của bạn."
+  },
+  {
+   "id": "26124ff4aaacb65aca4e7f29e0c9c15e5780a2da",
+   "source": "github",
+   "title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+   "url": "https://github.com/hindsightai/hindsight",
+   "discussion_url": null,
+   "score": 2236,
+   "comments": 0,
+   "published_at": "2026-12-10T19:09:57.903438+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Hindsight: Agent Memory That Learns",
+   "relevance": 9.0,
+   "reason": "Agent memory tool hữu ích cho việc xây dựng ứng dụng AI.",
+   "summary": "Hindsight là hệ thống bộ nhớ cho AI agent tập trung vào việc học hỏi và lưu giữ tri thức dài hạn thay vì chỉ ghi nhớ lịch sử trò chuyện. Hệ thống này vượt qua các hạn chế của RAG và Knowledge Graph truyền thống, hỗ trợ nhiều LLM backend và có thể triển khai cục bộ qua Docker hoặc Kubernetes. Dự án cung cấp các client SDK cho Python, Node.js và Go cùng tích hợp trực tiếp cho các coding agent.",
+   "why_it_matters": "Giải quyết bài toán bộ nhớ dài hạn cho các hệ thống agent phức tạp mà bạn xây dựng, cải thiện đáng kể khả năng học tập theo thời gian."
+  },
+  {
+   "id": "930dd1342c71cfa2fa9008eac30a767a3b58b981",
+   "source": "github",
+   "title": "NousResearch/hermes-agent: The agent that grows with you",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "discussion_url": null,
+   "score": 376,
+   "comments": 0,
+   "published_at": "2026-12-10T19:09:57.903438+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "The agent that grows with you",
+   "relevance": 9.0,
+   "reason": "Coding agent mới giúp tối ưu hóa quy trình dev.",
+   "summary": "Hermes Agent là một AI agent tự cải thiện được phát triển bởi Nous Research, tích hợp vòng lặp học tập để tự động tạo và tối ưu hóa các kỹ năng từ kinh nghiệm thực tế. Hệ thống này hỗ trợ đa nền tảng chat như Telegram, Discord, Slack qua một tiến trình gateway duy nhất và chạy được trên nhiều môi trường từ VPS giá rẻ đến các cụm GPU. Nó cung cấp giao diện terminal (TUI) đầy đủ tính năng và khả năng lập lịch tự động bằng cron.",
+   "why_it_matters": "Mang lại một giải pháp agent tự động hóa linh hoạt, có thể tự học và chạy trực tiếp trên cơ sở hạ tầng tự quản của bạn để xử lý các tác vụ DevOps hoặc backend."
+  },
+  {
+   "id": "025f7fa143318c703d01e6f16d22ce1ba30598f7",
+   "source": "github",
+   "title": "pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "discussion_url": null,
+   "score": 1243,
+   "comments": 0,
+   "published_at": "2026-12-10T19:09:57.903438+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "relevance": 9.0,
+   "reason": "Công cụ điều khiển coding agent tuyệt vời cho developer.",
+   "summary": "T3 Code là một lớp điều khiển mã nguồn mở dành cho các coding agent, cho phép quản lý các agent như Claude Code hoặc Codex từ một giao diện duy nhất trên desktop, web hoặc điện thoại di động. Công cụ này hỗ trợ kết nối từ xa qua mạng nội bộ hoặc Tailscale, tích hợp quản lý Git worktree để thực hiện diff, commit và tạo pull request nhanh chóng. Dự án được phân phối dưới giấy phép MIT và hỗ trợ cài đặt qua các trình quản lý gói phổ biến.",
+   "why_it_matters": "Cho phép bạn dễ dàng theo dõi, điều khiển và phê duyệt các tác vụ của coding agent từ xa trên điện thoại hoặc máy tính cá nhân trong quá trình phát triển phần mềm."
+  },
+  {
+   "id": "0032c2ba63d6c14abc6dc2568a3aa6cfa4a672d9",
+   "source": "hn",
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "discussion_url": "https://news.ycombinator.com/item?id=50828804",
+   "score": 260,
+   "comments": 102,
+   "published_at": "2026-12-09T21:03:04Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng nghiêm trọng trong .NET Framework cho phép thực thi mã.",
+   "summary": "Một lỗ hổng bảo mật trong .NET Framework cho phép kẻ tấn công chưa được xác thực thực thi mã tùy ý thông qua pipeline biên dịch runtime cũ. Lỗ hổng này hiện đang bị khai thác thực tế theo cảnh báo của cơ quan an ninh mạng Vương quốc Anh (NCSC), trong khi các phiên bản .NET Core và .NET 5 trở lên không bị ảnh hưởng. Sự cố này nhấn mạnh tầm quan trọng của việc cập nhật bản vá hoặc sử dụng WAF cho các ứng dụng web kế thừa.",
+   "why_it_matters": "Cảnh báo bảo mật quan trọng về các hệ thống .NET Framework cũ, nhắc nhở bạn cần rà soát lại các dịch vụ web cũ đang vận hành trong hệ thống của mình."
+  },
+  {
+   "id": "49cb778078eac1f6fff3fb90090ffb52c6806e18",
+   "source": "github",
+   "title": "goharbor/harbor: Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+   "url": "https://github.com/goharbor/harbor",
+   "discussion_url": null,
+   "score": 200,
+   "comments": 0,
+   "published_at": "2026-12-10T19:09:57.903438+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+   "relevance": 9.0,
+   "reason": "Harbor là công cụ container registry chuẩn CNCF cho DevOps.",
+   "summary": "Harbor là một CNCF graduated open-source container registry giúp quản lý container images và OCI artifacts một cách an toàn. Dự án cung cấp các tính năng như role-based access control, vulnerability scanning, policy-based replication và hỗ trợ ký số release artifacts bằng Cosign từ phiên bản v2.15.0.",
+   "why_it_matters": "Công cụ này rất hữu ích cho công việc DevOps và quản lý hạ tầng cloud-native, giúp tối ưu hóa việc lưu trữ và bảo mật image container trong các hệ thống phân tán."
+  },
+  {
+   "id": "7123499f88b6e7436e1258cc653d489dd73dc6ce",
+   "source": "github",
+   "title": "grafana/loki: Like Prometheus, but for logs.",
+   "url": "https://github.com/grafana/loki",
+   "discussion_url": null,
+   "score": 182,
+   "comments": 0,
+   "published_at": "2026-12-10T19:09:57.903438+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Like Prometheus, but for logs.",
+   "relevance": 9.0,
+   "reason": "Grafana Loki là công cụ log aggregation thiết yếu cho DevOps.",
+   "summary": "Grafana Loki là một hệ thống log aggregation có khả năng scale ngang, lấy cảm hứng từ Prometheus bằng cách index metadata và labels thay vì nội dung full-text của log. Phiên bản này lưu ý rằng Grafana Alloy đã thay thế Promtail làm agent thu thập log và từ tháng 3/2026, Helm chart sẽ được chuyển sang repository mới.",
+   "why_it_matters": "Loki cung cấp giải pháp quản lý log hiệu quả cho các cụm Kubernetes và hệ thống backend của bạn, giúp dễ dàng tích hợp quan sát cùng với metrics trong Grafana."
+  },
+  {
+   "id": "684990a8847878300e02446e77bfe6a10cb28e8c",
+   "source": "hn",
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "url": "https://fortiguard.com/psirt/FG-IR-26-290",
+   "discussion_url": "https://news.ycombinator.com/item?id=50831882",
+   "score": 189,
+   "comments": 42,
+   "published_at": "2026-12-10T01:10:32Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng bảo mật CVSS 9.6 bị khai thác thực tế trên Fortinet.",
+   "summary": "Fortinet xác nhận lỗ hổng bypass authentication (CWE-287) trên giao diện quản trị của FortiManager và FortiAnalyzer đang bị khai thác tích cực trong thực tế. Lỗ hổng cho phép kẻ tấn công chưa xác thực thực thi mã lệnh từ xa thông qua HTTP hoặc HTTPS request và có điểm CVSS lên tới 9.6.",
+   "why_it_matters": "Đây là vấn đề bảo mật quan trọng đối với các hệ thống hạ tầng và DevOps, đòi hỏi cần nhanh chóng kiểm tra các chỉ số xâm phạm (IoC) và nâng cấp phần mềm lên phiên bản vá."
+  },
+  {
+   "id": "0fd77dbf1b86c06afb957d826609f95044fc114b",
+   "source": "hn",
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "discussion_url": "https://news.ycombinator.com/item?id=50831338",
+   "score": 189,
+   "comments": 77,
+   "published_at": "2026-12-10T00:10:33Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng RCE nghiêm trọng trên thiết bị Cisco đang bị khai thác.",
+   "summary": "Cisco phát hành bản vá cho lỗ hổng code injection nghiêm trọng trong engine Anti-Spam của Cisco Secure Email Gateway. Lỗ hổng này cho phép kẻ tấn công từ xa không cần xác thực gửi email có header SMTP tùy chỉnh để thực thi mã lệnh với quyền root trên hệ thống.",
+   "why_it_matters": "Giúp bạn nắm bắt các lỗ hổng zero-day và RCE cấp độ nghiêm trọng trong các thiết bị cổng email để có kế hoạch cập nhật engine Anti-Spam kịp thời."
+  },
+  {
+   "id": "7007220c7cf3d94bb923f6da5839c9501492410a",
+   "source": "hn",
+   "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+   "discussion_url": "https://news.ycombinator.com/item?id=50828392",
+   "score": 127,
+   "comments": 47,
+   "published_at": "2026-12-09T20:34:25Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Bản vá lỗ hổng zero-day quan trọng từ Microsoft.",
+   "summary": "Microsoft phát hành bản vá cho hơn 1.300 lỗ hổng trong đợt Patch Tuesday tháng 12/2026, đồng thời cảnh báo về các zero-day đang bị khai thác như lỗi XSS trên Outlook Web Access và lỗ hổng RCE trên ASP.NET framework. Các bản cập nhật bao gồm nhiều lỗi nghiêm trọng yêu cầu quản trị viên phải kiểm tra hệ thống và thực hiện các biện pháp giảm thiểu thủ công.",
+   "why_it_matters": "Số lượng lỗ hổng lớn ảnh hưởng trực tiếp đến các hệ thống Windows, IIS và API Management, đòi hỏi lập kế hoạch vá lỗi và kiểm tra cấu hình bảo mật cẩn thận."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 55,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 180,
+  "after_dedupe": 175,
+  "after_filter": 79,
+  "ai": "gemini",
+  "ai_tokens_in": 13005,
+  "ai_tokens_out": 4717,
+  "sent": 10,
+  "summarized": 10
+ }
+}
