@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "48e2323d9000979b86bb8cb085a0bf7547053818",
+   "source": "github",
+   "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "discussion_url": null,
+   "score": 844,
+   "comments": 0,
+   "published_at": "2026-12-11T19:54:19.248411+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Autonomous Hacking Agent for Red Team",
+   "relevance": 12.375,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "22e683f7e0b1159adb764835ac13042258729c4c",
+   "source": "github",
+   "title": "usemoss/moss: Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+   "url": "https://github.com/usemoss/moss",
+   "discussion_url": null,
+   "score": 516,
+   "comments": 0,
+   "published_at": "2026-12-11T19:54:19.248411+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+   "relevance": 11.9583,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "0365ec89c7e54041668d3658bd9ba9467ba5c78c",
+   "source": "github",
+   "title": "yetone/magpie: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "url": "https://github.com/yetone/magpie",
+   "discussion_url": null,
+   "score": 370,
+   "comments": 0,
+   "published_at": "2026-12-11T19:54:19.248411+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "relevance": 11.125,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
+   "source": "github",
+   "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "discussion_url": null,
+   "score": 1370,
+   "comments": 0,
+   "published_at": "2026-12-11T19:54:19.248411+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [
+    "hn"
+   ],
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "relevance": 10.7917,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "b22ad9f6b573aaab52d3a7684b7158394502d8d4",
+   "source": "github",
+   "title": "garrytan/gstack: Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "url": "https://github.com/garrytan/gstack",
+   "discussion_url": null,
+   "score": 290,
+   "comments": 0,
+   "published_at": "2026-12-11T19:54:19.248411+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "relevance": 10.7083,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "a11d57f90ec8f0bec81e5fc112b84b94557b6396",
+   "source": "hn",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+   "discussion_url": "https://news.ycombinator.com/item?id=50843712",
+   "score": 683,
+   "comments": 372,
+   "published_at": "2026-12-10T20:13:06Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 10.4318,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "8805de85d4106e0cfc26b52b3b9fe7b0365ecdfd",
+   "source": "github",
+   "title": "forcedotcom/sf-skills: Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "discussion_url": null,
+   "score": 213,
+   "comments": 0,
+   "published_at": "2026-12-11T19:54:19.248411+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "relevance": 10.2917,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "0b1aaafbbc2e0b4538c098ab9cfc8a0a15ce4716",
+   "source": "hn",
+   "title": "Evangelion UI",
+   "url": "https://ff.bio/ui/evangelion",
+   "discussion_url": "https://news.ycombinator.com/item?id=50842081",
+   "score": 842,
+   "comments": 148,
+   "published_at": "2026-12-10T18:28:53Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.8864,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "fc81d743c9602d50293d93b937079ddd109f0f93",
+   "source": "github",
+   "title": "THU-MAIC/OpenMAIC: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "url": "https://github.com/THU-MAIC/OpenMAIC",
+   "discussion_url": null,
+   "score": 207,
+   "comments": 0,
+   "published_at": "2026-12-11T19:54:19.248411+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "relevance": 9.875,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "eccf946fc529261f83c432b6ab465149ac51cd26",
+   "source": "hn",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "discussion_url": "https://news.ycombinator.com/item?id=50847856",
+   "score": 703,
+   "comments": 369,
+   "published_at": "2026-12-11T02:39:54Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.6591,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "stats": {
+  "fetched_hn": 93,
+  "fetched_github": 57,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 175,
+  "after_dedupe": 169,
+  "after_filter": 82,
+  "ai": "unavailable",
+  "sent": 10
+ }
+}
