@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "f6c93cd5158f58d4ae43fa1497d9b3886efe002f",
+   "source": "github",
+   "title": "KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "discussion_url": null,
+   "score": 321,
+   "comments": 0,
+   "published_at": "2026-12-12T20:01:48.380547+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+   "relevance": 12.2105,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "0e2f954bc17113851e7a2d3bd34e036051c48917",
+   "source": "hn",
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
+   "discussion_url": "https://news.ycombinator.com/item?id=50852427",
+   "score": 464,
+   "comments": 139,
+   "published_at": "2026-12-11T13:13:34Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 10.1111,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+   "source": "hn",
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+   "score": 1524,
+   "comments": 839,
+   "published_at": "2026-12-11T18:57:48Z",
+   "tags": [],
+   "also_on": [],
+   "description": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+   "relevance": 9.8889,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "9902f375a52b3454be5cf95a0e00a131aa0c8cec",
+   "source": "hn",
+   "title": "Portable Markdown – A PDF Alternative",
+   "url": "https://portablemarkdown.com",
+   "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+   "score": 452,
+   "comments": 203,
+   "published_at": "2026-12-11T21:32:56Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 9.7778,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "36963d006f2c0ee94519e1fa12dbfef468888c4f",
+   "source": "github",
+   "title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "discussion_url": null,
+   "score": 1638,
+   "comments": 0,
+   "published_at": "2026-12-12T20:01:48.380547+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "relevance": 9.7368,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "d7a4ae83f47c7ccb745247d88ed3e8a95a0fc105",
+   "source": "hn",
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+   "discussion_url": "https://news.ycombinator.com/item?id=50854703",
+   "score": 786,
+   "comments": 253,
+   "published_at": "2026-12-11T15:49:40Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.6667,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "6485f956358f2204abe8fec8af16b0f29dbb7dd9",
+   "source": "lobsters",
+   "title": "Servo 0.9.0 (or November in Servo)",
+   "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release",
+   "discussion_url": "https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo",
+   "score": 74,
+   "comments": 1,
+   "published_at": "2026-12-11T05:58:35.709000-06:00",
+   "tags": [
+    "browsers",
+    "release",
+    "rust"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.5833,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "671670422a766f28ea4af14d735103ef33dd6a26",
+   "source": "hn",
+   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process",
+   "discussion_url": "https://news.ycombinator.com/item?id=50856761",
+   "score": 600,
+   "comments": 360,
+   "published_at": "2026-12-11T18:09:45Z",
+   "tags": [],
+   "also_on": [],
+   "description": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-...",
+   "relevance": 9.4444,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "ecd947f27e2cd6b6985d325906c6ae62023a541f",
+   "source": "hn",
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "discussion_url": "https://news.ycombinator.com/item?id=50855390",
+   "score": 464,
+   "comments": 322,
+   "published_at": "2026-12-11T16:36:22Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.1111,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "09702cc7e7c3a749ddd99e5a793b5990d7bd6831",
+   "source": "hn",
+   "title": "Jank is being renamed to ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative",
+   "discussion_url": "https://news.ycombinator.com/item?id=50857365",
+   "score": 397,
+   "comments": 76,
+   "published_at": "2026-12-11T18:53:40Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 9.1111,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "stats": {
+  "fetched_hn": 98,
+  "fetched_github": 56,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 179,
+  "after_dedupe": 169,
+  "after_filter": 76,
+  "ai": "unavailable",
+  "sent": 10
+ }
+}
