@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "3cf29d839aa9492b4c98ad0e827f73ed49170b84",
+   "source": "hn",
+   "title": "Critical security update in Home Assistant 2026.12.2",
+   "url": "https://home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2",
+   "discussion_url": "https://news.ycombinator.com/item?id=50867211",
+   "score": 237,
+   "comments": 158,
+   "published_at": "2026-12-12T17:04:55Z",
+   "tags": [],
+   "also_on": [],
+   "description": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
+   "relevance": 9.0,
+   "reason": "Cập nhật bảo mật cực kỳ quan trọng cho hệ thống Home Assistant.",
+   "summary": "Phiên bản Home Assistant 2026.12.2 khắc phục các lỗ hổng nghiêm trọng trong thư viện orjson, cho phép thực thi mã độc khi xử lý JSON không tin cậy. Bản cập nhật bao gồm Home Assistant OS, Core, Supervisor và Container, và Nabu Casa tạm thời vô hiệu hoá truy cập từ xa cho các phiên bản cũ.",
+   "why_it_matters": "Vì bạn dùng Python và Docker, việc cập nhật nhanh tránh rủi ro bảo mật cho môi trường tự động hoá nhà thông minh."
+  },
+  {
+   "id": "dc7a66cb784f713084df639d80c30dde470a72c4",
+   "source": "github",
+   "title": "tashfeenahmed/freellmapi: 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "url": "https://github.com/tashfeenahmed/freellmapi",
+   "discussion_url": null,
+   "score": 368,
+   "comments": 0,
+   "published_at": "2026-12-13T17:54:10.733283+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "relevance": 8.0,
+   "reason": "Cung cấp endpoint /v1 và nhiều LLM miễn phí cho lập trình viên thử nghiệm.",
+   "summary": "FreeLLMAPI tổng hợp các mức miễn phí của 87 nhà cung cấp LLM, cung cấp hơn 1.313 endpoint qua một giao diện /v1 tương thích OpenAI, tự động định tuyến, chuyển đổi khi bị rate‑limit và lưu trữ khóa mã hoá. Hệ thống tự cập nhật danh mục mô hình từ feed ký và hỗ trợ nhiều công cụ coding agents.",
+   "why_it_matters": "Giúp bạn giảm chi phí và phức tạp khi tích hợp LLM vào pipeline CI/CD hoặc công cụ phát triển."
+  },
+  {
+   "id": "63376e688091a5e289b9a80daaf76e22652616f7",
+   "source": "github",
+   "title": "MervinPraison/PraisonAI: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "discussion_url": null,
+   "score": 203,
+   "comments": 0,
+   "published_at": "2026-12-13T17:54:10.733283+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+   "relevance": 8.0,
+   "reason": "Python framework mã nguồn mở giúp chạy AI agent ngoại tuyến trên máy tính.",
+   "summary": "PraisonAI là framework Python cho các AI agent chạy hoàn toàn offline, hỗ trợ bot đa nền tảng, công cụ mã nguồn, fine‑tuning mô hình trên GPU cá nhân và tích hợp MCP cho Cursor, Claude Desktop. Cung cấp CLI, dashboard và khả năng triển khai dưới Docker hoặc Modal.",
+   "why_it_matters": "Bạn có thể xây dựng và chạy các trợ lý AI nội bộ mà không cần gửi dữ liệu ra ngoài, phù hợp với yêu cầu bảo mật trong môi trường DevOps."
+  },
+  {
+   "id": "8898dc1fb352feb74bc1d4ed3953354a1dd7997d",
+   "source": "github",
+   "title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "discussion_url": null,
+   "score": 2142,
+   "comments": 0,
+   "published_at": "2026-12-13T17:54:10.733283+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "relevance": 8.0,
+   "reason": "Trình chỉnh sửa video mã nguồn mở tích hợp AI coding agent hữu ích cho dev.",
+   "summary": "HyperFrames là trình chỉnh sửa video AI mã nguồn mở, chuyển HTML/CSS/JS và tài nguyên media thành video MP4 định tính, có thể dùng qua CLI, web studio hoặc từ các coding agent như Claude Code. Hỗ trợ chỉnh sửa theo khung, phụ đề, chuyển đổi video có sẵn và cung cấp gói miễn phí với hạn mức credit.",
+   "why_it_matters": "Bạn có thể tự động tạo video hướng dẫn hoặc demo sản phẩm ngay từ mã nguồn, tích hợp vào quy trình CI/CD."
+  },
+  {
+   "id": "fb82ed92769262c84cbcc4d7de53196e2de3d286",
+   "source": "hn",
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://openwall.com/lists/oss-security/2026/12/12/5",
+   "discussion_url": "https://news.ycombinator.com/item?id=50867581",
+   "score": 347,
+   "comments": 103,
+   "published_at": "2026-12-12T17:42:47Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Lỗ hổng bảo mật nghiêm trọng trong driver MediaTek cần lưu ý khi làm DevOps.",
+   "summary": "Driver AP mt_wifi của MediaTek chứa nhiều lỗ hổng nghiêm trọng: bypass xác thực WPA2/WPA3, khôi phục khóa SAE, injection khung không xác thực, dự đoán khóa nhóm và tấn công DoS trước xác thực. Các lỗi này xuất hiện trong firmware của nhiều router và khuyến cáo chuyển sang driver mt76 mở nguồn.",
+   "why_it_matters": "Bảo mật mạng nội bộ của bạn, đặc biệt khi triển khai dịch vụ trên các thiết bị router, sẽ được cải thiện khi chuyển sang giải pháp mã nguồn mở."
+  },
+  {
+   "id": "2a34e58a55b37feca7a01ecfbfc5e7c888b61386",
+   "source": "github",
+   "title": "weave-os/router: Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+   "url": "https://github.com/weave-os/router",
+   "discussion_url": null,
+   "score": 293,
+   "comments": 0,
+   "published_at": "2026-12-13T17:54:10.733283+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+   "relevance": 8.0,
+   "reason": "Model router cho hệ thống agentic giúp tối ưu chi phí và độ trễ dưới 50ms.",
+   "summary": "Weave Router là một model proxy hỗ trợ điều hướng các prompt API đến các LLM khác nhau của Anthropic, OpenAI và Gemini với thời gian phản hồi dưới 50ms nhằm tiết kiệm chi phí. Công cụ này sử dụng chính sách phân loại HMM và có thể chạy cục bộ qua Docker hoặc Node.js để tích hợp trực tiếp với các môi trường phát triển như Claude Code, Cursor hay OpenRouter.",
+   "why_it_matters": "Giúp bạn dễ dàng tối ưu hóa chi phí API và linh hoạt chuyển đổi giữa các mô hình AI khác nhau ngay trong các công cụ coding agent và môi trường phát triển hàng ngày."
+  },
+  {
+   "id": "f6d8f6cbb29fd3f23c3f56dbc14fe6c79d1d3fa3",
+   "source": "hn",
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io",
+   "discussion_url": "https://news.ycombinator.com/item?id=50873078",
+   "score": 163,
+   "comments": 78,
+   "published_at": "2026-12-13T05:21:47Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Nghiên cứu công nghệ an toàn bộ nhớ cho C và C++ kiểm tra tại thời điểm biên dịch.",
+   "summary": "Safe C và Safe C++ là một tập con của chuẩn ISO C và C++ giúp loại bỏ các lỗi bộ nhớ phổ biến như con trỏ trọc thủng, toán tử con trỏ hay tham chiếu lơ lửng ngay tại thời điểm biên dịch. Công cụ này hoạt động như một trình kiểm tra tĩnh trong CI mà không làm thay đổi trình biên dịch hay luồng build hiện tại của bạn.",
+   "why_it_matters": "Cung cấp giải pháp đảm bảo an toàn bộ nhớ cho mã nguồn C/C++ bằng tĩnh hóa biên dịch mà không đòi hỏi phải viết lại toàn bộ hệ thống sang một ngôn ngữ mới như Rust."
+  },
+  {
+   "id": "c08711498615183e622ca0b12c76ae02fc1a8691",
+   "source": "github",
+   "title": "charmbracelet/crush: Glamourous agentic coding for all 💘",
+   "url": "https://github.com/charmbracelet/crush",
+   "discussion_url": null,
+   "score": 82,
+   "comments": 0,
+   "published_at": "2026-12-13T17:54:10.733283+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Glamourous agentic coding for all 💘",
+   "relevance": 8.0,
+   "reason": "Công cụ lập trình agentic giao diện dòng lệnh cho lập trình viên.",
+   "summary": "Crush là một giao diện dòng lệnh (CLI) lập trình tích hợp AI đa mô hình, hỗ trợ chuyển đổi linh hoạt giữa các LLM và tận dụng LSP để hiểu ngữ cảnh mã nguồn. Công cụ này mở rộng tính năng thông qua giao thức MCP, cho phép các máy chủ MCP đẩy sự kiện thời gian thực từ CI hoặc webhook trực tiếp vào phiên làm việc của bạn.",
+   "why_it_matters": "Tích hợp mượt mà các trợ lý AI trực tiếp vào terminal của bạn và kết nối với các tín hiệu CI/CD để tự động hóa quy trình phát triển backend và DevOps."
+  },
+  {
+   "id": "4aff7db928cd1cdc3b593a1bad18e8319ad99c67",
+   "source": "github",
+   "title": "openai/skills: Skills Catalog for Codex",
+   "url": "https://github.com/openai/skills",
+   "discussion_url": null,
+   "score": 76,
+   "comments": 0,
+   "published_at": "2026-12-13T17:54:10.733283+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Skills Catalog for Codex",
+   "relevance": 8.0,
+   "reason": "Bộ sưu tập kỹ năng và công cụ tích hợp sẵn cho mô hình lập trình Codex.",
+   "summary": "Kho lưu trữ này cung cấp danh mục các Skills Catalog dành cho Codex, bao gồm các tập hợp thư mục hướng dẫn, tập lệnh và tài nguyên giúp tác nhân AI thực hiện các tác vụ cụ thể. Các skill này có thể được quản lý và cài đặt trực tiếp thông qua công cụ dòng lệnh skill-installer.",
+   "why_it_matters": "Cung cấp các mẫu và cấu trúc chuẩn hóa để mở rộng khả năng của các coding agent trong việc tự động hóa các tác vụ phát triển phần mềm lặp đi lặp lại."
+  },
+  {
+   "id": "c916c64f99f3560f42e2df882aa443281dd7806d",
+   "source": "hn",
+   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "discussion_url": "https://news.ycombinator.com/item?id=50868134",
+   "score": 104,
+   "comments": 41,
+   "published_at": "2026-12-12T18:35:46Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Kỹ thuật phần cứng tự chế khai thác giao tiếp I²C trên thiết bị gia dụng thông minh.",
+   "summary": "Dự án này sử dụng một vi điều khiển Seeed XIAO ESP32-C3 kết nối vào bus I²C của cảm biến SEN63C bên trong thiết bị IKEA ALPSTUGA để ghi lại cấu hình độ bù nhiệt độ. Giải pháp phần cứng này giúp truyền toàn bộ dữ liệu cảm biến qua Wi-Fi vào Home Assistant thông qua ESPHome mà vẫn giữ nguyên hoàn toàn firmware và tính năng gốc của thiết bị.",
+   "why_it_matters": "Là một dự án phần cứng thực tế thú vị, kết hợp vi điều khiển và giao tiếp I²C để tinh chỉnh hệ thống IoT và tích hợp sâu vào hệ thống tự động hóa nhà thông minh."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 52,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 177,
+  "after_dedupe": 173,
+  "after_filter": 80,
+  "ai": "gemini",
+  "ai_tokens_in": 14029,
+  "ai_tokens_out": 5212,
+  "sent": 10,
+  "summarized": 10
+ }
+}
