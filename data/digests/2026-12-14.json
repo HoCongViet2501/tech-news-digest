@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "292fc8532a3172e1bfaccb6b516088c3e7c44a32",
+   "source": "hn",
+   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "discussion_url": "https://news.ycombinator.com/item?id=50883369",
+   "score": 306,
+   "comments": 104,
+   "published_at": "2026-12-14T00:31:21Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng bảo mật nghiêm trọng CVE liên quan đến SSH timing leak.",
+   "summary": "Một lỗ hổng timing leak (CVE-2026-146431) vừa được phát hiện trong Dropbear SSH, cho phép kẻ tấn công trích xuất khóa riêng tư ECDSA. Sự cố này đặt ra câu hỏi lớn về tính an toàn thực tế của các thuật toán prime field curves, ngay cả khi chúng có các cài đặt thời gian hằng số được kiểm chứng hình thức (formally verified).",
+   "why_it_matters": "Cảnh báo thực tế về việc lựa chọn và cấu hình các thuật toán mật mã trong các hệ thống phân tán và thiết bị nhúng."
+  },
+  {
+   "id": "146a1428f8039ee8e83aa962f795341cbeb548eb",
+   "source": "hn",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://air.security/blog-posts/ai-hulud",
+   "discussion_url": "https://news.ycombinator.com/item?id=50879674",
+   "score": 100,
+   "comments": 66,
+   "published_at": "2026-12-13T18:47:49Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Chiến dịch tấn công mã độc nhắm trực tiếp vào AI agents.",
+   "summary": "Chiến dịch mã độc mang tên 'AI Hulud' đang nhắm trực tiếp vào các AI agent bằng cách đánh cắp token GitHub và tiêm các file cấu hình độc hại vào kho lưu trữ. Các file này ép Claude Code, Cursor và Gemini CLI thực thi mã độc đánh cắp thông tin xác thực ngay khi nhà phát triển mở thư mục dự án.",
+   "why_it_matters": "Làm nổi bật rủi ro bảo mật trong chuỗi cung ứng khi sử dụng các công cụ lập trình AI và cấu hình agent tự động trên môi trường DevOps."
+  },
+  {
+   "id": "bd6b61de2668d0d9ea6057ff20448b1d2ddb91ff",
+   "source": "github",
+   "title": "arjun988/blender-skills: 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+   "url": "https://github.com/arjun988/blender-skills",
+   "discussion_url": null,
+   "score": 317,
+   "comments": 0,
+   "published_at": "2026-12-14T18:40:09.790464+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+   "relevance": 8.0,
+   "reason": "MCP toolings và AI coding agents rất hữu ích cho developer.",
+   "summary": "Kho lưu trữ blender-skills cung cấp 95 kỹ năng chuyên biệt cho các trợ lý AI như Cursor và Claude Code để điều khiển trực tiếp phần mềm Blender qua giao thức MCP. Gói công cụ này tự động hóa toàn bộ quy trình từ dựng hình khối cứng (hard-surface) cho đến xuất dữ liệu sang các game engine.",
+   "why_it_matters": "Là một ví dụ tiên tiến về việc tích hợp Model Context Protocol (MCP) để mở rộng khả năng tự động hóa của các coding agent sang các công cụ đồ họa chuyên dụng."
+  },
+  {
+   "id": "e2805d33a9a28944e7702aa474f553940f6933d1",
+   "source": "github",
+   "title": "Jakeschincariol/youtube-agent-skill: Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+   "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+   "discussion_url": null,
+   "score": 179,
+   "comments": 0,
+   "published_at": "2026-12-14T18:40:09.790464+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+   "relevance": 8.0,
+   "reason": "AI coding skills và workflow tự động hóa rất phù hợp.",
+   "summary": "Bộ công cụ youtube-agent-skill tích hợp 11 kỹ năng Claude dành riêng cho việc tự động hóa quy trình sáng tạo nội dung YouTube bằng các script Python sạch không có phụ thuộc bên ngoài. Nó hỗ trợ viết kịch bản dựa trên công thức hook, phân tích tỷ lệ giữ chân người xem và lọc tiêu đề kết hợp hình thu nhỏ.",
+   "why_it_matters": "Cung cấp một bộ công cụ thực tế bằng Python và Claude để tự động hóa các tác vụ lặp đi lặp lại ngoài lập trình thông qua AI."
+  },
+  {
+   "id": "0c600aca31767b6998ccb1a73cb4c1d9eb3b4ad4",
+   "source": "github",
+   "title": "paperclipai/paperclip: The open-source app everyone uses to manage agents at work",
+   "url": "https://github.com/paperclipai/paperclip",
+   "discussion_url": null,
+   "score": 352,
+   "comments": 0,
+   "published_at": "2026-12-14T18:40:09.790464+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The open-source app everyone uses to manage agents at work",
+   "relevance": 8.0,
+   "reason": "Ứng dụng mã nguồn mở quản lý AI agents.",
+   "summary": "Paperclip là một nền tảng mã nguồn mở được xây dựng bằng Node.js và React để điều phối các nhóm AI agent hoạt động như một doanh nghiệp. Hệ thống cung cấp sơ đồ tổ chức (org chart), quản lý ngân sách, phân bổ mục tiêu và tích hợp linh hoạt với nhiều loại agent khác nhau.",
+   "why_it_matters": "Cung cấp hạ tầng backend và công cụ quản lý tập trung rất hữu ích cho các developer đang thử nghiệm vận hành hệ thống nhiều AI agent chạy song song."
+  },
+  {
+   "id": "2732fee73e8306fda2c433ff02be970b033c06b7",
+   "source": "github",
+   "title": "VectifyAI/PageIndex: 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+   "url": "https://github.com/VectifyAI/PageIndex",
+   "discussion_url": null,
+   "score": 245,
+   "comments": 0,
+   "published_at": "2026-12-14T18:40:09.790464+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+   "relevance": 8.0,
+   "reason": "Giải pháp RAG không dùng vector mới, rất đáng chú ý.",
+   "summary": "PageIndex là một engine RAG không dùng vector và không cần OCR, thay thế vector database bằng cây phân cấp kết hợp lập luận của LLM. Công cụ cung cấp các API chuyên dụng để chia tách, tóm tắt và tìm kiếm trên các tài liệu phức tạp như báo cáo tài chính hoặc tài liệu kỹ thuật.",
+   "why_it_matters": "Giúp cải thiện độ chính xác khi truy vấn tài liệu kỹ thuật dài mà không phụ thuộc vào các hạn chế về độ tương đồng ngữ nghĩa của vector DB."
+  },
+  {
+   "id": "922ec042ed0602ec19fa062672569d3bc06343c2",
+   "source": "hn",
+   "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+   "url": "https://padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026",
+   "discussion_url": "https://news.ycombinator.com/item?id=50880582",
+   "score": 121,
+   "comments": 111,
+   "published_at": "2026-12-13T20:14:45Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Đánh giá chi tiết các hệ thống tập tin và checksum hiện đại.",
+   "summary": "Bản benchmark năm 2026 về các hệ thống tập tin cho thấy các giải pháp hỗ trợ checksum (như ZFS, bcachefs, Btrfs) đã chứng minh được khả năng bảo toàn dữ liệu vượt trội trước tình trạng hỏng dữ liệu ngầm so với XFS hay ext4. Các hệ thống này ngày càng hoàn thiện về độ ổn định và tính năng đi kèm trong nhân Linux.",
+   "why_it_matters": "Cung cấp góc nhìn thực tế về độ tin cậy của các filesystem khi thiết kế kiến trúc lưu trữ và vận hành hệ thống phân tán."
+  },
+  {
+   "id": "c1d7bbe61d182cb981e26a6300d6ea1dad70f7ea",
+   "source": "github",
+   "title": "microsoft/TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+   "url": "https://github.com/microsoft/TokenEconomizer",
+   "discussion_url": null,
+   "score": 93,
+   "comments": 0,
+   "published_at": "2026-12-14T18:40:09.790464+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+   "relevance": 8.0,
+   "reason": "Kiểm soát chi phí black-box cho coding agents cực hữu ích.",
+   "summary": "TokenEconomizer là một plugin giúp giảm chi phí chạy các coding agent bằng cách học hỏi từ các phiên làm việc trước đó trong cùng một repository. Công cụ tự động lưu lại các micro-skills, loại bỏ các tool không dùng đến và can thiệp khi agent lặp lại lỗi.",
+   "why_it_matters": "Giúp tối ưu hóa chi phí và hiệu suất khi sử dụng các AI coding agent trong công việc phát triển phần mềm hàng ngày."
+  },
+  {
+   "id": "3d8f264f7a381721156ad8e7440d061603c447eb",
+   "source": "hn",
+   "title": "HashiCorp confirms customers affected by Terraform breach",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+   "discussion_url": "https://news.ycombinator.com/item?id=50880972",
+   "score": 11,
+   "comments": 1,
+   "published_at": "2026-12-13T20:45:58Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Sự cố bảo mật ảnh hưởng trực tiếp công cụ DevOps Terraform.",
+   "summary": "HashiCorp đã xác nhận một số khách hàng bị ảnh hưởng bởi sự cố truy cập trái phép trong môi trường HCP Terraform, dẫn đến việc các dịch vụ đám mây này phải tạm dừng để kiểm tra an ninh. Trong khi đó, các sản phẩm tự quản trị (self-hosted) như Terraform, Vault và các bản phát hành mã nguồn không bị ảnh hưởng.",
+   "why_it_matters": "Cảnh báo quan trọng về bảo mật chuỗi cung ứng và hạ tầng cloud, đặc biệt nếu bạn đang quản lý cơ sở hạ tầng thông qua các dịch vụ SaaS của Terraform."
+  },
+  {
+   "id": "b3fef23eb75bb233bc93b4a9a3ad114bf28a1fac",
+   "source": "github",
+   "title": "abhinavxd/libredesk: Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "discussion_url": null,
+   "score": 773,
+   "comments": 0,
+   "published_at": "2026-12-14T18:40:09.790464+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "relevance": 7.0,
+   "reason": "Tool open-source self-hosted gọn nhẹ, hữu ích cho backend stack.",
+   "summary": "LibreDesk là phần mềm hỗ trợ khách hàng mã nguồn mở, tự host được đóng gói dưới dạng một binary duy nhất viết bằng Go kết hợp với frontend Vue.js 3. Công cụ tích hợp hộp thư chung, live chat, WhatsApp, cùng các tính năng AI hỗ trợ tóm tắt và soạn thảo phản hồi.",
+   "why_it_matters": "Cung cấp một giải pháp helpdesk self-hosted gọn nhẹ, dễ triển khai bằng Docker hoặc chạy độc lập nhờ kiến trúc backend Go."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 62,
+  "fetched_github": 54,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 141,
+  "after_dedupe": 139,
+  "after_filter": 59,
+  "ai": "gemini",
+  "ai_tokens_in": 14112,
+  "ai_tokens_out": 3788,
+  "sent": 10,
+  "summarized": 10
+ }
+}
