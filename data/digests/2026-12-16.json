@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "1fb256ce62b78d40de29de3e5fd15a4d696f7982",
+   "source": "github",
+   "title": "cursor/plugins: Cursor plugin specification and official plugins",
+   "url": "https://github.com/cursor/plugins",
+   "discussion_url": null,
+   "score": 780,
+   "comments": 0,
+   "published_at": "2026-12-16T00:43:33.797579+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Cursor plugin specification and official plugins",
+   "relevance": 9.0,
+   "reason": "Đặc tả plugin chính thức cho Cursor, rất hữu ích cho lập trình viên.",
+   "summary": "Cursor công bố một bộ spec plugin và các plugin chính thức cho các công cụ và SaaS phổ biến. Mỗi plugin nằm trong một thư mục riêng với file manifest .cursor-plugin/plugin.json. Danh sách bao gồm các plugin cho CI, review PR, tài liệu, tích hợp Google và các công cụ AI như Thermos và Ralph Loop.",
+   "why_it_matters": "Giúp developer nhanh chóng tích hợp AI vào workflow CI/CD, review code và công cụ dev khác, tăng năng suất phát triển."
+  },
+  {
+   "id": "64509c1fae741ea3d3c33cc4f69ff50cafc34dcc",
+   "source": "hn",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br?lang=en",
+   "discussion_url": "https://news.ycombinator.com/item?id=50899739",
+   "score": 112,
+   "comments": 56,
+   "published_at": "2026-12-15T01:24:02Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "MCP server từ Nubank phục vụ cho AI agents, đúng xu hướng quan tâm.",
+   "summary": "Nubank ra mắt server MCP cho phép các AI agents kết nối tới tài khoản và thẻ, xem số dư, thực hiện thanh toán Pix sau khi người dùng xác nhận trong app. Người dùng có thể đặt giới hạn giao dịch hàng ngày và hằng lần, và có thể thu hồi quyền truy cập bất kỳ lúc nào.",
+   "why_it_matters": "Cho phép xây dựng các bot tài chính tự động, hỗ trợ quy trình thanh toán trong các công cụ developer mà vẫn giữ kiểm soát bảo mật."
+  },
+  {
+   "id": "369731e9ece2dde66d8704b6a9f8bb8bcf3c5e72",
+   "source": "github",
+   "title": "aquasecurity/trivy: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "url": "https://github.com/aquasecurity/trivy",
+   "discussion_url": null,
+   "score": 48,
+   "comments": 0,
+   "published_at": "2026-12-16T00:43:33.797579+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "relevance": 9.0,
+   "reason": "Công cụ bảo mật Kubernetes và container thiết yếu cho DevOps.",
+   "summary": "Trivy là một công cụ scanner bảo mật đa năng, có thể quét Image container, filesystem, repo Git, VM image và Kubernetes. Nó phát hiện CVE, secret, misconfiguration, SBOM và license, và hỗ trợ cài đặt qua brew, Docker, binary và tích hợp với GitHub Actions, Kubernetes operator và VS Code plugin.",
+   "why_it_matters": "Developer có thể dễ dàng thêm kiểm tra bảo mật vào pipeline CI/CD, giảm rủi ro khi triển khai microservice và hạ tầng Kubernetes."
+  },
+  {
+   "id": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
+   "source": "lobsters",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "discussion_url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
+   "score": 84,
+   "comments": 22,
+   "published_at": "2026-12-14T20:56:49.280000-06:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [
+    "hn"
+   ],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Bài viết hữu ích về ngôn ngữ Go trong kỷ nguyên AI.",
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "e220ad7276fb3ecad6ed25a5bedaeefc54102eaa",
+   "source": "github",
+   "title": "AgnesAI-Labs/agnes-harness: Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+   "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+   "discussion_url": null,
+   "score": 182,
+   "comments": 0,
+   "published_at": "2026-12-16T00:43:33.797579+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+   "relevance": 8.0,
+   "reason": "Agent harness mã nguồn mở rất phù hợp với developer làm AI.",
+   "summary": "Agnes Harness (AGH) là một framework mã nguồn mở cho phép xây dựng và chạy các AI agent trong môi trường thực tế, với mô hình LLM là \"brain\", Agnes Sys1 là \"cerebellum\", và MHS là \"body\". Hệ thống dựa trên plugin để kết nối mô hình, công cụ, trạng thái tác vụ và giao diện doanh nghiệp, và không phải là dịch vụ host hay sandbox cho mã không đáng tin cậy.",
+   "why_it_matters": "Cung cấp nền tảng an toàn để triển khai agent AI vào quy trình DevOps và FDE, giúp tự động hoá tích hợp hệ thống và kiểm soát hành vi agent."
+  },
+  {
+   "id": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
+   "source": "hn",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "discussion_url": "https://news.ycombinator.com/item?id=50906571",
+   "score": 560,
+   "comments": 215,
+   "published_at": "2026-12-15T16:03:32Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Lỗ hổng zero-day trên iOS quan trọng đối với bảo mật.",
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "38a27cda5d40aea599980817fb63a932bc50f204",
+   "source": "hn",
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70",
+   "discussion_url": "https://news.ycombinator.com/item?id=50893962",
+   "score": 401,
+   "comments": 176,
+   "published_at": "2026-12-14T18:00:33Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Kỹ thuật tối ưu hiệu năng và xử lý hệ thống sâu.",
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "30941bf49c3a565000fa7fae0e93139983a3f26f",
+   "source": "hn",
+   "title": "Perplexity: The Browser in the Agent API",
+   "url": "https://perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "discussion_url": "https://news.ycombinator.com/item?id=50905922",
+   "score": 56,
+   "comments": 29,
+   "published_at": "2026-12-15T15:13:59Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Tích hợp trình duyệt với agent API từ Perplexity.",
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "2e8a64d0e7e2e45718bfa3bb5c69681601a2e1b9",
+   "source": "github",
+   "title": "vxcontrol/pentagi: Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+   "url": "https://github.com/vxcontrol/pentagi",
+   "discussion_url": null,
+   "score": 72,
+   "comments": 0,
+   "published_at": "2026-12-16T00:43:33.797579+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+   "relevance": 8.0,
+   "reason": "Hệ thống AI tự động kiểm thử xâm nhập.",
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "c6fd25b449cf6dbcf09aff410a9af8049200df98",
+   "source": "github",
+   "title": "openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+   "url": "https://github.com/openclaw/openclaw",
+   "discussion_url": null,
+   "score": 128,
+   "comments": 0,
+   "published_at": "2026-12-16T00:43:33.797579+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+   "relevance": 7.0,
+   "reason": "Framework AI agent đa nền tảng thú vị.",
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "stats": {
+  "fetched_hn": 89,
+  "fetched_github": 50,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 164,
+  "after_dedupe": 155,
+  "after_filter": 62,
+  "ai": "gemini",
+  "ai_tokens_in": 8643,
+  "ai_tokens_out": 3590,
+  "sent": 10,
+  "summarized": 4
+ }
+}
