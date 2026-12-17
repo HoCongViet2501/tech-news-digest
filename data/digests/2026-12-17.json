@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "id": "30905c3403f9ca5b835763620addea9619a728f3",
+   "source": "github",
+   "title": "wshobson/agents: Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+   "url": "https://github.com/wshobson/agents",
+   "discussion_url": null,
+   "score": 221,
+   "comments": 0,
+   "published_at": "2026-12-17T10:57:54.345827+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+   "relevance": 9.0,
+   "reason": "Công cụ AI developer hỗ trợ Claude Code, Cursor và GitHub Copilot.",
+   "summary": "Kho mã nguồn này cung cấp một tập hợp các plugin, agent, skill và câu lệnh được viết một lần duy nhất bằng Markdown theo định dạng plugin của Claude Code. Các trình chuyển đổi (adapters) tự động tạo ra cấu hình tương thích cho nhiều công cụ coding khác nhau như Cursor, GitHub Copilot, Codex CLI và OpenCode.",
+   "why_it_matters": "Công cụ này giúp bạn chuẩn hóa và tái sử dụng cấu hình các AI coding assistant trên nhiều môi trường phát triển khác nhau mà không phải viết lại từ đầu."
+  },
+  {
+   "id": "82c50b68cd11c9c40cff81d22178aec5c3911b4a",
+   "source": "hn",
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+   "discussion_url": "https://news.ycombinator.com/item?id=50923985",
+   "score": 297,
+   "comments": 79,
+   "published_at": "2026-12-16T18:45:47Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Sự cố bảo mật rò rỉ cơ sở dữ liệu Redis quan trọng.",
+   "summary": "Redis xác nhận một sự cố bảo mật xảy ra vào giữa tháng 12/2026 khi kẻ tấn công lợi dụng các token GitHub bị xâm phạm để chạy mã độc trong CI/CD workflows. Kẻ tấn công đã truy cập thành công dữ liệu backup nhỏ từ 26 cơ sở dữ liệu khách hàng dùng thử, đồng thời Redis đã tiến hành thu hồi các khóa ký, khóa GitHub App và cập nhật lại quy trình bảo mật.",
+   "why_it_matters": "Sự cố này nhấn mạnh tầm quan trọng của việc bảo mật hệ thống CI/CD và quản lý token truy cập trong cơ sở hạ tầng cloud."
+  },
+  {
+   "id": "b5bd8a025f35173b6ba67256eed24997e0662bcd",
+   "source": "hn",
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "discussion_url": "https://news.ycombinator.com/item?id=50928210",
+   "score": 187,
+   "comments": 60,
+   "published_at": "2026-12-17T00:04:32Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng leo thang đặc quyền nghiêm trọng trên kernel Linux.",
+   "summary": "Lỗ hổng leo thang đặc quyền CVE-2026-145930 có tên 'Dirty Wrap' đã được phát hiện trong module kTLS của nhân Linux từ phiên bản v4.20 đến v7.4-rc6. Lỗi này cho phép người dùng không có quyền đặc quyền ghi đè lên page cache của các tệp chỉ đọc, từ đó chiếm quyền root trên hệ thống.",
+   "why_it_matters": "Đây là lỗ hổng kernel nghiêm trọng đòi hỏi bạn phải kiểm tra và cập nhật bản vá ngay lập tức cho các cụm server và container đang quản lý."
+  },
+  {
+   "id": "58537003ec58d2ea0926e940d8b60d2aeb0df85e",
+   "source": "github",
+   "title": "argoproj/argo-rollouts: Progressive Delivery for Kubernetes",
+   "url": "https://github.com/argoproj/argo-rollouts",
+   "discussion_url": null,
+   "score": 0,
+   "comments": 0,
+   "published_at": "2026-12-17T10:57:54.345827+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Progressive Delivery for Kubernetes",
+   "relevance": 9.0,
+   "reason": "Công cụ triển khai Progressive Delivery trên Kubernetes.",
+   "summary": "Argo Rollouts là một Kubernetes controller cung cấp các chiến lược phát hành tiến bộ như canary, blue-green và kiểm tra tự động dựa trên số liệu. Công cụ này tích hợp chặt chẽ với các ingress controller và service mesh để điều phối lưu lượng truy cập và tự động rollback khi phát hiện lỗi.",
+   "why_it_matters": "Nó giải quyết các hạn chế của tính năng rolling update mặc định trong Kubernetes, giúp bạn triển khai ứng dụng trên production một cách an toàn và kiểm soát được phạm vi ảnh hưởng."
+  },
+  {
+   "id": "bfbf32c9cff73ba561d8a5c2dd2d52895fbf6525",
+   "source": "github",
+   "title": "promptfoo/promptfoo: Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "discussion_url": null,
+   "score": 52,
+   "comments": 0,
+   "published_at": "2026-12-17T10:57:54.345827+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+   "relevance": 9.0,
+   "reason": "Công cụ kiểm thử bảo mật, red teaming và đánh giá RAG/LLM cho CI/CD.",
+   "summary": "Promptfoo là thư viện và CLI mã nguồn mở dùng để kiểm thử, đánh giá tự động và quét lỗ hổng bảo mật (red teaming) cho các ứng dụng LLM. Công cụ này cho phép chạy đánh giá ngoại tuyến cục bộ và tích hợp dễ dàng vào quy trình CI/CD để kiểm tra các prompt và agent.",
+   "why_it_matters": "Công cụ này cung cấp một cách tiếp cận mang tính kỹ thuật để kiểm tra và đảm bảo độ tin cậy của các tính năng tích hợp AI trước khi đưa lên môi trường production."
+  },
+  {
+   "id": "bd455bef06510736ddd9fb437081c31e708dffec",
+   "source": "github",
+   "title": "sqfcyily/deva: 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。",
+   "url": "https://github.com/sqfcyily/deva",
+   "discussion_url": null,
+   "score": 82,
+   "comments": 0,
+   "published_at": "2026-12-17T10:57:54.345827+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。",
+   "relevance": 8.0,
+   "reason": "Trợ lý AI hội thoại mã nguồn mở, tích hợp Agent dễ dàng.",
+   "summary": "Deva là một desktop AI agent chạy trực tiếp trên máy local, cung cấp giao diện trò chuyện để tự động hóa các tác vụ từ nghiên cứu, code đến triển khai. Công cụ hỗ trợ cấu trúc đa tác nhân (multi-agent), tích hợp MCP service, skill tùy chỉnh và cho phép chạy ngầm các nhiệm vụ phức tạp.",
+   "why_it_matters": "Giúp bạn tối ưu hóa quy trình làm việc hàng ngày với một trợ lý AI chạy local có thể điều phối nhiều tác nhân để xử lý các tác vụ phát triển phần mềm và DevOps."
+  },
+  {
+   "id": "a67bb1d63acc7d23977cc1ab290fdf626f3b42cd",
+   "source": "github",
+   "title": "HelixDB/helix-foundry: Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+   "url": "https://github.com/HelixDB/helix-foundry",
+   "discussion_url": null,
+   "score": 78,
+   "comments": 0,
+   "published_at": "2026-12-17T10:57:54.345827+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+   "relevance": 8.0,
+   "reason": "Công cụ AI Agent xây dựng ontology và đồ thị dữ liệu cho HelixDB.",
+   "summary": "Helix Foundry là một công cụ xây dựng knowledge graph hỗ trợ mã nguồn mở, cho phép kết nối cơ sở dữ liệu, công cụ và tài liệu thành một ontology duy nhất. Một agent AI sẽ tự động phân tích và tạo dựng đồ thị tri thức, giúp các AI agent và đội ngũ dễ dàng truy vấn dữ liệu kèm theo nguồn gốc chính xác.",
+   "why_it_matters": "Cung cấp một giải pháp quản lý tri thức nội bộ và ngữ cảnh cho AI agent, rất hữu ích khi bạn xây dựng các hệ thống backend kết hợp dữ liệu phân tán."
+  },
+  {
+   "id": "2df8df67d9e5642c47192c2bab50bf11c9b33f93",
+   "source": "github",
+   "title": "jamwithai/production-agentic-rag-course",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "discussion_url": null,
+   "score": 173,
+   "comments": 0,
+   "published_at": "2026-12-17T10:57:54.345827+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Khóa học thực chiến về xây dựng hệ thống Agentic RAG.",
+   "summary": "Đây là một khóa học thực hành xây dựng hệ thống RAG (Retrieval-Augmented Generation) cấp độ production bằng cách tạo ra một trợ lý nghiên cứu tự động. Khóa học bao gồm việc thiết lập hạ tầng với Docker, FastAPI, PostgreSQL, OpenSearch, kết hợp tìm kiếm từ khóa BM25 và vector search, cùng với các tính năng agentic RAG nâng cao.",
+   "why_it_matters": "Trang bị cho bạn các kỹ thuật xây dựng hệ thống RAG chuẩn production từ nền tảng tìm kiếm cốt lõi đến giám sát bằng Langfuse, phù hợp với kiến trúc backend hiện đại."
+  },
+  {
+   "id": "6e2da97c3f7a3b091809962050c76c5ad5639f01",
+   "source": "hn",
+   "title": "Decoupling the Unix Dynamic Linker from the C Library",
+   "url": "https://arxiv.org/abs/2612.23815",
+   "discussion_url": "https://news.ycombinator.com/item?id=50919789",
+   "score": 220,
+   "comments": 81,
+   "published_at": "2026-12-16T14:01:47Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Phân tích kỹ thuật sâu về Unix Dynamic Linker và C Library.",
+   "summary": "Bài báo nghiên cứu này đề xuất phương pháp tách rời Unix dynamic linker (loader) ra khỏi C library (libc) bằng cách định nghĩa một giao diện công cộng nhỏ gọn giữa chúng. Nghiên cứu chứng minh tính khả thi trên glibc, musl và FreeBSD, mở ra khả năng phát triển các loader mới với các tính năng bảo mật nâng cao mà không cần thay đổi libc.",
+   "why_it_matters": "Cung cấp góc nhìn sâu sắc về hệ thống phân tán cấp thấp và cách quản lý tiến trình, hữu ích cho những ai quan tâm đến tối ưu hóa hiệu năng hệ điều hành và system design."
+  },
+  {
+   "id": "2d9977f04113d35fbdd7c204090293eebbd1d52a",
+   "source": "github",
+   "title": "Wei-Shaw/sub2api: Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+   "url": "https://github.com/Wei-Shaw/sub2api",
+   "discussion_url": null,
+   "score": 104,
+   "comments": 0,
+   "published_at": "2026-12-17T10:57:54.345827+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+   "relevance": 8.0,
+   "reason": "Dịch vụ trung gian API mã nguồn mở quản lý nhiều nhà cung cấp LLM.",
+   "summary": "Sub2API là một dịch vụ API gateway mã nguồn mở giúp gom nhóm các gói đăng ký Claude, OpenAI, Gemini và Grok thành một điểm truy cập duy nhất tương thích với OpenAI/Anthropic protocol. Hệ thống hỗ trợ định tuyến thời gian thực theo độ trễ và tự động chuyển đổi dự phòng (failover) nhằm tối ưu chi phí và đảm bảo độ ổn định.",
+   "why_it_matters": "Giúp bạn tích hợp và quản lý nhiều mô hình AI khác nhau thông qua một endpoint duy nhất với độ sẵn sàng cao, tiết kiệm chi phí trong quá trình phát triển ứng dụng tích hợp LLM."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 94,
+  "fetched_github": 48,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 167,
+  "after_dedupe": 158,
+  "after_filter": 77,
+  "ai": "gemini",
+  "ai_tokens_in": 15494,
+  "ai_tokens_out": 4118,
+  "sent": 10,
+  "summarized": 10
+ }
+}
