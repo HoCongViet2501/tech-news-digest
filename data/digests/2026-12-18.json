@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "b2038f33b6766e3989363e25290f36838e87182f",
+   "source": "hn",
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "discussion_url": "https://news.ycombinator.com/item?id=50942394",
+   "score": 293,
+   "comments": 77,
+   "published_at": "2026-12-17T20:44:55Z",
+   "tags": [],
+   "also_on": [],
+   "description": "https://cert.europa.eu/publications/security-advisories/2026...",
+   "relevance": 9.0,
+   "reason": "Lỗ hổng bảo mật nghiêm trọng bypass xác thực Keycloak.",
+   "summary": "Keycloak đã phát hành phiên bản 26.8.3 để vá lỗ hổng bypass xác thực và chiếm đoạt tài khoản nghiêm trọng. Lỗ hổng này ảnh hưởng đến các realm sử dụng tính năng identity brokering thông qua các nhà cung cấp bên ngoài như Google hoặc Entra ID.",
+   "why_it_matters": "Là một lập trình viên backend xử lý hệ thống phân tán và bảo mật, bạn cần cập nhật Keycloak ngay lập tức nếu ứng dụng của mình sử dụng các luồng tích hợp xác thực liên kết."
+  },
+  {
+   "id": "867f4f31e36a85c67c64563df247adb1e3ee12d1",
+   "source": "hn",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "discussion_url": "https://news.ycombinator.com/item?id=50936130",
+   "score": 228,
+   "comments": 92,
+   "published_at": "2026-12-17T14:22:02Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng command injection qua shell escaping trong PHP.",
+   "summary": "Một lỗ hổng command injection mới (CVE-2026-128988) trong cách PHP xử lý việc escape shell cho các charset đa byte đã được phát hiện. Kẻ tấn công có thể lợi dụng sự khác biệt về mã hóa giữa PHP và shell bên dưới để thực thi câu lệnh tùy ý thông qua các hàm như mail() hoặc escapeshellcmd().",
+   "why_it_matters": "Lỗ hổng này liên quan trực tiếp đến bảo mật ứng dụng web và xử lý đầu vào, đòi hỏi bạn phải rà soát lại cách các dịch vụ backend gọi lệnh hệ thống từ PHP."
+  },
+  {
+   "id": "b2935d86292ca82d7cb2edb5f48bdbf36a1fbf9c",
+   "source": "hn",
+   "title": "Go 1.28 Release Candidate is released",
+   "url": "https://go.dev/doc/go1.28",
+   "discussion_url": "https://news.ycombinator.com/item?id=50938897",
+   "score": 174,
+   "comments": 71,
+   "published_at": "2026-12-17T17:08:18Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Go 1.28 Release Candidate ra mắt, quan trọng cho dev Go.",
+   "summary": "Bản phát hành Go 1.28 Release Candidate mang đến nhiều cải tiến lớn bao gồm tối ưu tốc độ build nhanh hơn 20%, suy luận loại tốt hơn cho composite literal, và các API SIMD mới. Phiên bản này cũng cải thiện bộ nhớ, tinh chỉnh cơ chế gom kết nối HTTP, và bổ sung các thử nghiệm công cụ như static analyzer tùy chỉnh.",
+   "why_it_matters": "Những cải tiến về hiệu suất build, quản lý bộ nhớ và kết nối mạng trong Go 1.28 giúp tối ưu hóa đáng kể vòng đời phát triển và hiệu năng vận hành cho các dịch vụ backend viết bằng Go."
+  },
+  {
+   "id": "2c21e7b3471dc7b939861e984e35721b16edbb2f",
+   "source": "github",
+   "title": "skyhook-io/radar: The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+   "url": "https://github.com/skyhook-io/radar",
+   "discussion_url": null,
+   "score": 17,
+   "comments": 0,
+   "published_at": "2026-12-18T10:18:33.723356+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+   "relevance": 9.0,
+   "reason": "Kubernetes UI tích hợp MCP server cho AI agent viết bằng Go.",
+   "summary": "Radar là một giao diện quản lý Kubernetes nguồn mở mã nguồn đơn (single binary) hỗ trợ trực quan hóa sự cố, topology, dòng thời gian sự kiện và tích hợp sẵn máy chủ MCP cho các AI agent. Công cụ này cho phép các agent truy vấn dữ liệu cluster trực tiếp để chẩn đoán sự cố nhanh hơn gấp 3 lần so với dùng kubectl thuần.",
+   "why_it_matters": "Đây là một công cụ DevOps và AI cực kỳ thiết thực, kết hợp hoàn hảo giữa quản trị Kubernetes và trợura AI dựa trên giao thức MCP để tăng tốc độ gỡ lỗi hệ thống."
+  },
+  {
+   "id": "ec53a5e31a7508bccb2ed1521818584d04e5737a",
+   "source": "github",
+   "title": "argoproj/argo-workflows: Workflow Engine for Kubernetes",
+   "url": "https://github.com/argoproj/argo-workflows",
+   "discussion_url": null,
+   "score": 5,
+   "comments": 0,
+   "published_at": "2026-12-18T10:18:33.723356+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Workflow Engine for Kubernetes",
+   "relevance": 9.0,
+   "reason": "Workflow Engine tiêu chuẩn cho Kubernetes CI/CD.",
+   "summary": "Argo Workflows là engine điều phối công việc dạng container gốc phổ biến trên Kubernetes, cho phép lập lịch và chạy các tác vụ song song phức tạp thông qua CRD. Dự án cung cấp nhiều SDK đa ngôn ngữ như Python, Go, Java và TypeScript cùng khả năng tích hợp linh hoạt cho các quy trình CI/CD hoặc xử lý dữ liệu.",
+   "why_it_matters": "Công cụ này rất hữu ích cho các kỹ sư DevOps khi cần xây dựng các pipeline CI/CD mạnh mẽ, chạy các tác vụ xử lý dữ liệu nặng hoặc mô hình ML tự động hóa trên hạ tầng Kubernetes."
+  },
+  {
+   "id": "e862a90635c7f8f717ce482e235df1acc892066f",
+   "source": "github",
+   "title": "kedacore/keda: KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+   "url": "https://github.com/kedacore/keda",
+   "discussion_url": null,
+   "score": 5,
+   "comments": 0,
+   "published_at": "2026-12-18T10:18:33.723356+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+   "relevance": 9.0,
+   "reason": "Công cụ autoscaling dựa trên sự kiện cực kỳ quan trọng cho K8s.",
+   "summary": "KEDA là một thành phần autoscaling dựa trên Kubernetes, cho phép mở rộng quy mô chi tiết (kể cả scale to/from zero) cho các workload dựa trên sự kiện. Nó hoạt động như một Metrics Server, tích hợp với Horizontal Pod Autoscaler và không cần phụ thuộc bên ngoài, đồng thời là dự án CNCF đã tốt nghiệp. Người dùng có thể triển khai KEDA qua Helm, Operator Hub hoặc file YAML và có nhiều mẫu quickstart cho RabbitMQ, Azure Functions, Kafka, v.v.",
+   "why_it_matters": "Giúp developer DevOps tối ưu tài nguyên Kubernetes khi chạy các microservice event‑driven, giảm chi phí và độ phức tạp trong việc cấu hình autoscaling."
+  },
+  {
+   "id": "329aa057841bfb6447c5b65e57e687355584254f",
+   "source": "hn",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5",
+   "discussion_url": "https://news.ycombinator.com/item?id=50940325",
+   "score": 1048,
+   "comments": 289,
+   "published_at": "2026-12-17T18:33:57Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Mô hình AI mới từ Mistral rất hữu ích cho developer.",
+   "summary": "Mistral AI công bố hai mô hình mở cực kỳ hiệu quả mang tên NemoChonks: Mistral 5 Nano (7B active, 95B tổng tham số) và Mistral 5 Flash (24B active, 422B tổng tham số). Hai mô hình cung cấp hiệu năng lớp đầu tiên ở kích thước và chi phí thấp, nổi bật trong phòng thủ cyber và tỷ lệ từ chối nhiệm vụ độc hại, đồng thời cho phép chạy trên một GPU NVIDIA Hopper hoặc qua API với giá token đã công bố. Chúng được phát hành dưới giấy phép Open‑Weight 5 (MIT‑like) và hiện ở giai đoạn preview.",
+   "why_it_matters": "Developer quan tâm AI có thể dùng các mô hình này để chạy các coding agents hoặc công cụ LLM nội bộ với chi phí thấp và khả năng tùy chỉnh cao."
+  },
+  {
+   "id": "92705331275526a8e0b1d0b4ec156bfb5025973f",
+   "source": "github",
+   "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "discussion_url": null,
+   "score": 1215,
+   "comments": 0,
+   "published_at": "2026-12-18T10:18:33.723356+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+   "relevance": 8.0,
+   "reason": "Công cụ reverse engineer ứng dụng và binary cực kỳ thú vị.",
+   "summary": "REA (Reverse Engineer Anything) cho phép các AI agent phân tích sâu các binary gốc, ứng dụng JavaScript/Electron, .NET, website và thậm chí firmware, sử dụng công cụ như Hopper, Ghidra, IDA. Agent có thể hỏi REA về một tính năng, nhận bằng chứng mã nguồn và ngay lập tức xây dựng lại phiên bản cho dự án của mình; quá trình chạy trên máy cá nhân và kết nối qua MCP hoặc CLI. Cài đặt nhanh bằng lệnh npx rea‑agents và hỗ trợ nhiều ngôn ngữ giao diện.",
+   "why_it_matters": "Giúp developer nhanh chóng hiểu và tái sử dụng tính năng của phần mềm bên thứ ba, giảm thời gian reverse‑engineering khi xây dựng hoặc cải tiến sản phẩm."
+  },
+  {
+   "id": "18774892d75499bac4d799056566eddf89982f2b",
+   "source": "github",
+   "title": "truefoundry/trueforge: The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+   "url": "https://github.com/truefoundry/trueforge",
+   "discussion_url": null,
+   "score": 279,
+   "comments": 0,
+   "published_at": "2026-12-18T10:18:33.723356+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+   "relevance": 8.0,
+   "reason": "Runtime layer mã nguồn mở để xây dựng LLM agent.",
+   "summary": "TrueForge là một harness mã nguồn mở cho phép triển khai và vận hành LLM agents, tự động quản lý vòng lặp gọi mô hình, công cụ MCP, kỹ năng, sandbox, phê duyệt và ngữ cảnh. Cung cấp UI chat, API HTTP với SDK TypeScript và UI embeddable, hỗ trợ bất kỳ nhà cung cấp mô hình nào (OpenAI, Anthropic, Gemini, v.v.) và cho phép cấu hình catalog cho mô hình, công cụ và sandbox. Chạy ở chế độ local (SQLite) hoặc hosted (Postgres + Redis) qua Docker Compose, Helm hoặc Railway.",
+   "why_it_matters": "Developer có thể dùng TrueForge để nhanh chóng xây dựng các coding agents hoặc công cụ AI nội bộ với sandbox an toàn và tích hợp TypeScript, phù hợp với workflow DevOps."
+  },
+  {
+   "id": "ecfcda1139607cd14ceab6e391a77492fa3408f6",
+   "source": "github",
+   "title": "gofiber/fiber: ⚡️ Express inspired web framework written in Go",
+   "url": "https://github.com/gofiber/fiber",
+   "discussion_url": null,
+   "score": 385,
+   "comments": 0,
+   "published_at": "2026-12-18T10:18:33.723356+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "⚡️ Express inspired web framework written in Go",
+   "relevance": 8.0,
+   "reason": "Web framework hiệu năng cao viết bằng Go.",
+   "summary": "Fiber là một framework web cho Go, lấy cảm hứng từ Express và xây dựng trên Fasthttp – engine HTTP nhanh nhất cho Go. Nó tối ưu hiệu năng với zero memory allocation, hỗ trợ routing, middleware, WebSocket, SSE, rate limiter và nhiều tính năng khác, đồng thời cung cấp CLI để chuyển dự án từ v2 lên v3. Cài đặt qua go get và yêu cầu Go 1.26+, Fiber hướng tới các developer chuyển từ Node.js/Express sang Go để giảm thời gian học và triển khai microservice nhanh chóng.",
+   "why_it_matters": "Giúp full‑stack developer sử dụng kiến thức Express quen thuộc để xây dựng dịch vụ Go hiệu suất cao, hỗ trợ nhanh việc chuyển đổi ngăn xếp công nghệ."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 99,
+  "fetched_github": 44,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 168,
+  "after_dedupe": 161,
+  "after_filter": 80,
+  "ai": "gemini",
+  "ai_tokens_in": 12936,
+  "ai_tokens_out": 5323,
+  "sent": 10,
+  "summarized": 10
+ }
+}
