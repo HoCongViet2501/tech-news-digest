@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "e2820020cd6d32b258f6f4536b58e81fe49dc5e8",
+   "source": "github",
+   "title": "BerriAI/litellm: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "url": "https://github.com/BerriAI/litellm",
+   "discussion_url": null,
+   "score": 74,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "relevance": 9.0,
+   "reason": "AI Gateway tối ưu hiệu suất với core Rust, hỗ trợ nhiều LLM.",
+   "summary": "LiteLLM là một AI Gateway mã nguồn mở cung cấp giao diện chuẩn OpenAI thống nhất để gọi tới hơn 100 nhà cung cấp LLM khác nhau. Công cụ hỗ trợ cả Python SDK lẫn triển khai dưới dạng Proxy Server với các tính năng quản lý production như cân bằng tải, theo dõi chi phí và kiểm soát hạn mức.",
+   "why_it_matters": "Công cụ này giúp bạn dễ dàng tích hợp và chuyển đổi giữa nhiều LLM backend trong các ứng dụng full-stack hoặc hệ thống phân tán mà không phải loay hoay với các SDK riêng lẻ."
+  },
+  {
+   "id": "2cd8b720a2d572c1a0601ccf92609a87995d672b",
+   "source": "github",
+   "title": "golang/go: The Go programming language",
+   "url": "https://github.com/golang/go",
+   "discussion_url": null,
+   "score": 55,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "The Go programming language",
+   "relevance": 9.0,
+   "reason": "Kho lưu trữ mã nguồn ngôn ngữ lập trình Go chính thức.",
+   "summary": "Go là một ngôn ngữ lập trình mã nguồn mở, biên dịch tĩnh, được thiết kế để xây dựng phần mềm đơn giản, đáng tin cậy và hiệu suất cao. Kho lưu trữ mã nguồn chính thức được đặt trên Google Source với một bản mirror đồng bộ trên GitHub.",
+   "why_it_matters": "Cung cấp nền tảng ngôn ngữ cốt lõi để xây dựng các dịch vụ backend, hệ thống phân tán và các công cụ DevOps hiệu suất cao."
+  },
+  {
+   "id": "9846d6d6f7aa7a2bc547866e15d786f31a081fda",
+   "source": "github",
+   "title": "google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "discussion_url": null,
+   "score": 718,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "relevance": 8.0,
+   "reason": "Thư viện và SDK cho mô hình AI và agent, rất phù hợp công việc.",
+   "summary": "Thư viện này cung cấp các \"skills\" nhẹ nhàng giúp bổ sung bối cảnh kỹ thuật và cập nhật best practices cho các mô hình Gemini API và SDK. Giải pháp này giúp thu hẹp khoảng cách kiến thức của LLM, cải thiện đáng kể độ chính xác khi sinh mã cho các API tích hợp.",
+   "why_it_matters": "Hỗ trợ đắc lực cho các AI coding agent của bạn nắm bắt chính xác các API mới nhất của Gemini, giúp tăng tốc độ viết code ứng dụng AI."
+  },
+  {
+   "id": "519ff9d3faffb4888b2c51d0e8edd87a5c8cda06",
+   "source": "github",
+   "title": "0x4m4/hexstrike-ai: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "discussion_url": null,
+   "score": 654,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security…",
+   "relevance": 8.0,
+   "reason": "MCP server tích hợp AI agent chạy các công cụ cybersecurity tự động.",
+   "summary": "HexStrike AI MCP v6.0 là một framework kiểm thử xâm nhập tự động dựa trên kiến trúc Model Context Protocol (MCP), cho phép các AI agent tích hợp sẵn hơn 150 công cụ bảo mật. Hệ thống bao gồm nhiều agent tự động chuyên biệt phục vụ cho việc quét lỗ hổng, tìm kiếm bug bounty và phân tích mã nguồn.",
+   "why_it_matters": "Mang lại khả năng tự động hóa kiểm tra bảo mật và quét lỗi hạ tầng cloud trực tiếp vào các AI assistant như Claude hay VS Code Copilot."
+  },
+  {
+   "id": "4747a804fd4584863d91d5dbdd7a2f406fc624a7",
+   "source": "github",
+   "title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "discussion_url": null,
+   "score": 2729,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "relevance": 8.0,
+   "reason": "Hệ thống chạy bot và LLM assistant đa nền tảng rất hữu ích.",
+   "summary": "Orca là một nền tảng mã nguồn mở cho phép điều phối một hệ thống bot và AI coding agent (như Claude Code hoặc Codex) hoạt động trên các môi trường cục bộ, máy ảo từ xa hoặc di động. Công cụ hỗ trợ tích hợp sâu với GitHub, Linear và Slack để tự động hóa quy trình phát triển phần mềm.",
+   "why_it_matters": "Giúp bạn quản lý và chạy các coding agent tự động cho các tác vụ CI/CD, sửa lỗi và refactor code ngay từ điện thoại hoặc các công cụ chat hằng ngày."
+  },
+  {
+   "id": "8a863f21206162eec03782f90c79256c89a45d61",
+   "source": "github",
+   "title": "tailscale/tailscale: The easiest, most secure way to use WireGuard and 2FA.",
+   "url": "https://github.com/tailscale/tailscale",
+   "discussion_url": null,
+   "score": 96,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "The easiest, most secure way to use WireGuard and 2FA.",
+   "relevance": 8.0,
+   "reason": "Công cụ kết nối mạng riêng ảo WireGuard và bảo mật phổ biến.",
+   "summary": "Tailscale cung cấp mã nguồn mở cho daemon `tailscaled` và công cụ CLI, cho phép thiết lập các private WireGuard network một cách bảo mật và đơn giản. Dự án yêu cầu Go 1.27 mới nhất và cung cấp các gói cài đặt sẵn cho nhiều nền tảng và phân phối khác nhau.",
+   "why_it_matters": "Giúp bạn dễ dàng xây dựng và quản lý các secure overlay network dạng mesh cho hạ tầng cloud, máy chủ Docker và Kubernetes của mình."
+  },
+  {
+   "id": "cbed0e932fe077afd431f02b75f78c4c5b5fb28d",
+   "source": "github",
+   "title": "davidondrej/cloudroom: Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
+   "url": "https://github.com/davidondrej/cloudroom",
+   "discussion_url": null,
+   "score": 87,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
+   "relevance": 8.0,
+   "reason": "Cloud agent và sandbox chạy Claude Code và các công cụ AI.",
+   "summary": "Cloudroom là một dịch vụ viết bằng Rust kết hợp ứng dụng desktop, cho phép chạy các AI coding agent như Claude Code hoặc Codex trong các sandbox cô lập trên mây. Hệ thống ghi lại lịch sử session để người dùng có thể dịch chuyển (`teleport`) phiên làm việc đang chạy giữa máy Mac cá nhân và cloud mà không mất ngữ cảnh.",
+   "why_it_matters": "Tối ưu hóa quy trình phát triển bằng cách cho phép bạn chuyển tiếp các tác vụ coding agent nặng sang môi trường cloud sandbox độc lập mà vẫn giữ nguyên state."
+  },
+  {
+   "id": "cd80ba38bfe09c173ad904985aa90f4bcdb60d48",
+   "source": "github",
+   "title": "Tencent/WeKnora: Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+   "url": "https://github.com/Tencent/WeKnora",
+   "discussion_url": null,
+   "score": 46,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+   "relevance": 8.0,
+   "reason": "Nền tảng RAG và tri thức LLM mã nguồn mở tự xây dựng.",
+   "summary": "WeKnora là một framework quản lý kiến thức mã nguồn mở tích hợp LLM, kết hợp giữa hệ thống RAG, tác nhân tự trị (agent) và wiki tự duy trì. Nền tảng này hỗ trợ đồng bộ dữ liệu từ nhiều nguồn như Confluence, Notion hay GitLab, đồng thời cung cấp khả năng triển khai qua Docker Compose với các profile linh hoạt cho Neo4j, MinIO và Langfuse.",
+   "why_it_matters": "Cung cấp một giải pháp RAG và AI knowledge base tự host hoàn chỉnh, dễ dàng tích hợp vào kiến trúc backend và hệ thống tìm kiếm của doanh nghiệp."
+  },
+  {
+   "id": "3de13b42e404c8302ffbab609e0c8670a25364c7",
+   "source": "github",
+   "title": "anthropics/claude-plugins-official: Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+   "url": "https://github.com/anthropics/claude-plugins-official",
+   "discussion_url": null,
+   "score": 75,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+   "relevance": 8.0,
+   "reason": "Danh mục plugin chính thức cho Claude Code hỗ trợ lập trình.",
+   "summary": "Kho lưu trữ này chứa các plugin chính thức do Anthropic quản lý và phát triển dành cho công cụ Claude Code. Nó xác định cấu trúc tiêu chuẩn cho plugin bao gồm manifest, file cấu hình MCP server, lệnh slash và định nghĩa các skill.",
+   "why_it_matters": "Giúp bạn mở rộng khả năng của Claude Code bằng các plugin và MCP server chính chủ để tối ưu hóa năng suất lập trình hàng ngày."
+  },
+  {
+   "id": "7ed0ce60228837996c0476cfb1533ab6f5ce5b82",
+   "source": "github",
+   "title": "monid-ai/monid: Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+   "url": "https://github.com/monid-ai/monid",
+   "discussion_url": null,
+   "score": 41,
+   "comments": 0,
+   "published_at": "2026-12-19T10:12:20.293940+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+   "relevance": 8.0,
+   "reason": "AI gateway dạng OpenRouter quản lý các công cụ cho agent.",
+   "summary": "Monid hoạt động như một cổng giao tiếp kiểu OpenRouter dành riêng cho các công cụ AI agent, gom hàng ngàn tool từ nhiều nhà cung cấp khác nhau vào một API endpoint duy nhất. Hệ thống sử dụng các connector khai báo (declarative) để tự động quản lý việc gọi API, đo lường mức độ sử dụng và xếp hạng các endpoint theo độ trễ cũng như chi phí.",
+   "why_it_matters": "Mở rộng khả năng tích hợp tool cho các AI coding agent và ứng dụng tự động hóa của bạn mà không bị phụ thuộc vào một nhà cung cấp đơn lẻ."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 96,
+  "fetched_github": 46,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 167,
+  "after_dedupe": 163,
+  "after_filter": 85,
+  "ai": "gemini",
+  "ai_tokens_in": 14530,
+  "ai_tokens_out": 3976,
+  "sent": 10,
+  "summarized": 10
+ }
+}
