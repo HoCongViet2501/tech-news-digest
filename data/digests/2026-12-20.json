@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "51792dbb71571bf7d3aa92a1239184dc62058ad4",
+   "source": "hn",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "discussion_url": "https://news.ycombinator.com/item?id=50967147",
+   "score": 99,
+   "comments": 27,
+   "published_at": "2026-12-19T16:58:16Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Công cụ mã nguồn mở từ Google giúp giảm token cho coding agent.",
+   "summary": "Google đã phát hành Spanner code graph (SpannerCG), một công cụ mã nguồn mở và MCP tool giúp xây dựng biểu đồ mã nguồn trên Spanner. Công cụ này cung cấp cho các AI coding agent khả năng điều hướng mã chính xác thông qua tìm kiếm tất định, giúp giảm tới 50% lượng token và 65% số lần gọi công cụ.",
+   "why_it_matters": "Giúp bạn tiết kiệm chi phí token đáng kể và tối ưu hóa hiệu suất của các AI coding agent khi làm việc với các codebase enterprise quy mô lớn."
+  },
+  {
+   "id": "6fd4ea65468683319341fe921de68a158d0b0bd3",
+   "source": "hn",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh",
+   "discussion_url": "https://news.ycombinator.com/item?id=50961089",
+   "score": 289,
+   "comments": 41,
+   "published_at": "2026-12-19T03:32:27Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "GitLab hỗ trợ SSH key hậu lượng tử, quan trọng cho DevOps và bảo mật.",
+   "summary": "GitLab.com giờ đây hỗ trợ các khóa SSH hậu lượng tử (post-quantum SSH keys) sử dụng các thuật toán kết hợp như ML-KEM và ML-DSA thông qua OpenSSH 10.6 trở lên. Bản cập nhật này bảo vệ các kết nối đẩy/kéo mã nguồn, chữ ký commit và cơ quan chứng thực khỏi các cuộc tấn công từ máy tính lượng tử trong tương lai.",
+   "why_it_matters": "Cho phép bạn chủ động nâng cấp bảo mật chuỗi cung ứng phần mềm và cấu hình CI/CD của mình để chống lại các mốiε đe dọa mã hóa tương lai."
+  },
+  {
+   "id": "3fa1090af0f1f1a682c42ba1860959b241927c96",
+   "source": "github",
+   "title": "JuliusBrussee/caveman: why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "discussion_url": null,
+   "score": 168,
+   "comments": 0,
+   "published_at": "2026-12-20T09:55:18.544002+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+   "relevance": 9.0,
+   "reason": "Proxy tối ưu token cho coding agent, trực tiếp cải thiện công việc.",
+   "summary": "Caveman 5.0 là một công cụ mã nguồn mở chạy cục bộ dưới dạng skill và proxy cho các coding agent, giúp rút ngắn câu trả lời và thu gọn đầu ra của công cụ. Phiên bản mới bổ sung tính năng 'Read less' để tự động cắt giảm dữ liệu log, diff và tài liệu trước khi LLM đọc, giúp tiết kiệm đáng kể chi phí token.",
+   "why_it_matters": "Cải thiện tốc độ làm việc và giảm chi phí vận hành cho các AI coding agent mà bạn sử dụng trong quy trình phát triển hàng ngày."
+  },
+  {
+   "id": "41aca834c0ddd559916853b7f8b0af9564659e40",
+   "source": "github",
+   "title": "QuantumNous/new-api: Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+   "url": "https://github.com/QuantumNous/new-api",
+   "discussion_url": null,
+   "score": 46,
+   "comments": 0,
+   "published_at": "2026-12-20T09:55:18.544002+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+   "relevance": 9.0,
+   "reason": "Open-source AI gateway tự host, hỗ trợ routing và quản lý chi phí LLM.",
+   "summary": "New API là một AI gateway tự host cho phép kết nối các dịch vụ mô hình thượng nguồn và cung cấp API tương thích với OpenAI, Claude, Gemini. Công cụ này hỗ trợ định tuyến mô hình, kiểm soát truy cập, theo dõi sử dụng và quản lý chi phí tập trung qua giao diện web.",
+   "why_it_matters": "Cung cấp giải pháp hạ tầng tự host hoàn hảo để quản lý tập trung nhiều LLM, kiểm soát chi phí và định tuyến API cho các ứng dụng full-stack của bạn."
+  },
+  {
+   "id": "fc105bbed308ce37173d96b1c88b3f2dee3ce13b",
+   "source": "github",
+   "title": "Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "discussion_url": null,
+   "score": 1319,
+   "comments": 0,
+   "published_at": "2026-12-20T09:55:18.544002+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "relevance": 8.0,
+   "reason": "Công cụ coding agent hữu ích cho việc tự động hóa thiết kế chuyển động.",
+   "summary": "Cinetic v3 là một motion design skill dành cho các coding agent, giúp tự động hóa việc tạo ra các video giới thiệu, demo tính năng hoặc phim ngắn từ mã nguồn. Công cụ tích hợp Studio và Remotion kit để hỗ trợ viết kịch bản, hoạt họa, chỉnh dựng âm thanh và xuất video.",
+   "why_it_matters": "Mang lại một cách tiếp cận thú vị để tự động hóa việc tạo nội dung truyền thông dự án thông lập trình và AI agent."
+  },
+  {
+   "id": "fd14e17a22ae4e132a6ac99ac1b5a8234a17d60c",
+   "source": "lobsters",
+   "title": "Git prepares for its 3.0 release",
+   "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2",
+   "discussion_url": "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release",
+   "score": 49,
+   "comments": 23,
+   "published_at": "2026-12-18T11:15:24.848000-06:00",
+   "tags": [
+    "vcs"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Thông tin chuẩn bị cho phiên bản Git 3.0 quan trọng với lập trình viên.",
+   "summary": "Git chuẩn bị ra mắt phiên bản 3.0 với kế hoạch chuyển sang sử dụng SHA-256 làm định dạng object mặc định nhằm tránh các rủi ro va chạm hash của SHA-1. Phiên bản trung gian 2.99 sẽ được duy trì dài hạn (LTS) để hỗ trợ các dự án chưa sẵn sàng nâng cấp các thay đổi phá vỡ tính tương thích.",
+   "why_it_matters": "Việc chuyển đổi sang SHA-256 sẽ tác động lớn đến các pipeline CI/CD, script tự động hóa và khả năng tương thích của các kho mã nguồn Git trong hệ thống của bạn."
+  },
+  {
+   "id": "2dcce20b3292edb84688ec5bb8f7c27b66f26490",
+   "source": "github",
+   "title": "betterleaks/betterleaks: Find leaked secrets everywhere.",
+   "url": "https://github.com/betterleaks/betterleaks",
+   "discussion_url": null,
+   "score": 95,
+   "comments": 0,
+   "published_at": "2026-12-20T09:55:18.544002+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Find leaked secrets everywhere.",
+   "relevance": 8.0,
+   "reason": "Công cụ tìm kiếm thông tin nhạy cảm bị lộ, hữu ích cho DevOps và CI/CD.",
+   "summary": "Betterleaks là một công cụ mã nguồn mở viết bằng Go dùng để quét và phát hiện các thông tin mật (secrets) bị rò rỉ trong hệ thống tệp, kho lưu trữ Git và container image. Công cụ này tích hợp khả năng phân tích danh tính, quyền hạn, thu hồi token và sử dụng cấu hình dựa trên ngôn ngữ Expr linh hoạt.",
+   "why_it_matters": "Đây là một công cụ DevOps hữu ích để tích hợp vào quy trình CI/CD nhằm chủ động ngăn chặn việc để lộ API key và credential trong mã nguồn hoặc image Docker."
+  },
+  {
+   "id": "0e7e1fb9b78d2be03281b7249fb3880c08821216",
+   "source": "hn",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh",
+   "discussion_url": "https://news.ycombinator.com/item?id=50970919",
+   "score": 40,
+   "comments": 9,
+   "published_at": "2026-12-19T22:27:57Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "SSH agent có nhận thức chính sách, rất hữu ích cho DevOps.",
+   "summary": "SSHush là một SSH agent nhận biết chính sách (policy-aware) mã nguồn mở chạy trên macOS, giúp kiểm soát quyền truy cập khóa SSH của các ứng dụng, tiến trình và AI coding agent. Công cụ này hiển thị chi tiết tiến trình đang yêu cầu ký số, máy chủ đích và kho lưu trữ, đồng thời kết hợp xác thực Touch ID hoặc khóa phần cứng YubiKey.",
+   "why_it_matters": "Nó giúp bảo mật môi trường phát triển khi bạn sử dụng các AI coding agent tự động có quyền thao tác Git và SSH, ngăn chặn các tiến trình độc hại lạm dụng khóa riêng tư."
+  },
+  {
+   "id": "2a0b03d4cf0d308d8d963265606d3611afe0d175",
+   "source": "hn",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://manifold.security/blog/chicane-open-source-web-decoy",
+   "discussion_url": "https://news.ycombinator.com/item?id=50967788",
+   "score": 71,
+   "comments": 8,
+   "published_at": "2026-12-19T17:41:33Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Công cụ mã nguồn mở phòng thủ trước các cuộc tấn công hỗ trợ bởi AI.",
+   "summary": "Manifold phát hành mã nguồn mở Chicane, một công cụ phòng thủ giúp bảo vệ các trang web và API trước các cuộc tấn công tự động bằng AI. Chicane tạo ra các trang và bản ghi dữ liệu giả (decoy) để đánh lạc hướng AI agent, giúp làm chậm cuộc tấn công và ghi lại hành vi dò quét mà không ảnh hưởng đến ứng dụng thật.",
+   "why_it_matters": "Công cụ này cung cấp một lớp bảo mật phía trước API backend của bạn để phát hiện và vô hiệu hóa các agent tự động quét lỗ hổng."
+  },
+  {
+   "id": "f81933d7eb8f832c428979f2a97b8d27f6d8a6df",
+   "source": "github",
+   "title": "ahujasid/mcp-for-blender: Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+   "url": "https://github.com/ahujasid/mcp-for-blender",
+   "discussion_url": null,
+   "score": 205,
+   "comments": 0,
+   "published_at": "2026-12-20T09:55:18.544002+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+   "relevance": 7.0,
+   "reason": "Tích hợp LLM với Blender qua MCP, phù hợp xu hướng AI tooling.",
+   "summary": "Plugin mcp-for-blender (trước đây là blender-mcp) cho phép các LLM và AI coding agent điều khiển phần mềm 3D Blender thông qua giao thức MCP (Model Context Protocol). Công cụ này hỗ trợ thực thi mã Python trực tiếp, thao tác đối tượng 3D, quản lý vật liệu và tự động kiểm tra kết quả thông qua render hình ảnh.",
+   "why_it_matters": "Đây là một ví dụ thực tế về việc ứng dụng MCP và LLM tooling để mở rộng khả năng tự động hóa các tác vụ thiết kế và dựng hình thông qua câu lệnh."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 71,
+  "fetched_github": 50,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 146,
+  "after_dedupe": 141,
+  "after_filter": 77,
+  "ai": "gemini",
+  "ai_tokens_in": 15462,
+  "ai_tokens_out": 4705,
+  "sent": 10,
+  "summarized": 10
+ }
+}
