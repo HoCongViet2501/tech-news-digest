@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "id": "6d89e8592c1df816d8869e69a5892abec32fbb43",
+   "source": "hn",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "discussion_url": "https://news.ycombinator.com/item?id=50974454",
+   "score": 550,
+   "comments": 140,
+   "published_at": "2026-12-20T07:48:49Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "TypeScript Content Mapper API mới rất quan trọng cho lập trình viên TS.",
+   "summary": "TypeScript 7.1 giới thiệu Content Mappers, một hệ thống plugin chính chủ tích hợp trực tiếp vào trình biên dịch để đọc các định dạng tệp ngoài (như .sql, .toml, .vue) trực tiếp trong mã TypeScript. Tính năng này loại bỏ sự cần thiết của các trình theo dõi sinh mã (codegen watchers) hoặc các trình biên dịch giả lập chạy song song.",
+   "why_it_matters": "Giúp bạn viết mã full-stack và quản lý cấu hình liền mạch hơn với kiểu dữ liệu tĩnh chính xác mà không cần cồng kềnh qua các công cụ sinh mã phụ trợ."
+  },
+  {
+   "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+   "source": "hn",
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "discussion_url": "https://news.ycombinator.com/item?id=50979897",
+   "score": 259,
+   "comments": 54,
+   "published_at": "2026-12-20T18:22:56Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Distributed filesystem hiệu năng cao rất phù hợp cho kiến trúc hệ thống.",
+   "summary": "Fire-Flyer File System (3FS) là một hệ thống tệp phân tán hiệu năng cao tận dụng SSD hiện đại và mạng RDMA để xử lý khối lượng công việc AI quy mô lớn. Bản cập nhật vnext bổ sung hỗ trợ mã hóa xóa (erasure coding) và client KVCache chuyên dụng để truy cập trực tiếp qua API chunk.",
+   "why_it_matters": "Cung cấp giải pháp lưu trữ phân tán và caching hiệu năng cao giúp tối ưu hóa hệ thống phân tán và các tác vụ AI nặng tại hạ tầng của bạn."
+  },
+  {
+   "id": "b8da10635efbda0c4c165e7fe1eeef9cfbfe64a1",
+   "source": "github",
+   "title": "thedotmack/claude-mem: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "discussion_url": null,
+   "score": 144,
+   "comments": 0,
+   "published_at": "2026-12-21T10:14:05.588124+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "relevance": 8.0,
+   "reason": "Công cụ AI quản lý context cho coding agents rất phù hợp với lập trình viên.",
+   "summary": "Claude-Mem là công cụ chạy một agent song song để ghi chép, nén bằng AI và tự động tiêm ngữ cảnh liên quan vào các phiên làm việc tiếp theo của các AI coding agent. Công cụ này hỗ trợ Claude Code, OpenCode, Codex và nhiều agent khác để tránh việc chúng phải đọc lại từ đầu ở mỗi session.",
+   "why_it_matters": "Tăng tốc độ và độ chính xác của các AI-powered developer tools khi làm việc dài hạn trên các dự án phần mềm phức tạp của bạn."
+  },
+  {
+   "id": "46def5ec69333c588b8f893d25680a423a5dd291",
+   "source": "github",
+   "title": "kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "discussion_url": null,
+   "score": 277,
+   "comments": 0,
+   "published_at": "2026-12-21T10:14:05.588124+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "relevance": 8.0,
+   "reason": "Công cụ AI reverse engineer website thành typed API client rất hữu ích.",
+   "summary": "Reverse API Engineer là công cụ tự động biến các trang web thành client API có kiểu dữ liệu (typed API client) bằng cách ghi lại lưu lượng mạng qua trình duyệt hoặc agent AI. Công cụ này hỗ trợ nhiều ngôn ngữ như TypeScript, Python, Go và Java, giúp loại bỏ thao tác thủ công với DevTools.",
+   "why_it_matters": "Giúp bạn nhanh chóng trích xuất và tích hợp các API từ bên thứ ba vào stack backend hoặc full-stack của mình mà không tốn công viết code client thủ công."
+  },
+  {
+   "id": "6af93ea43beb7b950d1f587a395b95d3335813a7",
+   "source": "github",
+   "title": "ollama/ollama: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "url": "https://github.com/ollama/ollama",
+   "discussion_url": null,
+   "score": 140,
+   "comments": 0,
+   "published_at": "2026-12-21T10:14:05.588124+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "relevance": 8.0,
+   "reason": "Cập nhật Ollama hỗ trợ nhiều LLM mới rất hữu ích cho dev.",
+   "summary": "Ollama cập nhật khả năng chạy và quản lý các mô hình AI mã nguồn mở mới nhất (như Gemma, DeepSeek, Qwen) tại Local hoặc Cloud với tính năng tích hợp trực tiếp vào các môi trường như Claude Code và OpenCode. Nó cung cấp REST API chuẩn cũng như các thư viện Python và JavaScript để dễ dàng tích hợp vào ứng dụng.",
+   "why_it_matters": "Cho phép bạn thử nghiệm và tích hợp các AI models mới nhất vào quy trình phát triển và các ứng dụng backend của mình một cách riêng tư và linh hoạt."
+  },
+  {
+   "id": "4537a5e836ceb98a17d2c61a40510920c119b5b8",
+   "source": "github",
+   "title": "cline/cline: Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+   "url": "https://github.com/cline/cline",
+   "discussion_url": null,
+   "score": 28,
+   "comments": 0,
+   "published_at": "2026-12-21T10:14:05.588124+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+   "relevance": 8.0,
+   "reason": "Coding agent SDK và extension hỗ trợ lập trình hàng ngày.",
+   "summary": "Cline là một open-source coding agent có sẵn dưới dạng extension cho VS Code và JetBrains, CLI, desktop app, và Node.js SDK. Công cụ này hỗ trợ đọc cấu trúc dự án, thực thi lệnh trực tiếp trong terminal và tự động sửa các lỗi linter, compiler trước khi bạn nhìn thấy. Nó cho phép chuyển đổi giữa chế độ Plan và Act, tích hợp linh hoạt với nhiều AI provider như Anthropic, OpenAI hay chạy mô hình local qua Ollama.",
+   "why_it_matters": "Đây là một AI coding assistant mạnh mẽ giúp tăng tốc độ viết code, tự động hóa tác vụ terminal và tích hợp trực tiếp vào quy trình CI/CD cũng như môi trường phát triển hàng ngày của bạn."
+  },
+  {
+   "id": "2efcd35deea714be8ac04a43085d20945bb01573",
+   "source": "hn",
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "url": "https://luxir.org",
+   "discussion_url": "https://news.ycombinator.com/item?id=50979538",
+   "score": 119,
+   "comments": 19,
+   "published_at": "2026-12-20T17:54:24Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Công cụ search engine hỗ trợ full-text, vector và analytics.",
+   "summary": "Luxir là một open-source search engine kết hợp full-text, vector, faceted search và analytics trong một hệ thống duy nhất. Được viết bằng mã nguồn native không có garbage collector, nó tối ưu hóa phần cứng bằng cách sử dụng work-stealing scheduler và SIMD instructions. Engine này cung cấp giao diện JSON qua HTTP và gRPC với khả năng xử lý truy vấn tốc độ cao.",
+   "why_it_matters": "Công cụ này mang lại hiệu năng cao và tiết kiệm tài nguyên cho hệ thống backend của bạn khi cần xử lý đồng thời tìm kiếm ngữ nghĩa, từ khóa và phân tích dữ liệu lớn."
+  },
+  {
+   "id": "1a00e618dace750694dadaa4fc2150af03210bb3",
+   "source": "github",
+   "title": "livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹",
+   "url": "https://github.com/livekit/agents",
+   "discussion_url": null,
+   "score": 81,
+   "comments": 0,
+   "published_at": "2026-12-21T10:14:05.588124+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
+   "relevance": 8.0,
+   "reason": "Framework xây dựng voice AI agent thời gian thực.",
+   "summary": "LiveKit Agents là một open-source framework dùng để xây dựng các voice AI agent thời gian thực, có khả năng lắng nghe, nhìn và giao tiếp. Framework này hỗ trợ tích hợp linh hoạt các dịch vụ STT, LLM, TTS, lập lịch công việc và tích hợp sẵn Model Context Protocol (MCP). Nó cho phép chạy toàn bộ stack kể cả WebRTC media server trên server riêng của bạn.",
+   "why_it_matters": "Giúp bạn dễ dàng xây dựng và tự hosting các ứng dụng tương tác giọng nói thời gian thực tích hợp AI cho các hệ thống backend và microservices phức tạp."
+  },
+  {
+   "id": "d53ae3e2f244d4a14e4bbd51941012ab9fb08abd",
+   "source": "github",
+   "title": "Azure/AgentBaker: Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
+   "url": "https://github.com/Azure/AgentBaker",
+   "discussion_url": null,
+   "score": 0,
+   "comments": 0,
+   "published_at": "2026-12-21T10:14:05.588124+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
+   "relevance": 8.0,
+   "reason": "Thư viện Kubernetes node provisioning và tối ưu hóa agent node.",
+   "summary": "AgentBaker là một thư viện mã nguồn mở tập trung cung cấp giải pháp đóng gói và cấu hình node Kubernetes tập trung, di động trên nền tảng Azure. Dự án bao gồm các công cụ VHD builder để tạo ra các image Linux và Windows tối ưu hóa cho Kubernetes. Nó được sử dụng chủ yếu bởi Azure Kubernetes Service (AKS) để quản lý việc cung cấp các node cluster.",
+   "why_it_matters": "Cung cấp cái nhìn sâu sắc về cách tự động hóa và tối ưu hóa việc quản lý cơ sở hạ tầng Kubernetes và node provisioning trong môi trường cloud."
+  },
+  {
+   "id": "d6a5521c79aa793bd47466d4b2868b9c8549d693",
+   "source": "github",
+   "title": "Anil-matcha/open-skydive: Open-source voice-and-screen agent. Say it, your Mac does it.",
+   "url": "https://github.com/Anil-matcha/open-skydive",
+   "discussion_url": null,
+   "score": 190,
+   "comments": 0,
+   "published_at": "2026-12-21T10:14:05.588124+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+   "relevance": 7.0,
+   "reason": "Open-source voice-and-screen AI agent hữu ích cho developer tools.",
+   "summary": "Open Skydive là một open-source voice-and-screen agent chạy trên macOS, có khả năng đọc màn hình và điều khiển chuột, bàn phím theo lệnh giọng nói hoặc văn bản của bạn. Công cụ này hỗ trợ nhiều AI provider hoặc tích hợp với các công cụ dòng lệnh như Codex và Claude Code mà không cần API key riêng. Ngoài ra, nó còn cung cấp MCP server để các agent khác có thể gọi các thao tác điều khiển giao diện.",
+   "why_it_matters": "Mở rộng khả năng tự động hóa các tác vụ desktop lặp đi lặp lại bằng AI, hỗ trợ kiểm thử và tương tác với các ứng dụng cục bộ thông qua giao diện dòng lệnh và MCP."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 68,
+  "fetched_github": 56,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 149,
+  "after_dedupe": 147,
+  "after_filter": 74,
+  "ai": "gemini",
+  "ai_tokens_in": 15178,
+  "ai_tokens_out": 4572,
+  "sent": 10,
+  "summarized": 10
+ }
+}
