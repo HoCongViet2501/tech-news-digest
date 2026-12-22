@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "id": "05758caf8dcb2c582b8daeb2b88e66196b888a96",
+   "source": "github",
+   "title": "NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "discussion_url": null,
+   "score": 3282,
+   "comments": 0,
+   "published_at": "2026-12-22T11:55:15.906596+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [
+    "hn"
+   ],
+   "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "relevance": 13.7368,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "71764760ee5e080d207e89e3a10dc6e91e4296bb",
+   "source": "hn",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org",
+   "discussion_url": "https://news.ycombinator.com/item?id=50996047",
+   "score": 572,
+   "comments": 229,
+   "published_at": "2026-12-21T19:52:37Z",
+   "tags": [],
+   "also_on": [],
+   "description": "See also https://www.jonat.li/writing/share-your-traces",
+   "relevance": 11.4259,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "909786c7698d64c2e66854943313662cac002467",
+   "source": "github",
+   "title": "sickn33/agentic-awesome-skills: 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "discussion_url": null,
+   "score": 753,
+   "comments": 0,
+   "published_at": "2026-12-22T11:55:15.906596+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "relevance": 10.6316,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "6c93c0b9960cc4da2368f447f27b662b4936349d",
+   "source": "lobsters",
+   "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc",
+   "discussion_url": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+   "score": 44,
+   "comments": 12,
+   "published_at": "2026-12-20T19:56:05.121000-06:00",
+   "tags": [
+    "release",
+    "security"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 10.5,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "e32dbc603665e04924104f156404c1033d8601e3",
+   "source": "github",
+   "title": "NVIDIA/garak: the LLM vulnerability scanner",
+   "url": "https://github.com/NVIDIA/garak",
+   "discussion_url": null,
+   "score": 678,
+   "comments": 0,
+   "published_at": "2026-12-22T11:55:15.906596+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "the LLM vulnerability scanner",
+   "relevance": 10.1053,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "515dc3851df48177b1661282b9a75531cf1267c8",
+   "source": "hn",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+   "discussion_url": "https://news.ycombinator.com/item?id=50992330",
+   "score": 292,
+   "comments": 88,
+   "published_at": "2026-12-21T15:50:02Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.9444,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "61da5091a3f27f03ac8292a2ab3ffc54c6e5c2ca",
+   "source": "hn",
+   "title": "Not a great way for paying back what you learned from others",
+   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "discussion_url": "https://news.ycombinator.com/item?id=50988103",
+   "score": 1323,
+   "comments": 551,
+   "published_at": "2026-12-21T09:32:34Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.9074,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "93b81fb35a5e4aabfe0ed13941a1ae924493140c",
+   "source": "hn",
+   "title": "\"I can't give you that tokenizer\"",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "discussion_url": "https://news.ycombinator.com/item?id=50999227",
+   "score": 1293,
+   "comments": 396,
+   "published_at": "2026-12-21T23:34:20Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.7222,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "f4d60285602647f06486594234d0ba6e9320a3b9",
+   "source": "lobsters",
+   "title": "The idea was so cool, I just had to try it",
+   "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it",
+   "discussion_url": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it",
+   "score": 85,
+   "comments": 5,
+   "published_at": "2026-12-20T08:13:15.853000-06:00",
+   "tags": [
+    "design",
+    "historical"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.7222,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "4541bab6d9308e7455cc9f4603150387f297e5b5",
+   "source": "github",
+   "title": "HKUDS/Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "discussion_url": null,
+   "score": 311,
+   "comments": 0,
+   "published_at": "2026-12-22T11:55:15.906596+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "relevance": 9.5789,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "stats": {
+  "fetched_hn": 97,
+  "fetched_github": 50,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 172,
+  "after_dedupe": 168,
+  "after_filter": 91,
+  "ai": "unavailable",
+  "sent": 10
+ }
+}
