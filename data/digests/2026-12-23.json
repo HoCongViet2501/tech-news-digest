@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "36917ef32b441dc1267859059cff87fff8d86bcd",
+   "source": "github",
+   "title": "K-Dense-AI/scientific-agent-skills: Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "discussion_url": null,
+   "score": 155,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi…",
+   "relevance": 9.0,
+   "reason": "Thư viện Agent Skills cho khoa học, tích hợp tốt với Cursor và Claude Code.",
+   "summary": "Scientific Agent Skills là thư viện mã nguồn mở cung cấp 177 kỹ năng và cơ sở dữ liệu chuyên ngành (sinh học, hóa học, y tế) cho các AI agent. Dự án vừa mở rộng khả năng tương thích với tiêu chuẩn Agent Skills mở, đồng thời ra mắt K-Dense BYOK - một công cụ AI co-scientist chạy cục bộ trên máy tính hỗ trợ hơn 40 mô hình.",
+   "why_it_matters": "Cung cấp cho bạn các công cụ AI agent tích hợp sẵn chuyên môn khoa học để tăng tốc độ phát triển các hệ thống xử lý dữ liệu phức tạp."
+  },
+  {
+   "id": "da7c582ec8421efecbc5aa04ec61050d0e62110e",
+   "source": "github",
+   "title": "can1357/oh-my-pi: ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+   "url": "https://github.com/can1357/oh-my-pi",
+   "discussion_url": null,
+   "score": 137,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+   "relevance": 9.0,
+   "reason": "Coding agent tích hợp IDE, rất hợp với developer thích AI tooling.",
+   "summary": "oh-my-pi là một coding agent viết bằng Rust được tích hợp sẵn IDE, hỗ trợ hơn 60 nhà cung cấp AI và hàng chục công cụ LSP/DAP. Công cụ này tối ưu hóa định dạng chỉnh sửa code giúp cải thiện đáng kể độ chính xác của các mô hình LLM khi thao tác trên codebase.",
+   "why_it_matters": "Mang đến một công cụ coding agent hiệu năng cao chạy trực tiếp trong môi trường dòng lệnh, giúp tối ưu hóa quy trình viết code hàng ngày của bạn."
+  },
+  {
+   "id": "3d17f5b9485c4bf2ba0d5739fd314deb4d31c0d4",
+   "source": "github",
+   "title": "avelino/awesome-go: A curated list of awesome Go frameworks, libraries and software",
+   "url": "https://github.com/avelino/awesome-go",
+   "discussion_url": null,
+   "score": 237,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "A curated list of awesome Go frameworks, libraries and software",
+   "relevance": 9.0,
+   "reason": "Danh sách awesome Go frameworks, cực kỳ hữu ích cho Go developer.",
+   "summary": "awesome-go là danh sách tổng hợp các framework, thư viện và phần mềm viết bằng ngôn ngữ Go được duy trì và cập nhật thường xuyên trên GitHub. Kho lưu trữ này là nguồn tài nguyên phổ biến cho cộng đồng lập trình viên Go để tìm kiếm các công cụ và giải pháp thực tế.",
+   "why_it_matters": "Giúp bạn dễ dàng tra cứu các thư viện và công cụ Go chất lượng cao khi xây dựng các hệ thống backend và dịch vụ phân tán."
+  },
+  {
+   "id": "f7cfdfd7bcc39abd56d5784ec638c99a8319617d",
+   "source": "github",
+   "title": "alibaba/open-code-review: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "url": "https://github.com/alibaba/open-code-review",
+   "discussion_url": null,
+   "score": 63,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "relevance": 9.0,
+   "reason": "Công cụ code review lai giữa pipeline và LLM Agent hỗ trợ Java/Web security.",
+   "summary": "Open Code Review từ Alibaba là công cụ CLI mã nguồn mở kết hợp giữa pipeline kỹ thuật xác định (deterministic) và LLM Agent để review code. Công cụ này giải quyết các vấn đề như thiếu sót file, lệch dòng và chất lượng không ổn định bằng cách phân nhóm file thông minh và áp dụng bộ quy tắc tinh chỉnh.",
+   "why_it_matters": "Tích hợp AI vào CI/CD pipeline để tự động review code một cách chính xác, giúp phát hiện sớm các lỗi bảo mật và tối ưu hóa chất lượng mã nguồn."
+  },
+  {
+   "id": "f38048102102c5bb64cf8fd33a85b99becca60e3",
+   "source": "github",
+   "title": "aoci-spec/aoci-code: A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
+   "url": "https://github.com/aoci-spec/aoci-code",
+   "discussion_url": null,
+   "score": 15,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code…",
+   "relevance": 9.0,
+   "reason": "Công cụ Go và MCP server tạo bản đồ codebase cho coding agent.",
+   "summary": "aoci-code là một MCP server và CLI viết bằng Go giúp tạo ra bản đồ mã nguồn và schema cơ sở dữ liệu được versioning qua Git. Nó cung cấp cho các AI agent ngữ cảnh dài hạn về toàn bộ hệ thống (bao gồm PostgreSQL, MySQL, MongoDB) ngay từ đầu nhiệm vụ mà không cần quét lại toàn bộ repository.",
+   "why_it_matters": "Giúp các coding agent hiểu sâu toàn bộ cấu trúc hệ thống backend và database của bạn một cách nhanh chóng, tiết kiệm token và thời gian."
+  },
+  {
+   "id": "4af9dd60b1da84a5f726d1722221edbfa14e86d2",
+   "source": "github",
+   "title": "NVIDIA/TensorRT-LLM: TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM",
+   "discussion_url": null,
+   "score": 14,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference…",
+   "relevance": 9.0,
+   "reason": "Thư viện TensorRT-LLM tối ưu hóa inference cho GPU NVIDIA.",
+   "summary": "TensorRT-LLM là một framework Python dễ sử dụng giúp tối ưu hóa quá trình inference cho các mô hình Large Language Models và Visual Gen trên GPU NVIDIA. Phiên bản cập nhật mang đến nhiều tối ưu hóa mới về kiến trúc, thuật toán như quản lý KV Cache hiệu quả hơn và các kernel chuyên dụng cho video generation.",
+   "why_it_matters": "Công cụ này cực kỳ hữu ích cho việc triển khai các mô hình AI lớn với độ trễ thấp và throughput cao trên hạ tầng cloud GPU."
+  },
+  {
+   "id": "33351d74fc31ee97f36c35714901a39cce53a1d5",
+   "source": "github",
+   "title": "semaphoreui/semaphore: Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
+   "url": "https://github.com/semaphoreui/semaphore",
+   "discussion_url": null,
+   "score": 14,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
+   "relevance": 9.0,
+   "reason": "Giao diện và API hiện đại cho Ansible, Terraform và DevOps tools.",
+   "summary": "Semaphore UI là một giao diện web hiện đại kết hợp API mạnh mẽ để quản lý các công cụ DevOps phổ biến như Ansible, Terraform/OpenTofu và PowerShell. Công cụ này giúp tổ chức các task template, lịch trình chạy, biến môi trường và inventory của máy chủ trực quan thay vì thao tác qua terminal.",
+   "why_it_matters": "Nó cung cấp một giải pháp CI/CD và quản lý hạ tầng tự động thân thiện, giúp tối ưu hóa quy trình vận hành DevOps hàng ngày của bạn."
+  },
+  {
+   "id": "01e478ba125afa0c8a152dffa4c867cb312e0121",
+   "source": "github",
+   "title": "mvanhorn/last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "discussion_url": null,
+   "score": 315,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "relevance": 8.0,
+   "reason": "Agentic search engine và AI agent skill hữu ích cho developer.",
+   "summary": "Last30days là một kỹ năng tìm kiếm xã hội dành cho AI agent hỗ trợ quét thông tin từ hơn 15 nguồn khác nhau như Reddit, X, YouTube, TikTok và GitHub. Công cụ tổng hợp dữ liệu dựa trên mức độ tương tác thực tế của người dùng và được tổng hợp thành bản tóm tắt bởi AI agent.",
+   "why_it_matters": "Giúp bạn nhanh chóng nắm bắt các xu hướng công nghệ mới nhất và thảo luận cộng đồng từ các nguồn kỹ thuật thay vì phụ thuộc vào dữ liệu huấn luyện cũ."
+  },
+  {
+   "id": "0a77f3f82f15c1b46d12f84d8ac9ae65e3110ded",
+   "source": "github",
+   "title": "openhackai/OpenHack: The #1 Open Source Pentest Harness",
+   "url": "https://github.com/openhackai/OpenHack",
+   "discussion_url": null,
+   "score": 1089,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The #1 Open Source Pentest Harness",
+   "relevance": 8.0,
+   "reason": "Open-source pentest harness, hữu ích cho bảo mật và devops.",
+   "summary": "OpenHack là một máy quét bảo mật AI chạy cục bộ, hỗ trợ kiểm tra mã nguồn (source code) và kiểm thử thâm nhập (pentest) các ứng dụng web thông qua Docker sandbox. Công cụ cung cấp một bảng điều khiển trên trình duyệt để quản lý phát hiện lỗ hổng và đi kèm bằng chứng khai thác (proof of concept).",
+   "why_it_matters": "Cung cấp một giải pháp kiểm tra bảo mật tự động ngay trong môi trường phát triển, giúp bạn chủ động rà soát lỗ hổng ứng dụng trước khi đưa lên production."
+  },
+  {
+   "id": "ebf3dd6aaeb2f4091c1836e520a1721211143ac4",
+   "source": "github",
+   "title": "vercel-labs/skills: The open agent skills tool - npx skills",
+   "url": "https://github.com/vercel-labs/skills",
+   "discussion_url": null,
+   "score": 142,
+   "comments": 0,
+   "published_at": "2026-12-23T11:06:28.436962+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The open agent skills tool - npx skills",
+   "relevance": 8.0,
+   "reason": "Công cụ open agent skills CLI hữu ích cho coding agent.",
+   "summary": "Vercel Labs đã phát hành CLI `npx skills` để quản lý hệ sinh thái agent skills mã nguồn mở, cho phép cài đặt và đồng bộ hóa các cấu hình hướng dẫn AI cho Claude Code, Cursor và nhiều agent khác. Công cụ sử dụng `skills-lock.json` với cơ chế tính toán băm SHA-256 để quản lý phiên bản ổn định cho các agent skill.",
+   "why_it_matters": "Công cụ này giúp bạn dễ dàng tích hợp và quản lý các tác vụ tự động hóa và prompt chuyên dụng vào quy trình phát triển dựa trên AI."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 58,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 183,
+  "after_dedupe": 181,
+  "after_filter": 71,
+  "ai": "gemini",
+  "ai_tokens_in": 15986,
+  "ai_tokens_out": 3901,
+  "sent": 10,
+  "summarized": 10
+ }
+}
