@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "b05b4163a112a892d90ccae3dffe3ef2b3e11c1c",
+   "source": "github",
+   "title": "kubernetes/kubernetes: Production-Grade Container Scheduling and Management",
+   "url": "https://github.com/kubernetes/kubernetes",
+   "discussion_url": null,
+   "score": 40,
+   "comments": 0,
+   "published_at": "2026-12-24T11:13:09.919627+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Production-Grade Container Scheduling and Management",
+   "relevance": 9.0,
+   "reason": "Mã nguồn cốt lõi của Kubernetes cho hệ thống phân tán và DevOps.",
+   "summary": "Kubernetes là hệ thống nguồn mở quản lý các ứng dụng container trên nhiều máy chủ, cung cấp các cơ chế triển khai, bảo trì và mở rộng. Dự án dựa trên kinh nghiệm Borg của Google và được duy trì bởi CNCF, bao gồm tài liệu, hướng dẫn xây dựng từ nguồn và các công cụ hỗ trợ như khóa học và lịch hội nghị.",
+   "why_it_matters": "Đối với một full‑stack developer/DevOps, việc nắm vững Kubernetes giúp tối ưu hoá triển khai microservices và CI/CD trên cloud."
+  },
+  {
+   "id": "9a589f3bdb96102490cf130475f9b2c994616b29",
+   "source": "github",
+   "title": "huggingface/transformers: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+   "url": "https://github.com/huggingface/transformers",
+   "discussion_url": null,
+   "score": 59,
+   "comments": 0,
+   "published_at": "2026-12-24T11:13:09.919627+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+   "relevance": 9.0,
+   "reason": "Thư viện cốt lõi cho machine learning và LLM training/inference.",
+   "summary": "Transformers của Hugging Face là khung định nghĩa mô hình cho các mô hình ML đa dạng (text, vision, audio, multimodal) và hỗ trợ cả huấn luyện và suy luận. Phiên bản mới thêm tính năng fine‑tune với bộ nhớ thấp (Unsloth), phục vụ LLM quy mô lớn với vLLM, và công cụ SGLang cho workflow agentic, cùng khả năng chạy mô hình C/C++ thông qua llama.cpp.",
+   "why_it_matters": "Những cải tiến này cho phép bạn tích hợp nhanh các mô hình LLM vào pipeline backend và tooling AI mà không tốn nhiều tài nguyên."
+  },
+  {
+   "id": "65e32dabe8c37cf04fa1a1771be5046c98b63b66",
+   "source": "github",
+   "title": "vllm-project/vllm: A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "url": "https://github.com/vllm-project/vllm",
+   "discussion_url": null,
+   "score": 55,
+   "comments": 0,
+   "published_at": "2026-12-24T11:13:09.919627+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "relevance": 9.0,
+   "reason": "Engine tối ưu hóa phục vụ inference cho LLM hiệu suất cao.",
+   "summary": "vLLM là thư viện mã nguồn mở cung cấp khả năng suy luận và phục vụ LLM với thông lượng cao và quản lý bộ nhớ hiệu quả nhờ PagedAttention và các kernel tối ưu (FlashAttention, Triton). Nó hỗ trợ đa dạng quantization, mô hình MoE, đa mô hình và chạy trên nhiều phần cứng bao gồm GPU, CPU và TPU. Tích hợp dễ dàng với Hugging Face và cung cấp API tương thích OpenAI.",
+   "why_it_matters": "Bạn có thể dùng vLLM để triển khai dịch vụ AI nội bộ với chi phí GPU thấp và khả năng mở rộng, phù hợp với môi trường DevOps của mình."
+  },
+  {
+   "id": "caf11fb46704aa2df64a428793016c771bc98203",
+   "source": "hn",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "discussion_url": "https://news.ycombinator.com/item?id=51022963",
+   "score": 314,
+   "comments": 96,
+   "published_at": "2026-12-23T13:43:24Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "LLM engine tối ưu hóa bằng Rust chạy mô hình lớn trên phần cứng.",
+   "summary": "Inferrax là engine inference LLM viết bằng Rust và Metal 4.1, cho phép chạy mô hình MoE 95B trong khoảng 23 GiB bộ nhớ thống nhất trên Apple Silicon. Nó sử dụng SafeTensors mmap‑only, quantization MXFP4 và kỹ thuật router‑only prefill để giảm tải bộ nhớ và đạt tốc độ cao so với MLX. Cung cấp server tương thích OpenAI/Anthropic và công cụ CLI cho chat, benchmark và kiểm tra mô hình.",
+   "why_it_matters": "Giải pháp này cho phép bạn thử nghiệm các mô hình siêu lớn trên máy Mac mà không cần máy chủ GPU, hữu ích cho việc phát triển và debug công cụ AI nội bộ."
+  },
+  {
+   "id": "3ac06279d1eff6a1037016cd6ec38b8267a0889b",
+   "source": "hn",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "discussion_url": "https://news.ycombinator.com/item?id=51028083",
+   "score": 131,
+   "comments": 73,
+   "published_at": "2026-12-23T19:56:25Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "So sánh Firecracker và GVisor để chạy sandbox cho AI agent.",
+   "summary": "Bài viết so sánh Firecracker và gVisor về cách cách ly sandbox cho AI agent, nêu rõ Firecracker cung cấp microVM với kernel riêng thích hợp khi agent cần Docker, thay đổi toolchain và tính năng kernel như ext4. gVisor, một kernel người dùng viết bằng Go, phù hợp cho môi trường Kubernetes, máy ảo không có KVM và yêu cầu GPU qua nvproxy. Các yếu tố như khả năng pause/resume, hỗ trợ GPU và mạng cũng được phân tích.",
+   "why_it_matters": "Hiểu rõ ưu nhược điểm giúp bạn chọn giải pháp cách ly phù hợp cho pipeline CI/CD và các tác vụ AI agent trong môi trường đa đám mây."
+  },
+  {
+   "id": "e353365142f7f7aa2683a79dfc90d2e8cf8a68dc",
+   "source": "github",
+   "title": "directus/directus: The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+   "url": "https://github.com/directus/directus",
+   "discussion_url": null,
+   "score": 138,
+   "comments": 0,
+   "published_at": "2026-12-24T11:13:09.919627+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+   "relevance": 8.0,
+   "reason": "Backend framework linh hoạt biến database thành headless CMS.",
+   "summary": "Directus là một backend linh hoạt giúp kết nối mọi cơ sở dữ liệu SQL để tự động tạo ra REST và GraphQL API cùng giao diện quản lý trực quan. Phiên bản mới tích hợp sẵn AI Assistant và native Model Context Protocol (MCP) server, cho phép các AI agent truy cập và thao tác trực tiếp với dữ liệu sống dưới sự kiểm soát của hệ thống phân quyền.",
+   "why_it_matters": "Công cụ này giúp bạn nhanh chóng biến bất kỳ cơ sở dữ liệu SQL nào thành các API sẵn sàng cho production và tích hợp mượt mà với các AI agent qua chuẩn MCP."
+  },
+  {
+   "id": "2a2c14787462d4d574c91cece27656ff7713c14d",
+   "source": "github",
+   "title": "supabase/supabase: The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+   "url": "https://github.com/supabase/supabase",
+   "discussion_url": null,
+   "score": 50,
+   "comments": 0,
+   "published_at": "2026-12-24T11:13:09.919627+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+   "relevance": 8.0,
+   "reason": "Nền tảng phát triển Postgres cho ứng dụng web và AI.",
+   "summary": "Supabase là nền tảng phát triển dựa trên PostgreSQL kết hợp các công cụ mã nguồn mở để cung cấp các tính năng tương tự Firebase. Nền tảng này cung cấp cơ sở dữ liệu PostgreSQL được quản lý, tính năng xác thực, tự động tạo API, lưu trữ tệp và bộ công cụ AI/Vector.",
+   "why_it_matters": "Đây là giải pháp toàn diện mã nguồn mở giúp tăng tốc xây dựng các ứng dụng cloud-native sử dụng PostgreSQL, hỗ trợ đa dạng client library từ TypeScript và Python đến Java và Go."
+  },
+  {
+   "id": "88a615e85700cda3ec9ba21c41df5491b7099af7",
+   "source": "github",
+   "title": "langchain-ai/deepagents: The batteries-included agent harness.",
+   "url": "https://github.com/langchain-ai/deepagents",
+   "discussion_url": null,
+   "score": 36,
+   "comments": 0,
+   "published_at": "2026-12-24T11:13:09.919627+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "The batteries-included agent harness.",
+   "relevance": 8.0,
+   "reason": "Framework tích hợp sẵn để xây dựng AI agent.",
+   "summary": "Deep Agents là một framework mã nguồn mở cung cấp cấu trúc hoàn chỉnh cho các AI agent với khả năng lập kế hoạch, quản lý ngữ cảnh, truy cập hệ thống tệp và hỗ trợ đa tác vụ. Được xây dựng trên nền tảng LangGraph, framework này hỗ trợ mọi LLM có khả năng gọi công cụ và sẵn sàng cho môi trường production.",
+   "why_it_matters": "Framework này cung cấp sẵn các thành phần tiêu chuẩn cho các kỹ sư muốn xây dựng và triển khai các hệ thống agent phức tạp mà không phải viết lại từ đầu."
+  },
+  {
+   "id": "4a4efe889eb4ccfe3bc10e4b2ed1282301a2dd7d",
+   "source": "github",
+   "title": "sirkirby/unifi-mcp: MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
+   "url": "https://github.com/sirkirby/unifi-mcp",
+   "discussion_url": null,
+   "score": 34,
+   "comments": 0,
+   "published_at": "2026-12-24T11:13:09.919627+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
+   "relevance": 8.0,
+   "reason": "MCP server tích hợp hệ thống mạng UniFi cho AI agent.",
+   "summary": "UniFi MCP cung cấp các Model Context Protocol server và API cho phép các AI assistant và coding agent truy cập và quản lý hệ thống thiết bị UniFi Network, Protect và Access. Công cụ này hỗ trợ thiết lập an toàn thông qua Cloudflare relay hoặc cài đặt trực tiếp qua các plugin dòng lệnh.",
+   "why_it_matters": "Cho phép bạn tự động hóa và giám sát cơ sở hạ tầng mạng gia đình hoặc văn phòng trực tiếp từ các coding agent thông qua giao thức MCP chuẩn hóa."
+  },
+  {
+   "id": "519b2e2b6df69233a476cd21014708525b684557",
+   "source": "hn",
+   "title": "Inference engineering for decision models",
+   "url": "https://baseten.co/blog/inference-engineering-for-decision-models",
+   "discussion_url": "https://news.ycombinator.com/item?id=51025904",
+   "score": 104,
+   "comments": 12,
+   "published_at": "2026-12-23T17:15:15Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Kỹ thuật tối ưu hóa inference cho mô hình ra quyết định.",
+   "summary": "Bài viết thảo luận về kỹ thuật tối ưu inference cho các decision model — một loại AI model mới chuyên thực hiện các quyết định nhanh chóng dựa trên trạng thái và danh sách câu hỏi mà không cần giai đoạn decode. Baseten đã huấn luyện và mã nguồn mở năm mô hình decision model từ 2B đến 31B tham số để phục vụ cho các tác vụ như điều hướng web hoặc định tuyến model.",
+   "why_it_matters": "Kỹ thuật tối ưu hóa này mang lại độ trễ cực thấp cho các ứng dụng AI đòi hỏi tốc độ xử lý quyết định theo thời gian thực ở quy mô lớn."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 69,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 194,
+  "after_dedupe": 186,
+  "after_filter": 71,
+  "ai": "gemini",
+  "ai_tokens_in": 14387,
+  "ai_tokens_out": 5227,
+  "sent": 10,
+  "summarized": 10
+ }
+}
