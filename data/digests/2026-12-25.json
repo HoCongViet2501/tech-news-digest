@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "60887c54ab01606a4240050244d134c56cad2099",
+   "source": "hn",
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://openwall.com/lists/oss-security/2026/12/24/12",
+   "discussion_url": "https://news.ycombinator.com/item?id=51041924",
+   "score": 380,
+   "comments": 100,
+   "published_at": "2026-12-24T19:48:05Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng backdoor anacron, ảnh hưởng hệ thống Linux.",
+   "summary": "Một lỗ hổng backdoor đã được phát hiện trong mã nguồn upstream của anacron từ các phiên bản 2.3-46 đến 2.3-53. Lỗ hổng này cho phép kẻ tấn công thực thi một đoạn mã 4KB dưới quyền root thông qua việc khớp mã hash SHA256 được ẩn trong thông báo lỗi.",
+   "why_it_matters": "Cảnh báo bảo mật quan trọng về chuỗi cung ứng (supply chain) đối với các hệ thống Linux mà bạn đang quản lý và vận hành."
+  },
+  {
+   "id": "a768abdb72be747b605ceb4e362c04051b2d74b1",
+   "source": "hn",
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://fermionresearch.com/research/neutrino-2",
+   "discussion_url": "https://news.ycombinator.com/item?id=51033885",
+   "score": 718,
+   "comments": 330,
+   "published_at": "2026-12-24T06:01:58Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Mô hình AI 26B, quan trọng cho nghiên cứu và công cụ LLM.",
+   "summary": "Neutrino-2 là mô hình suy luận 26.4 tỷ tham số được nén xuống còn 4.8 GB nhưng vẫn giữ lại 98.8% độ chính xác so với bản gốc. Mô hình này đạt hiệu suất cao trên các tác vụ lập trình, toán học và chạy rất nhanh trên thiết bị Apple Silicon.",
+   "why_it_matters": "Cung cấp một mô hình AI tạo sinh mã nguồn mở mạnh mẽ, dung lượng nhỏ gọn để chạy cục bộ hỗ trợ quá trình phát triển phần mềm."
+  },
+  {
+   "id": "c32a6f32a92dc54fb0f5996fad9bf9fa981491b9",
+   "source": "github",
+   "title": "awslabs/aidlc-workflows: AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+   "url": "https://github.com/awslabs/aidlc-workflows",
+   "discussion_url": null,
+   "score": 415,
+   "comments": 0,
+   "published_at": "2026-12-25T10:55:46.880005+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+   "relevance": 8.0,
+   "reason": "Công cụ AI steering workflow cho coding agents, tăng hiệu suất phát triển.",
+   "summary": "AI-DLC (AI-Driven Life Cycle) cung cấp các quy tắc luồng công việc thích ứng cho các AI coding agent, giúp chuẩn hóa quy trình phát triển phần mềm. Công cụ này hỗ trợ nhiều môi trường lập trình và AI harness phổ biến như Claude Code, Cursor và GitHub Copilot.",
+   "why_it_matters": "Giúp tối ưu hóa và tích hợp các công cụ AI coding agent vào quy trình CI/CD và phát triển phần mềm hàng ngày của bạn một cách có cấu trúc."
+  },
+  {
+   "id": "680f50e02f7bdf481ca16a9e0306266c1689f280",
+   "source": "github",
+   "title": "l0ng-ai/openidea: The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+   "url": "https://github.com/l0ng-ai/openidea",
+   "discussion_url": null,
+   "score": 310,
+   "comments": 0,
+   "published_at": "2026-12-25T10:55:46.880005+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+   "relevance": 8.0,
+   "reason": "IDE Rust nhanh, hỗ trợ nhiều ngôn ngữ, tăng năng suất lập trình.",
+   "summary": "OpenIDEA là môi trường phát triển tích hợp (IDE) được viết lại bằng Rust với giao diện và phím tắt theo phong cách IntelliJ IDEA. Dự án hỗ trợ hơn 60 ngôn ngữ lập trình, tích hợp công cụ quản lý cơ sở dữ liệu, Git, terminal và sử dụng plugin WebAssembly.",
+   "why_it_matters": "Mang lại trải nghiệm IDE quen thuộc của IntelliJ nhưng với hiệu năng native nhanh hơn và tiêu thụ ít tài nguyên hơn cho công việc phát triển full-stack."
+  },
+  {
+   "id": "40449e30a4d7c6264b7f3f40dab6a1c3d47e0f6c",
+   "source": "hn",
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "discussion_url": "https://news.ycombinator.com/item?id=51034783",
+   "score": 274,
+   "comments": 100,
+   "published_at": "2026-12-24T08:12:25Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.375,
+   "reason": null,
+   "summary": "Samsung chuyển quyền truy cập SmartThings API sang mô hình trả phí với gói Developer Plan từ giữa tháng 12 năm 2026. Người dùng Home Assistant cần phải cập nhật tích hợp mới và cung cấp Personal Access Token (PAT) để duy trì kết nối thiết bị.",
+   "why_it_matters": "Ảnh hưởng trực tiếp đến các hệ thống tự động hóa nhà thông minh cá nhân tích hợp qua API của bên thứ ba."
+  },
+  {
+   "id": "bc0515750efca0eecb76492b9dbc77c0a84a7755",
+   "source": "hn",
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour",
+   "discussion_url": "https://news.ycombinator.com/item?id=51035653",
+   "score": 231,
+   "comments": 102,
+   "published_at": "2026-12-24T10:20:46Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.125,
+   "reason": null,
+   "summary": "Nghiên cứu mới phát triển một nền tảng chẩn đoán dùng lượng máu nhỏ và các hạt immunojanus để phát hiện sớm 4 bệnh gồm ung thư và Alzheimer. Phương pháp này sử dụng thuật toán phân tích chuyển động Brownian để đạt độ chính xác từ 90 đến 99% trong thời gian ngắn.",
+   "why_it_matters": "Dù mang tính đột phá trong y sinh học, công nghệ này hiện chưa có sự liên quan trực tiếp đến các ngăn xếp phần mềm hay công việc phát triển hệ thống hằng ngày của bạn."
+  },
+  {
+   "id": "5f850bcb52e1f03e90beaaead4d79ebeb2abfe56",
+   "source": "github",
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "discussion_url": null,
+   "score": 1251,
+   "comments": 0,
+   "published_at": "2026-12-25T10:55:46.880005+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "relevance": 7.0,
+   "reason": "Công cụ AI hỗ trợ UI/UX, hữu ích cho full‑stack front‑end.",
+   "summary": "Dự án mã nguồn mở này cung cấp một kỹ năng AI giúp thiết kế UI/UX chuyên nghiệp trên nhiều nền tảng. Tính năng nổi bật là Design System Generator có khả năng phân tích yêu cầu để tự động tạo hệ thống thiết kế hoàn chỉnh chỉ trong vài giây.",
+   "why_it_matters": "Công cụ AI này giúp tự động hóa việc tạo ra các design system phù hợp, hỗ trợ nhà phát triển full-stack nhanh chóng dựng giao diện trực quan cho ứng dụng mà không cần tốn nhiều thời gian thiết kế thủ công."
+  },
+  {
+   "id": "998b1a58955d345098d9c0a83871ff2bd5ca44bf",
+   "source": "github",
+   "title": "Vincentwei1021/video-shotcraft: AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "discussion_url": null,
+   "score": 200,
+   "comments": 0,
+   "published_at": "2026-12-25T10:55:46.880005+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+   "relevance": 6.9444,
+   "reason": null,
+   "summary": "Đây là một kỹ năng AI tích hợp cho Claude Code và Codex, cho phép tự động dựng video quảng cáo sản phẩm trực tiếp từ mã nguồn và ảnh chụp màn hình bằng Remotion. Công cụ này cung cấp thư viện phong phú các hiệu ứng chuyển động, đồng bộ nhịp điệu âm thanh và tích hợp sẵn trình chỉnh sửa dạng CapCut để xuất file MP4 có thể chỉnh sửa tiếp.",
+   "why_it_matters": "Công cụ AI dạng coding agent này giúp tự động hóa quy trình tạo video demo sản phẩm trực tiếp từ code, tối ưu hóa quy trình làm việc cho các lập trình viên muốn nhanh chóng trưng bày tính năng."
+  },
+  {
+   "id": "8097098cc0a49436bba48cc69fdc43673a3d18d7",
+   "source": "hn",
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "discussion_url": "https://news.ycombinator.com/item?id=51035998",
+   "score": 223,
+   "comments": 88,
+   "published_at": "2026-12-24T11:07:04Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 6.875,
+   "reason": null,
+   "summary": "Dự án này tái tạo lại 5.3 km phần phía tây của Bức tường Berlin cùng với các tác phẩm graffiti nguyên bản năm 1984 dưới dạng không gian 3D. Đây là một công trình lưu trữ lịch sử được dựng lại chi tiết dựa trên bối cảnh thực tế trong quá khứ.",
+   "why_it_matters": "Dù là một dự án 3D trực quan thú vị về lịch sử, nội dung này thiếu chiều sâu kỹ thuật về backend, hạ tầng hay công cụ phát triển phần mềm để phục vụ cho công việc của bạn."
+  },
+  {
+   "id": "5e22eef442c2a393fe33d83af472b7e1fc036a39",
+   "source": "lobsters",
+   "title": "Futhark 1.0 released",
+   "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+   "discussion_url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
+   "score": 71,
+   "comments": 11,
+   "published_at": "2026-12-24T05:49:05.130000-06:00",
+   "tags": [
+    "programming",
+    "release"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 6.7857,
+   "reason": null,
+   "summary": "Ngôn ngữ lập trình Futhark vừa chính thức phát hành phiên bản 1.0 sau gần mười năm phát triển. Điểm nhấn cốt lõi là trình biên dịch giờ đây đã có khả năng xử lý mọi chương trình đúng kiểu dữ liệu thành mã GPU, bao gồm cả các trường hợp song song lồng nhau không đồng nhất.",
+   "why_it_matters": "Việc hoàn thiện khả năng biên dịch sang GPU cho các bài toán tính toán hiệu năng cao cung cấp một góc nhìn kỹ thuật thú vị về tối ưu hóa hệ thống phân tán và phần cứng."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 80,
+  "fetched_github": 54,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 159,
+  "after_dedupe": 154,
+  "after_filter": 72,
+  "ai": "groq",
+  "ai_tokens_in": 14138,
+  "ai_tokens_out": 4800,
+  "sent": 10,
+  "summarized": 10
+ }
+}
