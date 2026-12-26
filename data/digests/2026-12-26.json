@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "4ff2ea89060b6f7a5719f725c023698905f16b0c",
+   "source": "github",
+   "title": "future-agi/future-agi: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "url": "https://github.com/future-agi/future-agi",
+   "discussion_url": null,
+   "score": 1180,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "relevance": 9.0,
+   "reason": "Nền tảng open-source đánh giá và cải tiến LLM, agent.",
+   "summary": "Future AGI là một nền tảng mã nguồn mở, có thể tự host để đánh giá, theo dõi và cải thiện các ứng dụng AI agent và LLM. Công cụ này cung cấp tính năng tracing từng bước, đánh giá tự động, giả lập người dùng, tối ưu prompt và tích hợp gateway bảo vệ dữ liệu thời gian thực qua các SDK đa ngôn ngữ.",
+   "why_it_matters": "Giúp bạn dễ dàng debug, tracing và đánh giá các luồng LLM và AI agent trong hệ thống backend của mình thông qua khả năng tự host linh hoạt."
+  },
+  {
+   "id": "8cd0995ef5c1bec94bd72e3e12cbe59b8bef3e31",
+   "source": "github",
+   "title": "anthropics/sandbox-runtime: A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "discussion_url": null,
+   "score": 362,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "relevance": 9.0,
+   "reason": "Công cụ sandbox Linux nhẹ không cần container cho DevOps.",
+   "summary": "Sandbox Runtime (srt) là một công cụ sandboxing nhẹ ở cấp độ hệ điều hành, giúp giới hạn quyền truy cập hệ thống file và mạng cho các tiến trình độc lập mà không cần dùng container. Công cụ này sử dụng các cơ chế gốc như sandbox-exec trên macOS và bubblewrap trên Linux, hỗ trợ bảo mật cho các AI agent và local MCP server.",
+   "why_it_matters": "Cung cấp giải pháp DevOps bảo mật để cô lập các tiến trình và MCP server ngay trên máy chủ hoặc môi trường phát triển của bạn mà không tốn tài nguyên chạy container nặng."
+  },
+  {
+   "id": "d3e15fd66da7c2df86e6192781ed7a22aa2e9424",
+   "source": "github",
+   "title": "multica-ai/multica: The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+   "url": "https://github.com/multica-ai/multica",
+   "discussion_url": null,
+   "score": 140,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+   "relevance": 9.0,
+   "reason": "Không gian làm việc team cho nhiều coding agent kết hợp.",
+   "summary": "Multica là một workspace nguồn mở dành cho các lập trình viên AI agent, cho phép kết hợp nhiều công cụ như Claude Code, Codex và Antigravity vào một bảng quản lý chung. Nền tảng này hỗ trợ gán task, chạy tác vụ nền, theo dõi execution log chi tiết và kiểm soát mã nguồn trước khi deploy trên hạ tầng tự quản lý.",
+   "why_it_matters": "Giúp bạn quản lý và phối hợp nhiều coding agent khác nhau trong quy trình phát triển full-stack một cách tập trung và có kiểm soát."
+  },
+  {
+   "id": "602bad44c9608dc6600f4809f582988c78ae1310",
+   "source": "github",
+   "title": "Project-HAMi/HAMi: Heterogeneous GPU Sharing on Kubernetes",
+   "url": "https://github.com/Project-HAMi/HAMi",
+   "discussion_url": null,
+   "score": 64,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Heterogeneous GPU Sharing on Kubernetes",
+   "relevance": 9.0,
+   "reason": "Giải pháp chia sẻ GPU dị thể trên Kubernetes cho DevOps.",
+   "summary": "HAMi (Heterogeneous AI Computing Virtualization Middleware) là phần mềm trung gian ảo hóa GPU trên Kubernetes dành cho hạ tầng AI. Công cụ này giúp các nền tảng chia sẻ GPU đắt đỏ và các bộ tăng tốc phần cứng khác giữa các workload Kubernetes, đồng thời cô lập bộ nhớ thiết bị mà không cần sửa đổi mã ứng dụng.",
+   "why_it_matters": "Cực kỳ hữu ích cho công việc DevOps khi bạn cần tối ưu hóa chi phí và tài nguyên cụm Kubernetes cho các workload AI và học máy."
+  },
+  {
+   "id": "c22bac74e64d25b7bdfb6aa3dee8c0820673d568",
+   "source": "github",
+   "title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+   "url": "https://github.com/bex-co/bex",
+   "discussion_url": null,
+   "score": 138,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+   "relevance": 9.0,
+   "reason": "Nền tảng deploy AI-native tự host tích hợp agent và git.",
+   "summary": "Bex là giải pháp PaaS mã nguồn mở, hỗ trợ AI, thay thế cho Render, cho phép deploy ứng dụng từ Git lên hạ tầng tự quản lý với trải nghiệm quen thuộc. Nền tảng này hỗ trợ Docker, nhiều ngôn ngữ backend, tích hợp database như PostgreSQL và Valkey, đồng thời cung cấp control plane chuẩn hóa cho cả con người lẫn AI agent thông qua MCP.",
+   "why_it_matters": "Mang lại trải nghiệm PaaS tiện lợi giống Render nhưng chạy hoàn toàn trên hạ tầng tự host của bạn, hỗ trợ tích hợp CI/CD và quản lý hạ tầng bằng mã nguồn mở."
+  },
+  {
+   "id": "76bc22047c3676296b753736129f1df042a77067",
+   "source": "github",
+   "title": "mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "url": "https://github.com/mlflow/mlflow",
+   "discussion_url": null,
+   "score": 69,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "relevance": 9.0,
+   "reason": "Nền tảng kỹ thuật AI mở rộng cho agent và LLM production.",
+   "summary": "MLflow là một nền tảng kỹ thuật AI mã nguồn mở toàn diện giúp các nhóm lập trình debug, đánh giá, giám sát và tối ưu hóa các ứng dụng LLM, agent cũng như mô hình ML trong môi trường production. Dự án này hỗ trợ tự động tracing thông qua OpenTelemetry, quản lý prompt, tích hợp AI Gateway cùng khả năng self-host dễ dàng bằng Docker hoặc Kubernetes.",
+   "why_it_matters": "Công cụ này cực kỳ hữu ích cho việc xây dựng, theo dõi và quản lý các ứng dụng AI và LLM trực tiếp trên hạ tầng cloud sẵn có của bạn."
+  },
+  {
+   "id": "9148e31342dd00b5755c79b249663887f068102b",
+   "source": "hn",
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+   "discussion_url": "https://news.ycombinator.com/item?id=51051727",
+   "score": 56,
+   "comments": 2,
+   "published_at": "2026-12-25T17:35:19Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Hướng dẫn ứng dụng ADK và MCP xây dựng hệ thống AI từ Google.",
+   "summary": "Google đã xây dựng một nền tảng AI chuỗi cung ứng nội bộ sử dụng Agent Development Kit (ADK) và Model Context Protocol (MCP) để quản lý các tài sản cơ sở hạ tầng phức tạp. Nền tảng này kết hợp một bộ định tuyến ngữ nghĩa (semantic router) để ánh xạ các câu hỏi kinh doanh thành các bảng và bộ lọc SQL được kiểm soát, kết nối liền mạch giữa các phiên chat vận hành và coding agent trong IDE.",
+   "why_it_matters": "Nó thể hiện một kiến trúc system design thực tế về việc áp dụng MCP và LLM agent để truy vấn dữ liệu doanh nghiệp một cách bảo mật dưới tầng IAM."
+  },
+  {
+   "id": "5169a99ac7af8c532b333e52ef751b2d18f5d0e4",
+   "source": "github",
+   "title": "agegr/pi-web: Web UI for the pi coding agent",
+   "url": "https://github.com/agegr/pi-web",
+   "discussion_url": null,
+   "score": 252,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Web UI for the pi coding agent",
+   "relevance": 8.0,
+   "reason": "Giao diện Web UI cho pi coding agent, hữu ích.",
+   "summary": "Pi Web là một giao diện web chạy trên trình duyệt dành cho coding agent pi, cho phép người dùng duyệt, tiếp tục phiên làm việc, cấu hình mô hình và kiểm tra file dự án. Công cụ này được xây dựng trên Node.js với các tính năng quản lý workspace, Git worktrees và hỗ trợ đa ngôn ngữ.",
+   "why_it_matters": "Nó cung cấp một giao diện trực quan giúp tối ưu hóa quy trình làm việc hàng ngày với các coding agent trực tiếp từ trình duyệt."
+  },
+  {
+   "id": "c61199643eed1223f5567260c79870d54e5095c3",
+   "source": "hn",
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "discussion_url": "https://news.ycombinator.com/item?id=51050196",
+   "score": 539,
+   "comments": 426,
+   "published_at": "2026-12-25T14:59:10Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Lỗ hổng bảo mật đáng chú ý trên hệ điều hành NixOS.",
+   "summary": "Một lập trình viên đã phát hiện một file thực thi đáng ngờ hoạt động như một backdoor được tạo ra và chạy thông qua systemd trên laptop sử dụng hệ điều hành NixOS của họ. Tác giả đã dùng coding agent để dựng lại dòng thời gian của các tiến trình nhưng vẫn chưa thể truy vết chính xác nguồn gốc xâm nhập từ các gói phần mềm bên ngoài.",
+   "why_it_matters": "Bài học thực tế về bảo mật hệ thống và tầm quan trọng của việc kiểm soát chặt chẽ các nguồn flake và dependency bên ngoài trong cấu hình DevOps."
+  },
+  {
+   "id": "9490666391e9013bb5ec3487757fe64b479f4a3e",
+   "source": "github",
+   "title": "Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "url": "https://github.com/Thysrael/Horizon",
+   "discussion_url": null,
+   "score": 950,
+   "comments": 0,
+   "published_at": "2026-12-26T10:54:07.982157+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "relevance": 8.0,
+   "reason": "Công cụ radar tin tức tích hợp AI tự host.",
+   "summary": "Horizon là một hệ thống radar tin tức hỗ trợ bởi AI giúp thu thập, lọc, khử trùng lặp và tạo các bản tin tóm tắt hàng ngày từ nhiều nguồn khác nhau như RSS, Hacker News, GitHub và mạng xã hội. Công cụ cho phép tùy chỉnh cấu hình chấm điểm, quy tắc biên tập và xuất bản nội dung qua Markdown, GitHub Pages hoặc webhook.",
+   "why_it_matters": "Đây là một dự án nguồn mở tiện lợi giúp bạn tự động hóa việc tổng hợp thông tin công nghệ và kỹ thuật hàng ngày một cách có chọn lọc."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 54,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 179,
+  "after_dedupe": 175,
+  "after_filter": 92,
+  "ai": "gemini",
+  "ai_tokens_in": 14608,
+  "ai_tokens_out": 4573,
+  "sent": 10,
+  "summarized": 10
+ }
+}
