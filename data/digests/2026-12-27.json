@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "id": "8abd18d318e8ccc5f3734ec2018a184f40b37943",
+   "source": "github",
+   "title": "yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "discussion_url": null,
+   "score": 370,
+   "comments": 0,
+   "published_at": "2026-12-27T10:33:37.161573+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "relevance": 11.8095,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
+   "source": "lobsters",
+   "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "discussion_url": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+   "score": 54,
+   "comments": 31,
+   "published_at": "2026-12-25T09:10:08.055000-06:00",
+   "tags": [
+    "ai",
+    "programming"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 10.5,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "76ae0a6247fe05a8270842aa2a31cfe1a5bad854",
+   "source": "hn",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "discussion_url": "https://news.ycombinator.com/item?id=51061881",
+   "score": 1418,
+   "comments": 1017,
+   "published_at": "2026-12-26T15:10:46Z",
+   "tags": [],
+   "also_on": [],
+   "description": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is…",
+   "relevance": 9.875,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "3def475be658213e62a9fcfef739198d890a0360",
+   "source": "github",
+   "title": "thesysdev/openui: The Open Standard for Generative UI",
+   "url": "https://github.com/thesysdev/openui",
+   "discussion_url": null,
+   "score": 938,
+   "comments": 0,
+   "published_at": "2026-12-27T10:33:37.161573+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The Open Standard for Generative UI",
+   "relevance": 9.7619,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "3645bcad065d9c0543f1a708efca3315744a98eb",
+   "source": "lobsters",
+   "title": "Happy Holidays to you and all of your folks",
+   "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+   "discussion_url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+   "score": 224,
+   "comments": 14,
+   "published_at": "2026-12-24T09:44:49.332000-06:00",
+   "tags": [
+    "ask"
+   ],
+   "also_on": [],
+   "description": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)",
+   "relevance": 9.6429,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "a9af9ae6594c0b33f77db891c779391c359e40c8",
+   "source": "hn",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+   "score": 834,
+   "comments": 356,
+   "published_at": "2026-12-26T16:19:19Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.625,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "55b0486606adfe6ac7b74ed23d1d117e808b9eea",
+   "source": "hn",
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062162",
+   "score": 549,
+   "comments": 284,
+   "published_at": "2026-12-26T15:33:02Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.375,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "590eb1c8707c427c898c3d0949091e67f162a36c",
+   "source": "github",
+   "title": "armanlife/arman-vpn-client: Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+   "url": "https://github.com/armanlife/arman-vpn-client",
+   "discussion_url": null,
+   "score": 468,
+   "comments": 0,
+   "published_at": "2026-12-27T10:33:37.161573+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+   "relevance": 9.2857,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "5e29df9f200eec7042facfd1590179d02e51f862",
+   "source": "lobsters",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://alexwlchan.net/2026/static-git",
+   "discussion_url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
+   "score": 57,
+   "comments": 10,
+   "published_at": "2026-12-26T07:41:39.316000-06:00",
+   "tags": [
+    "vcs"
+   ],
+   "also_on": [
+    "hn"
+   ],
+   "description": null,
+   "relevance": 9.2143,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "id": "b9becafbf723f7a58b57795fc15aacbb05ac7060",
+   "source": "hn",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev",
+   "discussion_url": "https://news.ycombinator.com/item?id=51060641",
+   "score": 337,
+   "comments": 173,
+   "published_at": "2026-12-26T13:08:10Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.125,
+   "reason": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "stats": {
+  "fetched_hn": 88,
+  "fetched_github": 53,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 166,
+  "after_dedupe": 159,
+  "after_filter": 75,
+  "ai": "unavailable",
+  "sent": 10
+ }
+}
