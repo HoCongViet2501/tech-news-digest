@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "86cd17b5526e6d46f9257b6d5ab740a49a0f55fa",
+   "source": "github",
+   "title": "opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "url": "https://github.com/opendatalab/MinerU",
+   "discussion_url": null,
+   "score": 963,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "relevance": 9.0,
+   "reason": "Công cụ tuyệt vời để chuẩn bị dữ liệu tài liệu cho LLM và AI agent.",
+   "summary": "Opendatalab MinerU là công cụ mã nguồn mở giúp chuyển đổi các tài liệu phức tạp như PDF, hình ảnh và tài liệu Office sang định dạng Markdown hoặc JSON cấu trúc sẵn sàng cho LLM. Phiên bản MinerU 4.x cải thiện hiệu suất với các gói nhỏ gọn hơn, hỗ trợ tăng tốc GPU trên nhiều nền tảng và cung cấp tích hợp CLI cho các agent AI.",
+   "why_it_matters": "Giúp các full-stack developer dễ dàng xây dựng các workflow tự động hóa và ứng dụng RAG bằng cách trích xuất chính xác văn bản, bảng biểu và công thức từ tài liệu phức tạp vào AI agents."
+  },
+  {
+   "id": "af2a47ae858fe7c35af70f98af96e714aae9c446",
+   "source": "github",
+   "title": "Gentleman-Programming/gentle-ai: Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
+   "url": "https://github.com/Gentleman-Programming/gentle-ai",
+   "discussion_url": null,
+   "score": 5,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
+   "relevance": 9.0,
+   "reason": "Công cụ cấu hình và quản lý MCP servers cho AI coding agents.",
+   "summary": "Gentle-AI là một môi trường cấu hình mã nguồn mở giúp bổ sung bộ nhớ bền vững, quy trình làm việc và các công cụ quản lý cho các AI coding agent phổ biến như Claude Code, Cursor hay OpenCode. Công cụ này áp dụng phương pháp Organic-Driven Development (ODD) để duy trì ngữ cảnh làm việc qua các phiên mà không bị phụ thuộc vào nhà cung cấp.",
+   "why_it_matters": "Tối ưu hóa hiệu suất làm việc hàng ngày với các AI coding agent bằng cách giải quyết tình trạng mất ngữ cảnh sau mỗi phiên làm việc và chuẩn hóa quy trình gọi subagent."
+  },
+  {
+   "id": "e5096c0cb2ccf6f46ea1664115e14a59e003c247",
+   "source": "github",
+   "title": "opencost/opencost: Cost monitoring for Kubernetes workloads and cloud costs",
+   "url": "https://github.com/opencost/opencost",
+   "discussion_url": null,
+   "score": 0,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Cost monitoring for Kubernetes workloads and cloud costs",
+   "relevance": 9.0,
+   "reason": "Công cụ giám sát chi phí Kubernetes và cloud rất cần thiết cho DevOps.",
+   "summary": "OpenCost cung cấp giải pháp giám sát chi phí và phân bổ tài nguyên thời gian thực cho các cluster Kubernetes và dịch vụ cloud (AWS, Azure, GCP). Phiên bản mới tích hợp Model Context Protocol (MCP) server, hỗ trợ theo dõi chi phí suy luận AI cho các deployment dùng vLLM và yêu cầu cài đặt hoàn toàn qua Helm chart.",
+   "why_it_matters": "Hỗ trợ kỹ sư DevOps quản lý hiệu quả chi phí hạ tầng cloud, Kubernetes và chi phí vận hành các mô hình AI trực tiếp thông qua các AI agent nhờ tích hợp MCP."
+  },
+  {
+   "id": "12da92c3eaa0cb37c73d941e79a9b47e2b441a7e",
+   "source": "github",
+   "title": "karmada-io/karmada: Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration",
+   "url": "https://github.com/karmada-io/karmada",
+   "discussion_url": null,
+   "score": 0,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration",
+   "relevance": 9.0,
+   "reason": "Giải pháp điều phối multi-cluster Kubernetes quan trọng cho hạ tầng.",
+   "summary": "Karmada là hệ thống quản lý mã nguồn mở đạt cấp độ tốt nghiệp của CNCF, cho phép điều phối các ứng dụng cloud-native trên nhiều cluster Kubernetes và cloud khác nhau mà không cần thay đổi mã nguồn. Hệ thống cung cấp các API chuẩn Kubernetes với các chính sách lập lịch nâng cao, quản lý trung tâm và khả năng phục hồi sau sự cố.",
+   "why_it_matters": "Giúp kỹ sư DevOps triển khai kiến trúc multi-cloud và multi-cluster một cách liền mạch, giữ nguyên công cụ Kubernetes quen thuộc mà không bị lệ thuộc vào một nhà cung cấp cụ thể."
+  },
+  {
+   "id": "e08ef814d6bf703d420b74a09c67347aa6ca6f89",
+   "source": "github",
+   "title": "fastapi/fastapi: FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+   "url": "https://github.com/fastapi/fastapi",
+   "discussion_url": null,
+   "score": 65,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+   "relevance": 9.0,
+   "reason": "Framework Python FastAPI hiệu suất cao cho backend development.",
+   "summary": "FastAPI là một web framework hiệu năng cao bằng Python, xây dựng dựa trên tiêu chuẩn type hints, giúp tăng tốc độ phát triển API và tự động sinh tài liệu OpenAPI. Framework tích hợp hoàn hảo với công cụ quản lý gói uv và cung cấp giao diện dòng lệnh FastAPI CLI để chạy môi trường phát triển dễ dàng.",
+   "why_it_matters": "Cung cấp công cụ xây dựng các dịch vụ backend và microservice bằng Python cực kỳ nhanh chóng, an toàn với kiểu dữ liệu và tối ưu cho các ứng dụng AI/ML hiện đại."
+  },
+  {
+   "id": "4c1a7c570cbfab53caa0860f0797546271ca4e64",
+   "source": "github",
+   "title": "garrytan/gbrain: Garry's Opinionated OpenClaw/Hermes Agent Brain",
+   "url": "https://github.com/garrytan/gbrain",
+   "discussion_url": null,
+   "score": 178,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+   "relevance": 8.0,
+   "reason": "Dự án mã nguồn mở thú vị về AI agent và công cụ lập trình.",
+   "summary": "GBrain là một engine mã nguồn mở cho phép các AI agent chia sẻ bộ nhớ được trích dẫn dưới dạng Markdown đơn giản. Phiên bản v0.60.844.0 tự‑host trên Postgres đạt 69 % độ chính xác trong benchmark 36‑task, trong khi mô hình nghiên cứu đạt 94 % khi đánh dấu bản ghi lỗi. Dự án cung cấp chế độ keyless bằng PGLite, hỗ trợ CLI MCP và có tùy chọn dịch vụ quản lý tại gbrain.io.",
+   "why_it_matters": "Giúp bạn sở hữu và truy xuất tri thức lịch sử của các agent mà không phụ thuộc vào nhà cung cấp, phù hợp với môi trường DevOps tự‑host."
+  },
+  {
+   "id": "e63f087357f1f2edf38f8a867d3597f9546a2cef",
+   "source": "hn",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json",
+   "discussion_url": "https://news.ycombinator.com/item?id=51075712",
+   "score": 499,
+   "comments": 92,
+   "published_at": "2026-12-27T16:51:00Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Thuật toán xử lý JSON hiệu suất cao trên GPU, rất hữu ích cho backend.",
+   "summary": "JSON Huang mô tả thuật toán mới cho việc phân tích JSON hoàn toàn trên GPU, chia quá trình thành sáu bước dựa trên các primitive song song như prefix scan. Tác giả dùng thư viện Rust “pleasant” và dự định vượt qua simdjson về tốc độ và hiệu suất năng lượng. Bài đầu tiên giải thích cách xác định chuỗi trong JSON bằng mô hình trạng thái hữu hạn song song.",
+   "why_it_matters": "Cung cấp cách tăng tốc parsing JSON trong các pipeline dữ liệu lớn, hữu ích cho backend Java/Node.js hoặc dịch vụ xử lý log trên GPU."
+  },
+  {
+   "id": "7773ad411618332005517d93e1b78b74a5be6540",
+   "source": "github",
+   "title": "anthropics/claude-code-action",
+   "url": "https://github.com/anthropics/claude-code-action",
+   "discussion_url": null,
+   "score": 287,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Action tích hợp Claude Code trực tiếp cho DevOps và CI/CD.",
+   "summary": "Claude Code Action là một GitHub Action cho phép Claude tự động trả lời câu hỏi, thực hiện review và áp dụng thay đổi mã trong PR và issue. Hỗ trợ phát hiện ngữ cảnh thông minh, đa phương thức xác thực (API key, Bedrock, Vertex AI, Microsoft Foundry) và chạy hoàn toàn trên runner của bạn. Kết quả được trả về dưới dạng JSON có thể dùng làm output cho các workflow.",
+   "why_it_matters": "Giúp tự động hoá review và sửa lỗi code trong CI/CD pipeline, giảm thời gian phản hồi cho các dự án full‑stack."
+  },
+  {
+   "id": "e58161aef9b2aa1efac7151d89a8e314951edee4",
+   "source": "github",
+   "title": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "url": "https://github.com/NVIDIA/warp",
+   "discussion_url": null,
+   "score": 230,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "relevance": 8.0,
+   "reason": "Framework Python tăng tốc GPU cho mô phỏng và machine learning.",
+   "summary": "Warp là khung Python cho phép biên dịch JIT các hàm Python thành kernel GPU hoặc CPU, cung cấp các primitive cho mô phỏng vật lý, robotics và xử lý geometry. Các kernel hỗ trợ tính khả vi và có thể tích hợp với PyTorch, JAX hoặc Paddle. Cài đặt qua pip (warp‑lang) và hỗ trợ CUDA 13.4 trên GPU NVIDIA Turing trở lên.",
+   "why_it_matters": "Cho phép bạn viết mô phỏng hoặc thuật toán ML tốc độ GPU mà không rời khỏi môi trường Python, phù hợp với công việc phát triển và tối ưu hoá mô hình."
+  },
+  {
+   "id": "3aaddaf2659e5139f47e4313037c180ff628c906",
+   "source": "github",
+   "title": "microsoft/agent-lightning: The absolute trainer to light up AI agents.",
+   "url": "https://github.com/microsoft/agent-lightning",
+   "discussion_url": null,
+   "score": 68,
+   "comments": 0,
+   "published_at": "2026-12-28T10:57:36.359865+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "The absolute trainer to light up AI agents.",
+   "relevance": 8.0,
+   "reason": "Framework huấn luyện AI agent mã nguồn mở.",
+   "summary": "Agent Lightning là một framework RL nhẹ (≈3.5k dòng) để huấn luyện AI agents bằng các harness thực tế, với hỗ trợ native Kubernetes. Phiên bản v1.0 cung cấp ví dụ huấn luyện coding agent trên Qwen3.5‑35B‑A3B, cải thiện SWE‑bench Verified từ 47.8 % lên 61.6 % chỉ với 1.8k mẫu. Bao gồm Trainer, API Gateway và Rollout Controller, và hỗ trợ INT8/INT4 inference.",
+   "why_it_matters": "Cung cấp công cụ nhanh chóng để cải thiện và triển khai coding agents trong môi trường CI/CD và Kubernetes, đáp ứng nhu cầu DevOps của bạn."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 81,
+  "fetched_github": 56,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 162,
+  "after_dedupe": 155,
+  "after_filter": 70,
+  "ai": "gemini",
+  "ai_tokens_in": 14675,
+  "ai_tokens_out": 5245,
+  "sent": 10,
+  "summarized": 10
+ }
+}
