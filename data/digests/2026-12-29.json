@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "014f70315948887b76dff0fc44e7bd807d3cb0ed",
+   "source": "hn",
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+   "discussion_url": "https://news.ycombinator.com/item?id=51086720",
+   "score": 202,
+   "comments": 45,
+   "published_at": "2026-12-28T12:43:26Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "FastAPI tích hợp MCP, rất hữu ích cho lập trình backend.",
+   "summary": "FastAPI đã bổ sung hỗ trợ chính thức cho Model Context Protocol (MCP) thông qua FastMixin và FastMCP, cho phép các hàm Python hoạt động như các công cụ AI mà không cần cấu hình phức tạp. Bản cập nhật này giới thiệu decorator `@mcp.tool` để tự động suy luận kiểu dữ liệu và docstring cho các client AI, cùng với cơ chế bảo mật và quản lý dependency riêng biệt.",
+   "why_it_matters": "Cập nhật này giúp bạn dễ dàng tích hợp các AI coding agents và LLM tooling trực tiếp vào ứng dụng backend Python của mình."
+  },
+  {
+   "id": "919cf138cf122381aa754b93362e504ae916d150",
+   "source": "hn",
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "discussion_url": "https://news.ycombinator.com/item?id=51090466",
+   "score": 509,
+   "comments": 131,
+   "published_at": "2026-12-28T17:00:54Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 9.0,
+   "reason": "Lỗ hổng bảo mật nghiêm trọng trong registry của Ansible/CI.",
+   "summary": "Ansible Galaxy, kho lưu trữ chính thức cho các collection của Ansible, đã phải tạm ngắt kết nối sau khi một kẻ tấn công khai thác lỗ hổng zero-day để xâm phạm hạ tầng sản xuất. Sự cố này tạo ra rủi ro phát tán mã độc qua các bản cập nhật collection tin cậy, buộc các tổ chức phải kiểm tra lại tính toàn vẹn của các gói đã tải về từ ngày 7 tháng 12.",
+   "why_it_matters": "Vì bạn sử dụng các công cụ CI/CD và tự động hóa hạ tầng, việc này đòi hỏi bạn phải kiểm tra ngay lập tức các pipeline deployment để đảm bảo không bị ảnh hưởng bởi mã độc từ các gói nguồn ngoài."
+  },
+  {
+   "id": "2dbe5444e0b3f2b60934615c9e487b0332f6a3dc",
+   "source": "hn",
+   "title": "OpenSSH 10.7",
+   "url": "https://openssh.org/releasenotes.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51087429",
+   "score": 548,
+   "comments": 150,
+   "published_at": "2026-12-28T13:41:43Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Bản phát hành OpenSSH quan trọng liên quan đến bảo mật hệ thống.",
+   "summary": "OpenSSH 10.7 đã được phát hành với nhiều bản vá lỗi bảo mật quan trọng, một phần lớn trong số đó được tìm thấy nhờ sự trợ giúp của AI. Bản phát hành này cũng đưa ra thông báo ngừng hỗ trợ tính năng nén dữ liệu và chuẩn bị vô hiệu hóa mặc định các thuật toán trao đổi khóa cổ điển nhằm nâng cao tính bảo mật.",
+   "why_it_matters": "Là một dev quản lý hệ thống cloud và hạ tầng, bạn cần nắm bắt các thay đổi về cấu hình mã hóa và chuẩn bị nâng cấp để duy trì tính bảo mật cho kết nối SSH."
+  },
+  {
+   "id": "57dfde0522180c229093c7b8b051fe46ecbd9134",
+   "source": "hn",
+   "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51085553",
+   "score": 178,
+   "comments": 23,
+   "published_at": "2026-12-28T11:07:42Z",
+   "tags": [],
+   "also_on": [
+    "lobsters"
+   ],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Lỗi bảo mật nghiêm trọng liên quan đến khóa RSA.",
+   "summary": "Các nhà nghiên cứu đã phát hiện hai lỗ hổng mật mã nghiêm trọng trong chứng chỉ cấp hộ chiếu của Trung Quốc, bao gồm việc sử dụng thuật toán phân tích thừa số Fermat và các thừa số nguyên tố chung cho khóa RSA. Những điểm yếu này cho phép khôi phục khóa bí mật RSA một cách dễ dàng, và ICAO đã phải đưa các chứng chỉ bị ảnh hưởng vào danh sách thu hồi (CRL).",
+   "why_it_matters": "Bài viết cung cấp thông tin kỹ thuật thú vị về các lỗi thiết kế hệ thống phân tán và cấu hình mã hóa RSA trong thực tế."
+  },
+  {
+   "id": "94605790cd07c67502bc30ace3b3ed40671c27d2",
+   "source": "hn",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "discussion_url": "https://news.ycombinator.com/item?id=51091536",
+   "score": 154,
+   "comments": 26,
+   "published_at": "2026-12-28T18:06:20Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Sự cố bảo mật từ Mistral AI, yêu cầu đổi credentials.",
+   "summary": "Mistral AI đã thông báo về một vụ vi phạm bảo mật ảnh hưởng đến các sandbox Vibe hoạt động vào đầu tháng 11, khiến tin tặc có thể truy cập mã nguồn và lịch sử phiên làm việc của khách hàng. Công ty đã yêu cầu những người dùng bị ảnh hưởng tiến hành thu hồi và xoay vòng các thông tin xác thực hoặc bí mật có lưu trong môi trường này.",
+   "why_it_matters": "Sự cố này liên quan đến rủi ro bảo mật trong các môi trường phát triển tích hợp AI, nhắc nhở bạn cần cẩn trọng khi lưu trữ các secret trong các sandbox hoặc công cụ lập trình AI bên thứ ba."
+  },
+  {
+   "id": "3d649df24185641f65f3c206a83bbc58065b7bf3",
+   "source": "github",
+   "title": "Companion-Inc/feynman: The open source AI research agent.",
+   "url": "https://github.com/Companion-Inc/feynman",
+   "discussion_url": null,
+   "score": 228,
+   "comments": 0,
+   "published_at": "2026-12-29T12:20:53.974967+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The open source AI research agent.",
+   "relevance": 7.0,
+   "reason": "Dự án AI agent mã nguồn mở đáng chú ý cho developer.",
+   "summary": "Feynman là một open-source AI research agent chạy trên macOS, Linux và Windows, hỗ trợ tích hợp với các model provider và editor như Zed. Công cụ này cung cấp nhiều workflow chuyên sâu như deep research, tổng hợp tài liệu, kiểm thử code với paper, và lặp lại thử nghiệm tự động. Các kết quả và tệp dữ liệu được lưu trữ trực tiếp cùng với provenance file để kiểm chứng nguồn.",
+   "why_it_matters": "Cung cấp một agent tự động hóa các tác vụ nghiên cứu khoa học và tài liệu kỹ thuật, tích hợp tốt với MCP và các coding assistant."
+  },
+  {
+   "id": "e95d5dcc5302b1b8fd6b8980b3f674156d0ac5b8",
+   "source": "hn",
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+   "discussion_url": "https://news.ycombinator.com/item?id=51086990",
+   "score": 304,
+   "comments": 73,
+   "published_at": "2026-12-28T13:07:00Z",
+   "tags": [],
+   "also_on": [],
+   "description": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th...",
+   "relevance": 7.0,
+   "reason": "Kỹ thuật phần cứng và hacking thiết bị Starlink.",
+   "summary": "Bài viết phân tích quá trình nghiên cứu và thực thi một lỗ hổng remote code execution toàn diện (full-chain exploit) trên Starlink User Terminal (Dish) mà không cần truy cập vật lý. Nhóm nghiên cứu đã trích xuất firmware, khai thác cơ chế cấp phát bộ nhớ của musl mallocng, và bứt phá sandbox AppArmor để đạt quyền root. SpaceX sau đó đã phát hành các bản vá và biện pháp giảm thiểu bảo mật để củng cố nền tảng.",
+   "why_it_matters": "Mang lại góc nhìn sâu sắc về bảo mật hệ thống phân tán, cơ chế sandbox và các kỹ thuật khai thác bộ nhớ trong thiết bị biên IoT."
+  },
+  {
+   "id": "0dd335538d0d4797e5c1c4c8aa69a10344f597d6",
+   "source": "github",
+   "title": "Marker-Inc-Korea/AutoRAG: Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
+   "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+   "discussion_url": null,
+   "score": 48,
+   "comments": 0,
+   "published_at": "2026-12-29T12:20:53.974967+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
+   "relevance": 7.0,
+   "reason": "Công cụ RAG chạy local không cần Docker, hữu ích cho AI dev.",
+   "summary": "AutoRAG là một công cụ local RAG tự động tối ưu hóa (overfit) việc tìm kiếm dựa trên tài liệu, email và đoạn chat cá nhân thông qua việc fine-tune các model nhỏ ngay trên thiết bị. Công cụ hỗ trợ nhiều định dạng dữ liệu khác nhau và tích hợp mượt mà với các client tương thích MCP như Claude Code và Cursor mà không cần Docker. Kết quả benchmark cho thấy hiệu suất xử lý nhanh hơn và chi phí thấp hơn so với các giải pháp RAG thông thường.",
+   "why_it_matters": "Cải thiện đáng kể hiệu quả tra cứu tài liệu cục bộ cho các coding agent và công cụ AI hỗ trợ lập trình thông qua giao thức MCP."
+  },
+  {
+   "id": "e252743bcbd72b7723b9327dde9ee9be5d1c633e",
+   "source": "github",
+   "title": "Hacker-Valley-Media/Interceptor: Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.",
+   "url": "https://github.com/Hacker-Valley-Media/Interceptor",
+   "discussion_url": null,
+   "score": 45,
+   "comments": 0,
+   "published_at": "2026-12-29T12:20:53.974967+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.",
+   "relevance": 7.0,
+   "reason": "Công cụ browser automation và MCP server cho AI agent.",
+   "summary": "Interceptor là một công cụ dòng lệnh và MCP server giúp tích hợp trình duyệt web, ứng dụng native trên desktop (macOS, Windows, Linux) và thiết bị iPhone vật lý vào các AI agent. Công cụ này cho phép agent tự động hóa thao tác UI, đọc traffic mạng của trang web và tương tác với các ứng dụng mà không cần lộ thông tin đăng nhập nhạy cảm. Quá trình cài đặt hỗ trợ nhiều agent phổ biến như Claude Code, Cursor và Codex.",
+   "why_it_matters": "Mở rộng khả năng tự động hóa DevOps và kiểm thử end-to-end trên nhiều nền tảng thông qua tích hợp MCP trực tiếp cho AI agents."
+  },
+  {
+   "id": "53084d8572030b89bb8fdefdde6b86ce4aab7de1",
+   "source": "lobsters",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+   "url": "https://chunkofcoal.com/posts/gpu-json",
+   "discussion_url": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on",
+   "score": 39,
+   "comments": 5,
+   "published_at": "2026-12-27T10:49:14.828000-06:00",
+   "tags": [
+    "graphics",
+    "rust"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.0,
+   "reason": "Thuật toán tối ưu parse JSON sử dụng GPU.",
+   "summary": "Bài viết giới thiệu thuật toán \"JSON Huang\" nhằm phân tích cú pháp JSON hoàn toàn trên GPU bằng cách chuyển đổi các bài toán tuần tự thành các phép toán song song (parallel primitives). Tác giả áp dụng các khái niệm như maps, monoids và prefix scans, đồng thời xây dựng thư viện Rust mang tên pleasant để lập trình GPU theo mô hình SIMT. Mục tiêu là đạt hiệu suất vượt trội so với simdjson về tốc độ và năng lượng.",
+   "why_it_matters": "Cung cấp một cách tiếp cận tối ưu hóa hiệu năng cực cao khi xử lý dữ liệu lớn thông qua lập trình song song trên GPU bằng Rust."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 51,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 176,
+  "after_dedupe": 172,
+  "after_filter": 88,
+  "ai": "gemini",
+  "ai_tokens_in": 13935,
+  "ai_tokens_out": 4030,
+  "sent": 10,
+  "summarized": 10
+ }
+}
