@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "ab15f474a2763269ec4e90c6123dcec8d5ee3dbf",
+   "source": "github",
+   "title": "bytedance/deer-flow: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "url": "https://github.com/bytedance/deer-flow",
+   "discussion_url": null,
+   "score": 329,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "relevance": 9.0,
+   "reason": "Mã nguồn mở SuperAgent harness xử lý tác vụ dài hạn phức tạp.",
+   "summary": "ByteDance đã phát hành DeerFlow 2.0, một bản viết lại từ đầu của khung super agent mã nguồn mở dựa trên LangGraph và LangChain. Công cụ này hoạt động như một runtime tích hợp sẵn filesystem, memory, sandbox, và khả năng điều phối sub-agent để tự động hóa các tác vụ dài hạn từ vài phút đến vài giờ.",
+   "why_it_matters": "Cung cấp cho bạn một hạ tầng agent mã nguồn mở mạnh mẽ để tự động hóa các quy trình phát triển phần mềm và CI/CD phức tạp ngay trên môi trường local hoặc Docker."
+  },
+  {
+   "id": "e30f8dee0b0bb108c2cf44a554cfd974a5900266",
+   "source": "github",
+   "title": "NVIDIA/SkillSpector: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+   "url": "https://github.com/NVIDIA/SkillSpector",
+   "discussion_url": null,
+   "score": 125,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+   "relevance": 9.0,
+   "reason": "Công cụ bảo mật quét lỗ hổng cho Claude Code, Codex và MCP skills.",
+   "summary": "NVIDIA giới thiệu SkillSpector, một công cụ bảo mật mã nguồn mở giúp quét các kỹ năng của AI agent như Claude Code, Codex hay MCP để tìm lỗ hổng và mã độc. Công cụ này thực hiện phân tích tĩnh kết hợp đánh giá ngữ nghĩa bằng LLM, đồng thời kiểm tra phụ thuộc thời gian thực với OSV.dev.",
+   "why_it_matters": "Giúp bạn chủ động kiểm tra độ an toàn của các MCP tool và agent skill trước khi tích hợp vào môi trường phát triển để tránh các rủi ro bảo mật supply-chain."
+  },
+  {
+   "id": "53292bf10927939673d46c6610ed62d2ce4f9bfe",
+   "source": "github",
+   "title": "infiniflow/ragflow: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "url": "https://github.com/infiniflow/ragflow",
+   "discussion_url": null,
+   "score": 635,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "relevance": 8.0,
+   "reason": "RAG engine và context infrastructure hữu ích cho kiến trúc hệ thống và AI backend.",
+   "summary": "RAGFlow 1.1.0 ra mắt, cung cấp một engine Retrieval-Augmented Generation (RAG) kết hợp khả năng agentic để trích xuất tri thức từ dữ liệu phi cấu trúc phức tạp. Phiên bản này bổ sung các chế độ tư duy khác nhau, khả năng tương thích Docker, cùng các mẫu biên soạn tri thức thành biểu đồ hoặc wiki.",
+   "why_it_matters": "Mang đến một giải pháp RAG production-ready dễ dàng triển khai qua Docker để tích hợp ngữ cảnh dữ liệu lớn vào các ứng dụng backend của bạn."
+  },
+  {
+   "id": "0876c9c2b39765c74de5f7cb09e4d083d75c8946",
+   "source": "github",
+   "title": "CopilotKit/OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "discussion_url": null,
+   "score": 190,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "relevance": 8.0,
+   "reason": "Giải pháp AI bot mã nguồn mở, tự host và tích hợp đa stack.",
+   "summary": "CopilotKit giới thiệu OpenBot, một không gian làm việc mã nguồn mở có thể tự host (self-host) dành cho các AI bot và agent. Công cụ này hỗ trợ nhiều mô hình LLM khác nhau, tích hợp qua chuẩn AG-UI và cung cấp các biểu đồ Helm để triển khai trên Kubernetes.",
+   "why_it_matters": "Cho phép bạn tự host môi trường làm việc cho AI agent trên hệ thống Kubernetes nội bộ với khả năng kiểm soát phân quyền và tích hợp linh hoạt vào hạ tầng sẵn có."
+  },
+  {
+   "id": "2c7b3111701b0646ddb76e13c56e478dfb7d8c16",
+   "source": "github",
+   "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "discussion_url": null,
+   "score": 515,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "relevance": 8.0,
+   "reason": "Hạ tầng tri thức kết nối web cho AI agents.",
+   "summary": "Firecrawl là hạ tầng tri thức mã nguồn mở giúp các AI agent tìm kiếm, cào dữ liệu web và tương tác trực tiếp với các trang phức tạp. Công cụ này cung cấp cả dạng binary chạy local (hỗ trợ MCP server) lẫn các SDK đa ngôn ngữ để trả về dữ liệu định dạng Markdown sạch.",
+   "why_it_matters": "Cung cấp một MCP server và công cụ cào web tối ưu hóa token để bạn dễ dàng tích hợp khả năng truy xuất dữ liệu internet thời gian thực vào các agent cá nhân."
+  },
+  {
+   "id": "8aff43deddcae3a85a4e322e21cf05e9f5c03258",
+   "source": "lobsters",
+   "title": "glibc local privilege escalation bug",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "discussion_url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug",
+   "score": 44,
+   "comments": 18,
+   "published_at": "2026-12-29T14:41:35.320000-06:00",
+   "tags": [
+    "linux",
+    "security"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Lỗ hổng leo thang đặc quyền cục bộ trong glibc.",
+   "summary": "Nghiên cứu mới đã phát hiện ra một lỗ hổng leo thang đặc quyền cục bộ nghiêm trọng trong glibc, ảnh hưởng đến hầu hết các bản phân phối Linux phổ biến như Debian, Ubuntu, RHEL và Fedora. Lỗ hổng xuất phát từ việc xử lý biến môi trường OUTPUT_CHARSET và lỗi định dạng chuỗi (format string) bên trong hàm gettext của glibc, cho phép kẻ tấn công thực thi mã root.",
+   "why_it_matters": "Là một DevOps engineer quản lý hệ thống Linux, việc nắm bắt và vá lỗi bảo mật nền tảng như glibc là tối quan trọng để ngăn chặn nguy cơ leo thang đặc quyền trên hạ tầng."
+  },
+  {
+   "id": "b01295803dfe98918834333ecc6d27b5766ba65d",
+   "source": "github",
+   "title": "unslothai/unsloth: Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "url": "https://github.com/unslothai/unsloth",
+   "discussion_url": null,
+   "score": 175,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "relevance": 8.0,
+   "reason": "Công cụ chạy và train LLM cục bộ tối ưu cho các mô hình lớn.",
+   "summary": "Unsloth cung cấp ứng dụng và thư viện mã nguồn mở giúp chạy và huấn luyện cục bộ các mô hình LLM, diffusion cũng như xử lý multimodal với hiệu suất cao. Phiên bản mới hỗ trợ nhiều mô hình tiên tiến như Qwen4, DeepSeek-V4.1 và tích hợp liền mạch với các công cụ AI coding agent thông qua giao diện dòng lệnh.",
+   "why_it_matters": "Công cụ này giúp bạn dễ dàng chạy và fine-tune các LLM mã nguồn mở ngay trên phần cứng cục bộ để tích hợp vào chuỗi công cụ AI-assisted development của mình."
+  },
+  {
+   "id": "a3c4ce3df00de7bea09798bf9c7c6e49cfb9483b",
+   "source": "github",
+   "title": "Bennettxai/FounderOS: An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+   "url": "https://github.com/Bennettxai/FounderOS",
+   "discussion_url": null,
+   "score": 168,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+   "relevance": 8.0,
+   "reason": "Command center mã nguồn mở tích hợp AI agents cho doanh nghiệp nhỏ.",
+   "summary": "FounderOS 2.0 là một ứng dụng máy bàn mã nguồn mở (Electron kết hợp Go backend) đóng vai trò trung tâm điều khiển kinh doanh tự động bằng agent AI. Hệ thống đi kèm với các mô-đun quản lý cơ sở dữ liệu PostgreSQL, Redis, Redis, và Optimal Engine để quản lý ngữ cảnh và tri thức tập trung.",
+   "why_it_matters": "Dự án ứng dụng một kiến trúc full-stack thực tế gồm Go và PostgreSQL để xây dựng hệ thống điều phối tác vụ AI, phù hợp với sở thích về distributed systems và system design của bạn."
+  },
+  {
+   "id": "907c9c06f41d5a56f1ae3695a2574a69a5feb72c",
+   "source": "github",
+   "title": "gastownhall/beads: Beads - A memory upgrade for your coding agent",
+   "url": "https://github.com/gastownhall/beads",
+   "discussion_url": null,
+   "score": 32,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Beads - A memory upgrade for your coding agent",
+   "relevance": 8.0,
+   "reason": "Hệ thống quản lý bộ nhớ nâng cấp cho coding agent.",
+   "summary": "Beads (phiên bản 1.5.1) là một trình quản lý sự cố đồ thị phân tán được cung cấp năng lượng bởi Dolt, đóng vai trò là bộ nhớ có cấu trúc cho các coding agent. Công cụ này thay thế các tệp markdown đơn thuần bằng đồ thị phụ thuộc giúp agent xử lý các tác vụ dài hạn mà không bị mất ngữ cảnh.",
+   "why_it_matters": "Đây là một công cụ cải tiến năng suất lập trình AI rất thiết thực, giúp duy trì bộ nhớ và quản lý luồng công việc cho các AI coding agent trong các dự án phức tạp."
+  },
+  {
+   "id": "cc34ce0bb9321b3908e30c6e177071e31e911f57",
+   "source": "github",
+   "title": "runkids/skillshare: 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+   "url": "https://github.com/runkids/skillshare",
+   "discussion_url": null,
+   "score": 30,
+   "comments": 0,
+   "published_at": "2026-12-31T11:26:16.723491+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+   "relevance": 8.0,
+   "reason": "CLI tool đồng bộ skills, agents và MCP cho các công cụ AI.",
+   "summary": "Skillshare là một công cụ mã nguồn mở giúp đồng bộ hóa các kỹ năng, agent, kết nối MCP và plugin cho tất cả các công cụ AI CLI chỉ bằng một câu lệnh duy nhất. Công cụ này hỗ trợ quản lý cấu hình tập trung trên các nền tảng và giúp chia sẻ tài nguyên AI trong nhóm phát triển.",
+   "why_it_matters": "Giúp bạn chuẩn hóa và đồng bộ hóa các cấu hình AI coding assistant, skill và kết nối MCP qua lại giữa các môi trường làm việc một cách nhanh chóng."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 51,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 176,
+  "after_dedupe": 171,
+  "after_filter": 76,
+  "ai": "gemini",
+  "ai_tokens_in": 15690,
+  "ai_tokens_out": 4644,
+  "sent": 10,
+  "summarized": 10
+ }
+}
