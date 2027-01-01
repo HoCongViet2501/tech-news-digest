@@ -1,0 +1,205 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "1a01afe6b15e252e51cafbc5b74a8c1016d07957",
+   "source": "github",
+   "title": "KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "discussion_url": null,
+   "score": 207,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "relevance": 9.0,
+   "reason": "Công cụ AI pentest mã nguồn mở, tự động phân tích mã và khai thác lỗ hổng.",
+   "summary": "Shannon là một AI pentester mã nguồn mở chạy từ command line, kết hợp phân tích mã nguồn với tự động hóa trình duyệt để thực thi các exploit thực tế trên ứng dụng web và API. Công cụ này giúp lấp đầy khoảng trống bảo mật giữa các chu kỳ phát hành bằng cách tự động kiểm tra lỗ hổng trước khi đưa lên production.",
+   "why_it_matters": "Giúp bạn tích hợp tự động kiểm tra bảo mật và chạy exploit trực tiếp vào quy trình CI/CD cho các ứng dụng web và API của mình."
+  },
+  {
+   "id": "9a75aafc0f232f11cd056b828b730c35405025ca",
+   "source": "github",
+   "title": "headroomlabs-ai/headroom: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "discussion_url": null,
+   "score": 54,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+   "relevance": 9.0,
+   "reason": "Công cụ nén token thông minh qua MCP server, tối ưu hóa chi phí cho AI coding agents.",
+   "summary": "Headroom là một thư viện và proxy nén cục bộ giúp giảm lượng token đầu vào cho các LLM và coding agent bằng cách tối ưu hóa tool output, log, file và RAG chunk. Công cụ này hỗ trợ nhiều ngôn ngữ, chạy ngoại tuyến hoàn toàn và cung cấp cả MCP server để lưu trữ bộ nhớ chia sẻ giữa các agent.",
+   "why_it_matters": "Giúp tiết kiệm đáng kể số lượng token và tăng tốc độ phản hồi khi bạn sử dụng các coding agent và LLM trong quy trình phát triển hằng ngày."
+  },
+  {
+   "id": "1667d18b2f2abea5d6be66764cbf515994c256f8",
+   "source": "github",
+   "title": "loft-sh/vcluster: vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.",
+   "url": "https://github.com/loft-sh/vcluster",
+   "discussion_url": null,
+   "score": 9,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.",
+   "relevance": 9.0,
+   "reason": "Công cụ vCluster tạo cụm Kubernetes ảo cô lập, rất quan trọng cho kỹ sư DevOps.",
+   "summary": "vCluster cho phép tạo ra các tenant cluster Kubernetes hoàn toàn cô lập với API server, CRDs và RBAC riêng biệt, chạy trên một cluster sẵn có hoặc trên môi trường bare metal. Phiên bản mới cung cấp nhiều mô hình triển khai từ chia sẻ node mật độ cao đến cô lập hoàn toàn cho AI cloud và môi trường production.",
+   "why_it_matters": "Cung cấp giải pháp quản lý hạ tầng Kubernetes đa tenant an toàn và hiệu quả cho các môi trường CI/CD, microservices và workload AI của bạn."
+  },
+  {
+   "id": "da12b857cd5b1f4fb10ab3fab3668fe66a0b43ea",
+   "source": "github",
+   "title": "t8y2/motty: SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "url": "https://github.com/t8y2/motty",
+   "discussion_url": null,
+   "score": 271,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "relevance": 8.0,
+   "reason": "Công cụ desktop Go hỗ trợ SSH, port forwarding và MCP hữu ích cho DevOps.",
+   "summary": "Motty là một ứng dụng desktop quản lý SSH, SFTP, port forwarding, VNC/RDP kết hợp tích hợp AI assistant và MCP trong một giao diện duy nhất viết bằng Go. Công cụ này cũng hỗ trợ chạy dưới dạng container Docker để phục vụ qua trình duyệt web trên các máy chủ headless hoặc NAS.",
+   "why_it_matters": "Tích hợp liền mạch các phiên làm việc terminal, đường hầm mạng và trợ lý AI vào một cửa sổ duy nhất, giúp tối ưu hóa công việc DevOps hằng ngày."
+  },
+  {
+   "id": "84b5d8495d13b75ef712cd8b03041b484171885c",
+   "source": "github",
+   "title": "google/osv-scanner: Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "url": "https://github.com/google/osv-scanner",
+   "discussion_url": null,
+   "score": 358,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "relevance": 8.0,
+   "reason": "Công cụ quét lỗ hổng bảo mật viết bằng Go, rất hữu ích cho DevOps.",
+   "summary": "OSV-Scanner là công cụ quét lỗ hổng bảo mật được viết bằng Go, sử dụng dữ liệu trực tiếp từ cơ sở dữ liệu OSV.dev để kiểm tra dependency, gói hệ điều hành và image container. Công cụ hỗ trợ nhiều hệ sinh thái ngôn ngữ và cung cấp tính năng phân tích lệnh gọi (call analysis) nhằm giảm thiểu các cảnh báo dương tính giả.",
+   "why_it_matters": "Giúp bạn dễ dàng quét lỗ hổng bảo mật cho đa ngôn ngữ (Go, Python, Java, Node.js) trực tiếp trong các dự án full-stack và quy trình CI/CD."
+  },
+  {
+   "id": "3e5eebb5cae40eab2017f9e928ad5dea58d02854",
+   "source": "github",
+   "title": "huggingface/speech-to-speech: Build voice agents with open-source models",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "discussion_url": null,
+   "score": 258,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "Build voice agents with open-source models",
+   "relevance": 8.0,
+   "reason": "Thư viện mã nguồn mở Hugging Face giúp xây dựng voice agents.",
+   "summary": "Đây là một công cụ xây dựng giọng nói thông minh (voice agent) mã nguồn mở, chạy hoàn toàn cục bộ trên máy tính của bạn với độ trễ thấp mà không cần API key hay dịch vụ đám mây. Dự án sử dụng pipeline mặc định gồm Silero VAD, Parakeet TDT, Qwen3.5-4B và Qwen3-TTS, đồng thời hỗ trợ giao thức OpenAI Realtime qua WebSocket và WebRTC.",
+   "why_it_matters": "Cung cấp cho bạn một giải pháp xây dựng voice agent cục bộ với các mô hình AI mới nhất để thử nghiệm tích hợp vào hệ thống mà không phụ thuộc vào bên thứ ba."
+  },
+  {
+   "id": "f3f13c061229869e86a9cd468ed946b8278f5237",
+   "source": "github",
+   "title": "nexu-io/openmotion: The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
+   "url": "https://github.com/nexu-io/openmotion",
+   "discussion_url": null,
+   "score": 103,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including…",
+   "relevance": 8.0,
+   "reason": "Studio video agentic mã nguồn mở tích hợp Claude Code hỗ trợ tự động hóa.",
+   "summary": "OpenMotion là một studio video agentic full-stack mã nguồn mở, hoạt động như một giải pháp thay thế cho Claude Motion và CapCut. Công cụ này cho phép chuyển đổi video tham chiếu thành đồ họa chuyển động có thể chỉnh sửa bằng mã HTML thông qua các tác nhân AI hỗ trợ như Claude Code và Codex.",
+   "why_it_matters": "Công cụ full-stack tích hợp sẵn hệ sinh thái agent hiện đại giúp tự động hóa quy trình tạo và chỉnh sửa nội dung đa phương tiện một cách nhanh chóng."
+  },
+  {
+   "id": "6813f5359c9e6eba88213d27ddb31dce0a982b15",
+   "source": "hn",
+   "title": "Performance Prompts",
+   "url": "https://brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51131787",
+   "score": 330,
+   "comments": 57,
+   "published_at": "2026-12-31T12:15:39Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.0,
+   "reason": "Bài viết chuyên sâu về tối ưu hóa và performance từ chuyên gia Brendan Gregg.",
+   "summary": "Bài viết giới thiệu kỷ nguyên mới của kỹ thuật tối ưu hóa hiệu năng dựa trên AI prompts, kỹ năng và các AI agents tự động. Tác giả chia sẻ các mẫu prompt thực tế giúp tự động thu thập hồ sơ CPU, xác định các điểm nghẽn và đưa ra danh sách các tối ưu hóa có thể thực hiện.",
+   "why_it_matters": "Giúp bạn tận dụng các AI agent để tự động hóa quy trình phân tích và tối ưu hóa hiệu năng hệ thống backend một cách nhanh chóng."
+  },
+  {
+   "id": "3ea34bc61c1835b0750be540c886fe611637b896",
+   "source": "github",
+   "title": "google-gemini/gemini-api-cli: An (experimental) CLI for the Gemini API",
+   "url": "https://github.com/google-gemini/gemini-api-cli",
+   "discussion_url": null,
+   "score": 228,
+   "comments": 0,
+   "published_at": "2027-01-01T11:42:54.436148+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "An (experimental) CLI for the Gemini API",
+   "relevance": 7.0,
+   "reason": "Công cụ dòng lệnh CLI thử nghiệm để tương tác với Gemini API.",
+   "summary": "Đây là một giao diện dòng lệnh (CLI) trạng thái (stateless) bằng ngôn ngữ Go giúp tích hợp Gemini API trực tiếp vào các coding agent, tập lệnh shell và quy trình CI. Công cụ này cho phép tạo hình ảnh, xử lý tệp, tổng hợp giọng nói và chạy các tác nhân quản lý mà không cần thêm mã SDK vào dự án.",
+   "why_it_matters": "Là một tiện ích dòng lệnh viết bằng Go giúp tích hợp các khả năng của mô hình Gemini trực tiếp vào quy trình CI/CD và các công cụ phát triển của bạn."
+  },
+  {
+   "id": "fd82ef929fc634e37f1215247ef93d8f246e24bb",
+   "source": "hn",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132881",
+   "score": 256,
+   "comments": 152,
+   "published_at": "2026-12-31T14:04:36Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 7.0,
+   "reason": "Đánh giá chi tiết về giải pháp chạy mô hình AI cục bộ trên Mac.",
+   "summary": "Bài viết chia sẻ trải nghiệm chạy suy luận cục bộ (local inference) với tốc độ 70-80 token/giây trên máy Mac trang bị chip M4 và 24 GB RAM bằng cách sử dụng ứng dụng Splash và mô hình Qwen. Thiết lập này mang lại hiệu suất đủ tốt cho các tác vụ kỹ thuật phần mềm cơ bản như triển khai hàm và tái cấu trúc mã nguồn.",
+   "why_it_matters": "Cung cấp cái nhìn thực tế về việc chạy các mô hình AI mã nguồn mở trực tiếp trên phần cứng máy tính cá nhân để hỗ trợ lập trình hàng ngày mà không cần phụ thuộc vào cloud."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 100,
+  "fetched_github": 51,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 176,
+  "after_dedupe": 166,
+  "after_filter": 81,
+  "ai": "gemini",
+  "ai_tokens_in": 15336,
+  "ai_tokens_out": 4855,
+  "sent": 10,
+  "summarized": 10
+ }
+}
