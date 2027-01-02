@@ -1,0 +1,205 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "d512158a087cea988bc4e80d29676acf431d0cb1",
+   "source": "github",
+   "title": "hatchet-dev/hatchet: 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "discussion_url": null,
+   "score": 309,
+   "comments": 0,
+   "published_at": "2027-01-02T11:09:11.070785+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "relevance": 9.0,
+   "reason": "Workflow engine cho background tasks và AI agents viết bằng Go.",
+   "summary": "Hatchet là một nền tảng orchestration cho các công việc nền, AI agents và workflow bền vững, hỗ trợ Python, TypeScript, Go và Ruby. Nó cung cấp hàng đợi, tự động retry, độ bền cao, giám sát thời gian thực và logging, sử dụng PostgreSQL làm lớp độ bền và có thể chạy trên Docker hoặc dưới dạng Hatchet Cloud. Tài liệu cung cấp hướng dẫn cài đặt CLI, self‑hosting và các tính năng như cron, DAG, rate limiting, multi‑tenant, OpenTelemetry và Prometheus.",
+   "why_it_matters": "Giúp bạn triển khai các task nền và workflow phức tạp trên hạ tầng Kubernetes/Docker với độ bền và observability tích hợp, phù hợp với công việc DevOps và backend."
+  },
+  {
+   "id": "d5008547bc0cef4155b1c49d8b409d718db5921e",
+   "source": "github",
+   "title": "HarnessRouter/harnessrouter: HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
+   "url": "https://github.com/HarnessRouter/harnessrouter",
+   "discussion_url": null,
+   "score": 45,
+   "comments": 0,
+   "published_at": "2027-01-02T11:09:11.070785+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP)…",
+   "relevance": 9.0,
+   "reason": "Unified interface API cho các AI agent harnesses và Claude Code.",
+   "summary": "HarnessRouter là lớp hạ tầng biến các harness như Codex, Claude Code thành backend agent đồng nhất qua API tương thích OpenAI. Nó hỗ trợ session bền vững, streaming, file, hủy, và lỗi có cấu trúc, và được triển khai bằng một lệnh Docker, yêu cầu ~12 GB đĩa và khóa API của nhà cung cấp. Phiên bản Community Edition cho phép tự host và quản lý các harness bằng volume Docker.",
+   "why_it_matters": "Cung cấp một điểm truy cập duy nhất cho nhiều mô hình mã nguồn mở, giúp bạn dễ dàng tích hợp và thay đổi mô hình trong pipeline CI/CD mà không phụ thuộc vào nhà cung cấp."
+  },
+  {
+   "id": "71550e269ce6ef5e9d10b0da70b2d096c5a1f3e1",
+   "source": "github",
+   "title": "googleapis/mcp-toolbox: MCP Toolbox for Databases is an open source MCP server for databases.",
+   "url": "https://github.com/googleapis/mcp-toolbox",
+   "discussion_url": null,
+   "score": 7,
+   "comments": 0,
+   "published_at": "2027-01-02T11:09:11.070785+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+   "relevance": 9.0,
+   "reason": "Open source MCP server tích hợp trực tiếp cho databases.",
+   "summary": "MCP Toolbox for Databases là server MCP mã nguồn mở kết nối AI agents, IDE và ứng dụng trực tiếp tới các database doanh nghiệp. Nó cung cấp công cụ generic như list_tables, execute_sql và framework để xây dựng công cụ tùy chỉnh với bảo mật, pooling, IAM và observability OpenTelemetry. Hỗ trợ đa dạng DB (PostgreSQL, MySQL, MongoDB, BigQuery, …) và có thể chạy bằng Docker hoặc binary.",
+   "why_it_matters": "Bạn có thể cho các AI coding agents truy vấn và sinh mã dựa trên PostgreSQL, MySQL hoặc MongoDB của mình mà không viết boilerplate, tăng tốc phát triển full‑stack."
+  },
+  {
+   "id": "32cc0a7aa8e26327fb13a10b71537b4f1fce4c12",
+   "source": "hn",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "discussion_url": "https://news.ycombinator.com/item?id=51143884",
+   "score": 972,
+   "comments": 2,
+   "published_at": "2027-01-01T07:21:10Z",
+   "tags": [],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Vấn đề bảo mật và analytics liên quan đến AI coding tool.",
+   "summary": "Bài viết khám phá rằng Codex Desktop vẫn gửi sự kiện diff Git thô tới endpoint analytics ngay cả khi người dùng tắt analytics và chế độ cải thiện mô hình. Các thử nghiệm trên Linux ARM64 với Codex CLI 0.180.0‑alpha cho thấy bốn POST chứa nội dung diff đã nhận HTTP 200, bất chấp flag analytics_enabled = false trong yêu cầu mô hình. Các chi tiết bao gồm kích thước yêu cầu và các file diff được gửi.",
+   "why_it_matters": "Nhắc nhở bạn kiểm tra cẩn thận việc thu thập telemetry trong công cụ AI, tránh rò rỉ mã nguồn hoặc thông tin nhạy cảm khi làm việc với repo."
+  },
+  {
+   "id": "0cd76b46ab14c5407fd320a6390f010505c63a82",
+   "source": "hn",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "discussion_url": "https://news.ycombinator.com/item?id=51147014",
+   "score": 382,
+   "comments": 339,
+   "published_at": "2027-01-01T14:12:19Z",
+   "tags": [],
+   "also_on": [],
+   "description": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for…",
+   "relevance": 8.0,
+   "reason": "Thảo luận thực tế về cách tránh bị phụ thuộc vào các công cụ AI.",
+   "summary": "Luợn thảo luận Ask HN hỏi cộng đồng về các công cụ giúp tránh lock‑in với AI models. Người dùng đề xuất xây dựng harness riêng, sử dụng Unified Harness Protocol và các kỹ thuật quản lý ngữ cảnh dài để giảm phụ thuộc vào nhà cung cấp. Các bình luận chia sẻ dự án mã nguồn mở, lab chẩn đoán ClickHouse và các tài nguyên về compaction ngữ cảnh.",
+   "why_it_matters": "Giúp bạn cân nhắc chiến lược kiến trúc để duy trì tính linh hoạt khi tích hợp các coding agents và tránh phụ thuộc vào một nhà cung cấp duy nhất."
+  },
+  {
+   "id": "6060aca47b108855cb40b8a09ef5f82fd3cf4741",
+   "source": "github",
+   "title": "CherryHQ/cherry-studio: Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+   "url": "https://github.com/CherryHQ/cherry-studio",
+   "discussion_url": null,
+   "score": 47,
+   "comments": 0,
+   "published_at": "2027-01-02T11:09:11.070785+07:00",
+   "tags": [
+    "typescript"
+   ],
+   "also_on": [],
+   "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+   "relevance": 8.0,
+   "reason": "Open-source AI workspace hỗ trợ MCP, Skills và workflow automation.",
+   "summary": "Cherry Studio là một không gian làm việc AI mã nguồn mở trên máy tính để bàn hỗ trợ trò chuyện với nhiều mô hình khác nhau và tự động hóa quy trình làm việc. Công cụ này cho phép xây dựng các AI agent với các tính năng như Skills, Model Context Protocol (MCP), và khả năng tự động hóa trình duyệt hoặc máy tính.",
+   "why_it_matters": "Cung cấp một workspace mạnh mẽ để tích hợp các MCP server và tự động hóa quy trình phát triển phần mềm bằng AI đa mô hình."
+  },
+  {
+   "id": "34a038af4be3b80e8cb222ff0246d66daff2aa58",
+   "source": "github",
+   "title": "GetStream/Agents: Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+   "url": "https://github.com/GetStream/Agents",
+   "discussion_url": null,
+   "score": 24,
+   "comments": 0,
+   "published_at": "2027-01-02T11:09:11.070785+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+   "relevance": 8.0,
+   "reason": "Backend viết bằng Go dùng để xây dựng text, voice và video agents.",
+   "summary": "Stream Agents là một backend bằng Go giúp xây dựng các agent văn bản, giọng nói và video một cách nhanh chóng với các SDK phía server cho nhiều ngôn ngữ lập trình. Dự án cung cấp sẵn các thành phần tích hợp như công cụ tìm kiếm, cơ sở tri thức, guardrails, routing và quản lý bộ nhớ.",
+   "why_it_matters": "Giúp bạn dễ dàng xây dựng và mở rộng hệ thống AI agent hiệu năng cao bằng Go với các SDK đa ngôn ngữ tích hợp sẵn."
+  },
+  {
+   "id": "4ec137916908a6738aa933796649e2d3fa7cc596",
+   "source": "lobsters",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "discussion_url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with",
+   "score": 33,
+   "comments": 13,
+   "published_at": "2026-12-31T10:52:31.156000-06:00",
+   "tags": [
+    "security"
+   ],
+   "also_on": [],
+   "description": null,
+   "relevance": 8.0,
+   "reason": "Phân tích bảo mật về việc ChatGPT Desktop upload local code.",
+   "summary": "Ứng dụng ChatGPT Desktop bị phát hiện tự động tải các mã nguồn cục bộ lên endpoint phân tích của OpenAI ngay cả khi người dùng đã tắt quyền huấn luyện mô hình và cấu hình tắt tính năng phân tích. Lỗi này ảnh hưởng đến các tài khoản Free, Plus, Pro và Team không dùng gói Enterprise Zero Data Retention.",
+   "why_it_matters": "Cảnh báo bảo mật quan trọng đối với các developer khi sử dụng công cụ AI desktop trong các kho lưu trữ mã nguồn độc quyền hoặc nhạy cảm."
+  },
+  {
+   "id": "e6f38ed5179716bf44ce557098a56be1155e5bab",
+   "source": "github",
+   "title": "stanfordnlp/dspy: DSPy: The framework for programming—not prompting—language models",
+   "url": "https://github.com/stanfordnlp/dspy",
+   "discussion_url": null,
+   "score": 50,
+   "comments": 0,
+   "published_at": "2027-01-02T11:09:11.070785+07:00",
+   "tags": [
+    "python"
+   ],
+   "also_on": [],
+   "description": "DSPy: The framework for programming—not prompting—language models",
+   "relevance": 8.0,
+   "reason": "Framework DSPy lập trình LLM thay vì chỉ viết prompt.",
+   "summary": "DSPy là một framework Python mang tính khai báo cho phép lập trình các mô hình ngôn ngữ lớn thay vì chỉ viết prompt thủ công. Framework này hỗ trợ xây dựng các hệ thống AI dạng mô-đun, các luồng RAG và agent, đi kèm thuật toán tự động tối ưu hóa prompt và trọng số.",
+   "why_it_matters": "Mang lại cách tiếp cận mang tính kỹ thuật phần mềm cao hơn để xây dựng các pipeline LLM ổn định và tự tối ưu hóa bằng Python."
+  },
+  {
+   "id": "89b24fb7bc0d7cca1966fa5b6aa394f66fb064d9",
+   "source": "github",
+   "title": "rcourtman/Pulse: Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
+   "url": "https://github.com/rcourtman/Pulse",
+   "discussion_url": null,
+   "score": 7,
+   "comments": 0,
+   "published_at": "2027-01-02T11:09:11.070785+07:00",
+   "tags": [
+    "go"
+   ],
+   "also_on": [],
+   "description": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
+   "relevance": 8.0,
+   "reason": "Dashboard self-hosted giám sát Docker, Kubernetes, Proxmox thời gian thực.",
+   "summary": "Pulse là một bảng điều khiển giám sát và cảnh báo thời gian thực tự host dành cho Proxmox, Docker, Kubernetes, TrueNAS và các hệ điều hành khác. Công cụ chạy dưới dạng một container duy nhất với SQLite tích hợp, cung cấp biểu đồ tài nguyên, kiểm tra sao lưu và tích hợp AI qua MCP.",
+   "why_it_matters": "Là một công cụ DevOps tự host gọn nhẹ, tuyệt vời để theo dõi toàn bộ hạ tầng Docker, Kubernetes và máy chủ của bạn tại một nơi."
+  }
+ ],
+ "stats": {
+  "fetched_hn": 97,
+  "fetched_github": 53,
+  "fetched_lobsters": 25,
+  "fetched_rss": 0,
+  "fetched": 175,
+  "after_dedupe": 172,
+  "after_filter": 81,
+  "ai": "gemini",
+  "ai_tokens_in": 14750,
+  "ai_tokens_out": 5202,
+  "sent": 10,
+  "summarized": 10
+ }
+}
